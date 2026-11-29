@@ -1,0 +1,52 @@
+{
+  "id": "game-news-face-the-puzzle-masked-journey-20261126",
+  "slug": "game-news-face-the-puzzle-masked-journey-20261126",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-11-29",
+  "title": "《Face the Puzzle: Masked Journey》登陆 Steam：换一张面具，就换一种解法",
+  "summary": "Rockbench Studio 的单人推箱解谜于 11 月 26 日发售。面具不只是外观，它改变角色在棋盘上能做什么。",
+  "tags": [
+    "Steam",
+    "解谜",
+    "独立游戏"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "同一块棋盘，换面具就换交互"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rockbench Studio 开发并发行的《Face the Puzzle: Masked Journey》于 11 月 26 日登陆 Steam。游戏采用格子移动和推箱式谜题。玩家可以拿起或放下面具，改变自己能进行的操作。商店列举了推物件、联动机械装置、找出隐藏路径和触发开关等例子。"
+    },
+    {
+      "type": "heading",
+      "text": "目标是点灯，难点是安排顺序"
+    },
+    {
+      "type": "paragraph",
+      "text": "关卡的目标是按下需要的按钮，最后点亮蜡烛。由于戴哪张面具会改变哪些动作可用，题目不只是找到箱子的终点，还包括何时换面具、先动哪个装置。开发商称游戏有超过 100 个手工关卡，并说明后期谜题难度会明显提高。"
+    },
+    {
+      "type": "heading",
+      "text": "试玩版与平台"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 商店提供试玩版；正式版列有 Windows 和 macOS 系统要求，支持简体中文界面。开发商在商店披露，AI 工具用于辅助编程、调试及本地化翻译。商店未进一步说明具体哪些文本由 AI 辅助。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rockbench Studio 的 Steam 商店页",
+      "url": "https://store.steampowered.com/app/4508220",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "暂无通过画面评审的封面，本篇使用文字卡片。"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "game-knowledge-unity-instancing-srp-batcher",
+  "slug": "game-knowledge-unity-instancing-srp-batcher",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 渲染",
+  "date": "2026-11-29",
+  "title": "Unity 的两种「合批」：一个少下指令，一个让指令更便宜",
+  "summary": "GPU 实例化和 SRP Batcher 都能减轻渲染提交的负担，但前者减少绘制命令，后者主要减少每次切换材质时的准备工作。",
+  "tags": [
+    "Unity",
+    "渲染",
+    "性能"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "画面上一百件东西，不一定要下一百次指令"
+    },
+    {
+      "type": "paragraph",
+      "text": "渲染一帧时，CPU 需要给图形接口提交绘制命令，同时准备网格、材质和本次绘制的参数。设想一排 100 根使用同一网格与材质的路灯，区别只是摆放位置。GPU 实例化可以让一条绘制命令绘制多个副本，由 GPU 按各自的变换放到不同位置。这里省的是反复提交；并不意味着 GPU 只画了一根路灯。"
+    },
+    {
+      "type": "heading",
+      "text": "SRP Batcher 减少的是准备开销"
+    },
+    {
+      "type": "paragraph",
+      "text": "换成路灯、路牌和长椅，它们有不同的网格和材质，但可以使用同一着色器变体。Unity 的 SRP Batcher 把兼容的材质常量缓冲留在 GPU 内存中，减少在连续绘制中重新设置材质数据的开销。不同网格仍可能各自有一条绘制命令；绘制次数不变，不等于 CPU 没省下工作。"
+    },
+    {
+      "type": "heading",
+      "text": "一条命令也不等于一整帧只画一次"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一批物体如果还参与阴影或其他渲染通道，仍可能在不同通道分别绘制。所以 100 根灯合在一起只是一个通道中的简化示意，不是整个场景的调用数。两种方法主要改变指令和状态提交；如果慢的是 GPU 在高分辨率画面中处理大量像素，光减少提交次数不会把这部分工作一起消掉。Unity 6.3 的手册也区分内置渲染管线与 URP、HDRP 支持的路径，不能把一种管线的合批方式当成另一种的开关。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.3：渲染调用优化方法",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/analysis/graphics-performance-profiling/reduce-draw-calls/optimizing-draw-calls-choose-method",
+      "accessed": "2026-11-29"
+    },
+    {
+      "title": "Unity 6.3：SRP Batcher",
+      "url": "https://docs.unity.cn/6000.3/Documentation/Manual/SRPBatcher.html",
+      "accessed": "2026-11-29"
+    },
+    {
+      "title": "Unity：GPU 渲染开销",
+      "url": "https://unity.com/how-to/gpu-optimization",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "暂无通过画面评审的封面，本篇使用文字卡片。"
+  }
+}
