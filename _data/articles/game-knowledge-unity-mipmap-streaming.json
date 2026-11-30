@@ -1,0 +1,67 @@
+{
+  "id": "game-knowledge-unity-mipmap-streaming",
+  "slug": "game-knowledge-unity-mipmap-streaming",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 渲染",
+  "date": "2026-11-30",
+  "title": "Unity 的纹理为什么先糊一下：Mipmap 和流式加载不是一回事",
+  "summary": "Mipmap 是同一张纹理的多级缩小版；流式加载决定当前保留哪些级别，省下的是不必一直驻留的高分辨率纹理。",
+  "tags": [
+    "Unity",
+    "纹理",
+    "性能"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "同一张墙面纹理有多份尺寸"
+    },
+    {
+      "type": "paragraph",
+      "text": "一张 2048×2048 的纹理可以附带 1024×1024、512×512 等逐级缩小的版本，这些是 mipmap。墙面远到只占几十个屏幕像素时，GPU 用较小的级别采样，可以减轻细纹在移动画面中时隐时现的闪烁。生成这些级别本身并不会省显存：在每个像素开销相同、忽略压缩块取整和元数据的简化模型中，完整层级链反而比只有原图多约三分之一。"
+    },
+    {
+      "type": "heading",
+      "text": "流式加载省下的是暂时用不到的大图"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.3 的流式加载根据镜头、网格和纹理坐标，计算哪些 mip 层当前有用。比如远处墙面只需要从 512 层开始的层级，2048 和 1024 层就不必同时驻留。镜头贴近另一面复用同一纹理的墙后，同一张图可能需要更精细的层级；多个可见对象共享它时，Unity 采用其中要求最高的分辨率。若有空余预算，Unity 也可能多保留几层。"
+    },
+    {
+      "type": "heading",
+      "text": "切镜时的短暂模糊不等于素材坏了"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设镜头突然从街口切到柜台前，细节层级可能还在读入，近景先显示较粗的那一层，之后才清楚。硬性预算也会影响哪些纹理能保留高分辨率层级。流式加载改变运行时纹理驻留，不会自动减少绘制次数，也不能据此断定首包更小。Unity 6.3 文档列出的边界包括地形纹理、纹理数组、立方体纹理数组与 3D 纹理不受此系统支持。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.3：Mipmap Streaming 的机制和限制",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/texture-loading/texture-streaming/introduction",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Unity 6.3：配置流式纹理预算",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/texture-loading/texture-streaming/configure",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Unity：纹理、网格和材质优化",
+      "url": "https://unity.com/how-to/mobile-game-optimization-tips-part-1",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-mip-stream-20261130.svg",
+    "alt": "蓝灰纸层从清晰的压印过渡到简单的色面，一块柠檬黄沿折痕露出"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

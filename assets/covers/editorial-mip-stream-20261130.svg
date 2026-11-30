@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#dce5e8"/><stop offset="1" stop-color="#aebfc9"/></linearGradient>
+<pattern id="ink" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><path d="M0 1H11" stroke="#c7dfeb" stroke-opacity=".3" stroke-width="1"/></pattern><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<path fill="url(#g)" d="M0 0h1000v520H0z"/>
+<path fill="#637b91" d="M-60 222c224 4 369-55 564-163 117-65 284-43 542-77v145c-186 72-399 87-509 181-116 100-309 123-597 114Z"/>
+<path fill="#36566e" d="M-60 272c274 6 372-76 558-138 138-46 252-10 548-93v120c-225 85-305 33-480 186C448 450 198 452-60 455Z"/>
+<path fill="url(#ink)" d="M-60 272c274 6 372-76 558-138 138-46 252-10 548-93v120c-225 85-305 33-480 186C448 450 198 452-60 455Z"/>
+<path fill="#f0df77" d="M279 378c92-13 203-51 282-104 74-50 179-69 290-82-95 25-168 68-221 110-82 65-221 97-351 76Z"/>
+<path fill="#a3b5be" d="M-35 432c176-5 251 23 404-2 114-19 213-20 310-97 96-77 146-105 359-103v193c-193-28-272 41-387 97H-35Z"/>
+<path fill="#c5d0d2" d="M-35 472c178 25 311 8 474-29 93-22 143-28 220-67-57 56-128 91-243 144H-35Z"/>
+<path filter="url(#grain)" opacity=".10" style="mix-blend-mode:multiply" d="M0 0h1000v520H0z"/>
+</svg>

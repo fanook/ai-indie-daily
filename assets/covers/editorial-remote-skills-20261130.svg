@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+<defs><linearGradient id="p" x2=".85" y2="1"><stop stop-color="#eaa995"/><stop offset="1" stop-color="#e6a082"/></linearGradient>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".53" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter></defs>
+<path fill="url(#p)" d="M0 0h1000v520H0z"/>
+<path fill="#242f56" d="M674-35c132 55 258 164 332 283v299H532c-102-61-128-165-69-249 41-60 102-80 157-129 55-48 72-121 54-204Z"/>
+<path fill="#3f5274" d="M705 85c100 43 187 107 226 199-55-58-102-68-164-57-70 13-126 68-170 137-51 80-14 124 39 156H532c-63-36-124-124-62-216 48-67 121-82 177-137 31-27 48-56 58-82Z"/>
+<path fill="#121d40" d="M489 329c77-68 155-51 263-60-59 14-91 33-159 103l-95 30z"/>
+<path fill="#b7685b" d="M152 358c46-46 181-68 447-87-10 69-110 105-212 135-119 36-198 26-235-48Z"/>
+<path fill="#fff0d8" d="M146 343c128-86 253-44 573-89-84 32-121 86-174 113-135 69-279 65-399-24Z"/>
+<path fill="#ded5c5" d="M276 394c89 17 169 4 269-27 54-17 116-79 174-113-78 41-144 57-201 77-90 32-191 54-242 63Z"/>
+<path opacity=".11" filter="url(#paper)" d="M0 0h1000v520H0z" style="mix-blend-mode:multiply"/>
+</svg>

@@ -1,0 +1,87 @@
+{
+  "id": "game-news-first-itch-showcase-20261129",
+  "slug": "game-news-first-itch-showcase-20261129",
+  "category": "game-news",
+  "type": "展会动态",
+  "label": "独立游戏",
+  "date": "2026-11-29",
+  "title": "首届 itch.io Showcase：从一间怪物旅店和一座蜂蜜农场看起",
+  "summary": "11 月 29 日的展示会汇集了 70 多款独立作品，两款已有网页试玩的经营游戏分别围绕回头客和未成交展开。",
+  "tags": [
+    "itch.io",
+    "独立游戏",
+    "经营模拟"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "首届展示会与网页试玩"
+    },
+    {
+      "type": "paragraph",
+      "text": "首届 itch.io Showcase 于北京时间 11 月 29 日 21 时在 itch.io 的官方 YouTube 频道首播。据发布节目整理的 THE MAGIC RAIN，阵容包括来自 40 多个国家的 70 多款作品，既有经营，也包括解谜、动作和叙事作品。名单中的 Bottled by Bears 与 Monsterest 都已有网页试玩，并非在展示会上首次上线。"
+    },
+    {
+      "type": "heading",
+      "text": "Bottled by Bears：顾客为什么没买"
+    },
+    {
+      "type": "paragraph",
+      "text": "Monoii Studio 的试玩版让玩家养蜂、收集蜂蜜并装瓶销售。其 11 月 19 日发布的 1.13.0 更新说明提到，销售日志可以显示顾客未买就离开的原因。同一版本也调整了前段目标与升级成本；其中一个装瓶目标改为三罐 500 克。前者提供成交失败后的信息，后者改变达成前段目标需要的产量，属于不同的改动。"
+    },
+    {
+      "type": "heading",
+      "text": "Monsterest：住过这间房，还会不会回来"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sile 的旅店试玩版把房间分配和客人偏好联系在一起。客人并非只要求有空房，不同怪物喜欢的房间也不同。开发者页面写明，住得满意的客人下次还会回来。网页端是试玩版，页面另列出了 Steam 试玩入口。"
+    },
+    {
+      "type": "link",
+      "text": "itch.io 官方展示会回放",
+      "url": "https://www.youtube.com/watch?v=EkE3tqJoPKs"
+    },
+    {
+      "type": "link",
+      "text": "Bottled by Bears 网页试玩",
+      "url": "https://monoiistudio.itch.io/bottled-by-bears"
+    },
+    {
+      "type": "link",
+      "text": "Monsterest 网页试玩",
+      "url": "https://41sile.itch.io/monsterest-demo"
+    }
+  ],
+  "sources": [
+    {
+      "title": "THE MAGIC RAIN：展会时间与规模",
+      "url": "https://themagicrain.com/2026/11/the-first-ever-itch-io-showcase-is-coming-this-november-featuring-70-games-from-40-countries/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "THE MAGIC RAIN：完整节目整理",
+      "url": "https://themagicrain.com/2026/11/every-game-featured-in-the-first-ever-itch-io-showcase-70-indie-games-to-explore/",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Monoii Studio：1.13.0 开发日志",
+      "url": "https://monoiistudio.itch.io/bottled-by-bears/devlog/1795363/bottled-by-bears-demo-v1130",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Sile：Monsterest Demo",
+      "url": "https://41sile.itch.io/monsterest-demo",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-itch-showcase-20261130.svg",
+    "alt": "杏黄的两块形状在深绿色层次之间露出缝隙，右边有一个独立的红点"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "news-claude-code-mcp-skills-20261125",
+  "slug": "news-claude-code-mcp-skills-20261125",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 编程",
+  "date": "2026-11-25",
+  "title": "Claude Code 试开放 MCP 技能：工作流程也能由服务器提供",
+  "summary": "2.1.332 把支持这一功能的 MCP 服务器所提供的技能列入斜杠菜单，以「服务器:技能」区分来源。",
+  "tags": [
+    "Claude Code",
+    "MCP",
+    "Agent"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "斜杠菜单多了一种来源"
+    },
+    {
+      "type": "paragraph",
+      "text": "Anthropic 在 11 月 25 日发布 Claude Code 2.1.332，加入从 MCP 服务器获取技能的测试功能。技能在斜杠菜单中以「服务器:技能」显示，原有技能没有改名。这里更新的是 Claude Code 客户端对技能来源的支持，不是发布了一个新的 Claude 模型。"
+    },
+    {
+      "type": "heading",
+      "text": "技能和工具回答的问题不同"
+    },
+    {
+      "type": "paragraph",
+      "text": "工具提供一个可调用的动作，例如读取工单；技能可以把若干动作组织成一段流程，例如先读工单和变更说明，再按固定结构整理审查意见。这个例子是为了说明区别，并非此次版本自带的某项技能。此前 Claude Code 已支持用技能保存可重复的流程；此次多了一条由服务器分发流程的路径。"
+    },
+    {
+      "type": "heading",
+      "text": "仍要看连接的服务器和执行权限"
+    },
+    {
+      "type": "paragraph",
+      "text": "这是测试功能，连接普通 MCP 工具服务器不意味着它一定提供技能。版本说明还加入了一个专门检查技能中内联 Shell 命令的钩子，用于在命令加载时拒绝它。远程提供流程、声明工具、允许执行，是不同的事。发布说明未列出普适的服务器支持范围。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic：Claude Code 2.1.332 发行说明",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "accessed": "2026-11-30"
+    },
+    {
+      "title": "Anthropic：Claude Code 功能和扩展概览",
+      "url": "https://code.claude.com/docs/en/overview",
+      "accessed": "2026-11-30"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-remote-skills-20261130.svg",
+    "alt": "乳白折片从深蓝轮廓的一道开口滑入，粉橙底留出大片空间"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}
