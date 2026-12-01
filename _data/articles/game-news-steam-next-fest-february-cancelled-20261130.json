@@ -1,0 +1,58 @@
+{
+  "id": "game-news-steam-next-fest-february-cancelled-20261130",
+  "slug": "game-news-steam-next-fest-february-cancelled-20261130",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "Steam 发行",
+  "date": "2026-12-01",
+  "title": "Valve 取消 2027 年 2 月 Steam 新品节",
+  "summary": "原定 2 月 22 日至 3 月 1 日的一场已取消。Steamworks 仍列出 6 月场，报名截止为北京时间 4 月 26 日 14:59。",
+  "tags": [
+    "Steam",
+    "新品节",
+    "试玩版"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Valve 在 11 月 30 日更新了 Steam 新品节安排。Steamworks 活动日历把原定 2027 年 2 月 22 日至 3 月 1 日的活动标为取消；部分旧版活动文档仍能看到原报名日程，那些日期不再代表一个即将举办的场次。"
+    },
+    {
+      "type": "heading",
+      "text": "六月仍有独立场次"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steamworks 列出的 6 月场为太平洋夏令时 6 月 14 日至 21 日，两端均为上午 10 点，换算成北京时间是 6 月 15 日至 22 日凌晨 1 点。报名截止为太平洋夏令时 4 月 25 日 23:59，即北京时间 4 月 26 日 14:59。六月场文档还列了一场日期待定的 3 月问答。"
+    },
+    {
+      "type": "heading",
+      "text": "这个活动面向什么游戏"
+    },
+    {
+      "type": "paragraph",
+      "text": "新品节的展出单位是尚未发售游戏的公开试玩版，不是已发售游戏的折扣。六月场要求本体页面已公开，游戏符合参与资格，并在活动开始时有可公开游玩的试玩版。Steamworks 的一般规则还规定，已经参加过新品节的游戏不能再以同一标题参加之后的场次。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Valve：Steamworks 活动日历",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events?l=hungarian&language=english",
+      "accessed": "2026-12-01"
+    },
+    {
+      "title": "Valve：2027 年 6 月 Steam 新品节",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  },
+  "cover": {
+    "src": "./assets/covers/editorial-gap-in-procession-20261201.svg",
+    "alt": "米黄色底上排列着层叠的靛蓝剪影，中间留出一段显眼的空隙。"
+  }
+}

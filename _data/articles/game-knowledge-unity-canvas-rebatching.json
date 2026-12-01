@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-unity-canvas-rebatching",
+  "slug": "game-knowledge-unity-canvas-rebatching",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "引擎技术",
+  "date": "2026-12-01",
+  "title": "Unity UI：一个数字变了，为什么整张 Canvas 都得重新分批？",
+  "summary": "在 uGUI 中，变化的图元和需要重新分析的范围不是一回事。小小的余额文字可能让同一 Canvas 重新梳理渲染批次。",
+  "tags": [
+    "Unity",
+    "uGUI",
+    "Canvas",
+    "渲染性能"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "uGUI 的 Canvas 会把界面图元组织成一批批绘制命令。所谓重新分批，是 Canvas 在内容变化后，重新判断哪些图元能合在一起画。它和单独重建一段文字的网格不是一回事：几个字变了，不意味着所有静态图元都要重新生成网格，但同一 Canvas 的分批仍可能要重算。"
+    },
+    {
+      "type": "heading",
+      "text": "变化频率决定谁一起付出开销"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设一个结算页显示长列表、装饰和不断变化的余额。三者在同一 Canvas 时，每次余额变化，重新分批的范围可能包括整张页面；如果余额属于独立的子 Canvas，这一变化可以只影响余额自己的分批，稳定的图元不必参与同一次分析。这个例子说明的是开销范围，不是实际帧率测试。"
+    },
+    {
+      "type": "heading",
+      "text": "隔离重算的代价是失去一部分合批"
+    },
+    {
+      "type": "paragraph",
+      "text": "子 Canvas 会维护自己的批次。两个元素即便用了相同的图集和材质，一旦分属两个 Canvas，也不能按原来同属一个 Canvas 的方式合为一批。因此减少 CPU 侧重算并不必然减少 draw call：变化很少的简洁页面受益可能不大；相反，高频变化的小区域与复杂静态区域分开时，重算范围的差别才更明显。这里说的是 uGUI 的 Canvas，不是 UI Toolkit 的渲染机制。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity：uGUI Canvas 分批及常见瓶颈",
+      "url": "https://unity.com/how-to/unity-ui-optimization-tips",
+      "accessed": "2026-12-01"
+    },
+    {
+      "title": "Unity：移动端 UI 性能与 Canvas 重建",
+      "url": "https://unity.com/blog/games/optimize-your-mobile-game-performance-get-expert-tips-on-physics-ui-and-audio-settings",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  },
+  "cover": {
+    "src": "./assets/covers/editorial-separated-ripples-20261201.svg",
+    "alt": "薄荷灰色背景中，右侧一圈局部漩涡，与左侧几片相叠的沉静色块分开。"
+  }
+}

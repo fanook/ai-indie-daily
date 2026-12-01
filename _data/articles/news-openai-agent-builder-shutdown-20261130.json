@@ -1,0 +1,63 @@
+{
+  "id": "news-openai-agent-builder-shutdown-20261130",
+  "slug": "news-openai-agent-builder-shutdown-20261130",
+  "category": "news",
+  "type": "产品动态",
+  "label": "Agent 工具",
+  "date": "2026-12-01",
+  "title": "OpenAI 停用 Agent Builder，ChatKit 保留",
+  "summary": "停用的是搭建和托管旧工作流的 Agent Builder，不是嵌入网站的 ChatKit。OpenAI 为工作流列出两条不同的承接路径。",
+  "tags": [
+    "OpenAI",
+    "Agent Builder",
+    "ChatKit"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "OpenAI 的迁移文档确认，可视化工作流工具 Agent Builder 已于 2026 年 11 月 30 日关闭。OpenAI 在 6 月 3 日发出停用通知；11 月 30 日是关停日，不是首次宣布日。"
+    },
+    {
+      "type": "heading",
+      "text": "停用的是工作流，不是聊天界面"
+    },
+    {
+      "type": "paragraph",
+      "text": "Agent Builder 原本用节点连接模型、工具和条件逻辑。旧的托管接入中，网页上的 ChatKit 负责呈现对话，已发布的 Agent Builder 工作流负责执行。ChatKit 本身继续提供，自管接入则由应用自己的服务执行 Agent，再把消息和事件传给 ChatKit。界面还能显示，不等于旧工作流仍能运行。"
+    },
+    {
+      "type": "heading",
+      "text": "两种承接路径并不等价"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方迁移文档把 Agents SDK 定位为代码方案，适合让现有应用自己执行工作流。已经保存的 Python 或 TypeScript 导出代码可以作为起点。ChatGPT Workspace Agents 则是在 ChatGPT 工作区里重建并供团队使用，不是让原网站的 ChatKit 自动更换后端。没有留存导出时，文档列出的起点是已有需求和配置，而不是在关停后重新导出。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI：Agent Builder 迁移说明",
+      "url": "https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder",
+      "accessed": "2026-12-01"
+    },
+    {
+      "title": "OpenAI：API 停用日历",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessed": "2026-12-01"
+    },
+    {
+      "title": "OpenAI：ChatKit 接入说明",
+      "url": "https://developers.openai.com/api/docs/guides/chatkit",
+      "accessed": "2026-12-01"
+    }
+  ],
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  },
+  "cover": {
+    "src": "./assets/covers/editorial-workflow-window-20261201.svg",
+    "alt": "一块暖白色开口的板覆盖深蓝背景，一条赭色带从开口穿过。"
+  }
+}
