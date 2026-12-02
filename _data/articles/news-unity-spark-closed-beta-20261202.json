@@ -1,0 +1,54 @@
+{
+  "id": "news-unity-spark-closed-beta-20261202",
+  "slug": "news-unity-spark-closed-beta-20261202",
+  "category": "news",
+  "type": "产品动态",
+  "label": "创作工具",
+  "date": "2026-12-02",
+  "title": "Unity Spark 预告 12 月 2 日封测，官网仍开放候补",
+  "summary": "Unity 把文字生成、编辑器和游戏素材放进同一个产品。样例已经能玩，创作入口仍显示候补。",
+  "tags": [
+    "Unity",
+    "AI 创作",
+    "封闭测试"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "开放的是封闭测试，不是全面公测"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity Spark 的封测预告将开始日期定为 12 月 2 日。产品页仍显示即将推出并提供候补入口，同时列有可在浏览器游玩的样例，包括科幻射击游戏 Space Corridor。能打开样例，不代表创作权限已向所有访客开放。"
+    },
+    {
+      "type": "heading",
+      "text": "生成只是开头，素材库是另一部分"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 将 Spark 定位为从文字提示出发，再用编辑器调整和发布作品。Unity 在 11 月 16 日宣布收购 Synty Studios，并表示 Synty 的美术素材库会从 Spark 封测阶段纳入。公告说的是素材会进入封测，并没有说明这些素材自动获得可在所有第三方环境使用的授权。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity Spark 产品页",
+      "url": "https://unity.com/spark",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Unity Spark 封测预告",
+      "url": "https://www.youtube.com/watch?v=xhs35yTpNl8",
+      "accessed": "2026-12-02"
+    },
+    {
+      "title": "Unity：收购 Synty Studios",
+      "url": "https://unity.com/blog/synty-studios-acquisition",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本期使用文字卡片，未刊登未经独立评审的配图。"
+  }
+}

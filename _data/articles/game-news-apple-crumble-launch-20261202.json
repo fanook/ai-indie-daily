@@ -1,0 +1,44 @@
+{
+  "id": "game-news-apple-crumble-launch-20261202",
+  "slug": "game-news-apple-crumble-launch-20261202",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-02",
+  "title": "《Duck Detective》团队把新悬疑故事放进一场生日派对",
+  "summary": "Happy Broccoli Games 的《Apple Crumble》Steam 计划发售日为 12 月 2 日。它是一部围绕家宅和家庭对话展开的第一人称短篇。",
+  "tags": [
+    "独立游戏",
+    "Steam",
+    "叙事"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "场景不是案发现场，而是熟悉的老家"
+    },
+    {
+      "type": "paragraph",
+      "text": "《Apple Crumble》的故事发生在祖母 84 岁生日聚会。玩家回到童年的家，在房间里走动，和家人及来宾交谈。开发者把探索和对话列作拼出真相的主要方式：房间提供事件线索，人物的说法则让玩家判断谁值得相信。"
+    },
+    {
+      "type": "heading",
+      "text": "一部约一小时的单人作品"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 商品页把它列为单人作品，开发者给出的预计游玩时间是 60 至 90 分钟。页面列出 Windows、macOS 和 SteamOS/Linux 的系统要求，语音和界面均标注英文。商店页当前仍显示未解锁，12 月 2 日指 Steam 列出的计划发售日期。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Happy Broccoli Games：Steam 商品页",
+      "url": "https://store.steampowered.com/app/4110770/Apple_Crumble/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本期使用文字卡片，未刊登未经独立评审的配图。"
+  }
+}
