@@ -1,0 +1,54 @@
+{
+  "id": "game-news-pier-pals-1-0-20261203",
+  "slug": "game-news-pier-pals-1-0-20261203",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-03",
+  "title": "桌面钓鱼游戏《Pier Pals》结束抢先体验",
+  "summary": "《Pier Pals》1.0 为能一直挂在屏幕边上的钓鱼小窗增加了河流、北极海域和专用鱼饵。",
+  "tags": [
+    "独立游戏",
+    "Steam",
+    "放置"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "钓鱼在桌面角落继续"
+    },
+    {
+      "type": "paragraph",
+      "text": "Peng-O-Labs 把《Pier Pals》做成一款小窗放置游戏：角色抛竿后，不必反复点击，就能在做别的事时等鱼上钩。鱼有稀有度和品级，钓到后记录进图鉴，也可以挑选放进自己的水族箱。玩家既可单独挂着，也可四人共用一座线上码头。"
+    },
+    {
+      "type": "heading",
+      "text": "1.0 扩充的是收藏和取舍"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者在 Steam 的 1.0 公告中确认结束抢先体验。新版把河流和北极海域加入地图，两处各有自己的鱼种、收集记录和称号。新增的五种专用饵也不只是外观：例如飞蝇饵针对鳟鱼和鲑鱼，鱿鱼钩用于鱿鱼和章鱼。玩家仍然以等待为主，但钓点和鱼饵决定了一轮等待在追哪类收获。Steam 公告显示日期为 12 月 2 日。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Peng-O-Labs：1.0 公告",
+      "url": "https://steamcommunity.com/games/4643120/announcements/detail/716797536413679967",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Steam 商店：玩法与抢先体验信息",
+      "url": "https://store.steampowered.com/app/4643120/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-news-pier-pals-1-0-20261203.svg",
+    "alt": "用不同宽度的水面和小浮标，保留空等一会儿的节奏。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

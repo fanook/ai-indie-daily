@@ -1,0 +1,62 @@
+{
+  "id": "news-mistral-clipstral-20261203",
+  "slug": "news-mistral-clipstral-20261203",
+  "category": "news",
+  "type": "工具档案",
+  "label": "多模态检索",
+  "date": "2026-12-03",
+  "title": "Mistral 的 Clipstral：用一句话找图片和短视频",
+  "summary": "Mistral 在 11 月 30 日发布了开放权重的 Clipstral。它给文字和视觉素材建立可比较的索引，不生成图像，也不直接回答问题。",
+  "tags": [
+    "Mistral",
+    "开放权重",
+    "多模态"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "文字和画面，怎样放进同一次搜索"
+    },
+    {
+      "type": "paragraph",
+      "text": "Clipstral 约有 12.4 亿参数。它把文字、图片和短视频分别变成同样长度的数字向量，再按向量的相似程度排序。例如，在一批没有统一文件名的素材里，用「一个人推开蓝色的门」作查询，候选可以同时包含图片和视频片段。它返回的是相似度所支持的匹配，不是对画面的文字解说。"
+    },
+    {
+      "type": "heading",
+      "text": "视频片段只有一个向量"
+    },
+    {
+      "type": "paragraph",
+      "text": "模型会先处理每帧画面，再合并帧之间的信息，最后给整段片段算出一个向量。官方示例均匀抽取 16 帧；训练素材主要是约一分钟以内的片段。长视频里的短暂动作如果恰好落在采样帧之间，这套方法就可能漏掉；也不能从一个片段的相似度直接得出准确时间点。"
+    },
+    {
+      "type": "heading",
+      "text": "小模型对照下的结果"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Mistral 用 37 项数据集做的零样本对照中，Clipstral 的图文检索和视频检索首位命中率平均为 80.2% 和 64.0%。两项均领先该表中 40 亿参数以内的对照模型，但低于表中约 81 亿参数的 Qwen3-VL 参考模型。结果取各模型在每个数据集上的最佳输入分辨率与变换，不能当作任意素材库的命中率。权重与推理代码按 Apache 2.0 提供。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Mistral 发布说明",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "Mistral 官方模型卡：输入、评测与许可",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/news-mistral-clipstral-20261203.svg",
+    "alt": "暖赭斜面与青绿色曲面隔空相对，两道浅色细线从中穿过。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

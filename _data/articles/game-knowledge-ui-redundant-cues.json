@@ -1,0 +1,62 @@
+{
+  "id": "game-knowledge-ui-redundant-cues",
+  "slug": "game-knowledge-ui-redundant-cues",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏美术",
+  "date": "2026-12-03",
+  "title": "游戏界面为什么不能只靠颜色说话？",
+  "summary": "颜色能帮人快速扫一眼，但也可能让两种状态在某些画面里看起来一样。形状、图标和文字可以保留颜色丢掉的信息。",
+  "tags": [
+    "游戏UI",
+    "可访问性",
+    "视觉设计"
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "有两种不同的看不清"
+    },
+    {
+      "type": "paragraph",
+      "text": "一组按钮的字如果和背景太接近，这是前景与背景的对比不足。另一种问题是按钮都很醒目，但只靠红与绿区分可用和不可用：能看见按钮，不等于能分辨它现在是哪一种状态。提高亮度对比有助于前一种，未必足以解决后一种。"
+    },
+    {
+      "type": "heading",
+      "text": "让另一条线索也带着同一种信息"
+    },
+    {
+      "type": "paragraph",
+      "text": "视觉线索冗余不是把界面填满，而是让一个关键区别不只存在于色相里。两个同形圆点如果只换颜色，辨认全靠颜色；若其中一个有勾，另一个有短横，两者即使在灰度下也还能区分。符号如果有歧义，文字可以进一步明确它表示已完成、未达成还是不可操作。"
+    },
+    {
+      "type": "heading",
+      "text": "《Grounded》里，同一行信息分了几层"
+    },
+    {
+      "type": "paragraph",
+      "text": "微软的 Xbox 无障碍指南以《Grounded》为例：闪电、水滴、食物和心形区分不同状态量，颜色则进一步帮助扫视；制作界面里，缺料的红色提示并不独自说明数量，库存文字也写着有几份。形状回答这是哪一种信息，文字回答具体状态，颜色让人更快注意到它。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "微软 Xbox 无障碍指南 103：多种信息线索",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "微软 Xbox 无障碍指南 102：对比度",
+      "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-knowledge-ui-redundant-cues.svg",
+    "alt": "几枚形态不同的压印在低饱和底色下仍保持可分辨。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}
