@@ -1,0 +1,53 @@
+{
+  "id": "game-knowledge-unity-lod-crossfade",
+  "slug": "game-knowledge-unity-lod-crossfade",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 引擎",
+  "date": "2026-12-05",
+  "title": "远处的树为什么会跳一下？Unity 如何切换模型细节",
+  "summary": "模型细节层级由物体占屏大小触发。渐变让两套网格的交接不突兀，但在交接区里，两套网格都要绘制。",
+  "tags": [
+    "Unity 6",
+    "渲染",
+    "LOD"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "细节层级（LOD）是同一个物体的多套渲染表示。以 Unity 6.0 的 LOD Group 为例，切换依据不是固定几米，而是物体的屏幕空间高度与视图高度的比例。透视镜头往后退，树占屏比例变小；原地拉近镜头，树又可能占得更大，改变生效的层级。"
+    },
+    {
+      "type": "heading",
+      "text": "树冠轮廓不一样，硬切就会跳"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设近处的树把枝叶拆成很多簇，远处的版本只保留几团更大的叶片。两套都呈现同一棵树，但外缘、叶片空隙和阴影未必对得上。一过阈值就整套替换，这些差异会同一帧出现，特别容易在横向移动的镜头中看到。Unity 文档用树的 LOD 预览展示了这种层级交接。"
+    },
+    {
+      "type": "heading",
+      "text": "渐变把替换摊开，不会让第二套网格免费"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 的 Cross Fade 可以让当前与下一层同时绘制，一方权重由一降到零，另一方反过来。屏幕抖动遮罩或透明度可用于呈现这种交接，具体效果取决于着色器；最后一层结束时可以只淡出。过渡的代价是两套表示会短暂重叠；若同一片树在同一段镜头运动里一起切换，额外绘制也可能集中在那几帧。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0：LOD Group 组件参考",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-knowledge-unity-lod-crossfade.svg",
+    "alt": "一片铅绿色弧形与另一片更平整的棕色弧形层叠，在浅色底上留下窄缝。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

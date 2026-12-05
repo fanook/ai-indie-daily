@@ -1,0 +1,53 @@
+{
+  "id": "game-news-bubble-tea-simulator-early-access-20261204",
+  "slug": "game-news-bubble-tea-simulator-early-access-20261204",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-04",
+  "title": "《Bubble Tea Simulator》在 Steam 开启抢先体验",
+  "summary": "CodeSensus Games 把奶茶配方挂在工作台上。玩家可独自营业，也可最多六人联机，在同一间店分担点单、煮料和补货。",
+  "tags": [
+    "Steam",
+    "抢先体验",
+    "合作游戏"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Steam 发售栏把《Bubble Tea Simulator》的抢先体验日期列为 12 月 4 日，页面已可购买。该页美元报价显示原价 12.99 美元、首发优惠价 8.96 美元，优惠标至 12 月 18 日；这是本次所查美元店面显示，并非各区统一价格。"
+    },
+    {
+      "type": "heading",
+      "text": "点单不是交一个成品就算完"
+    },
+    {
+      "type": "paragraph",
+      "text": "按开发者的商店说明，每张单会挂在工作台的票据轨上，茶底、配料或其他制作步骤随操作逐项勾掉。多人时，一边可以在收银台接单，另一边照看珍珠锅或补货；动作与店内物件在同一个第一人称场景里，不是只从菜单分配员工。"
+    },
+    {
+      "type": "heading",
+      "text": "忙完一个班次才写下这一天"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者把营业、补货、升级和开分店纳入当前版本。店铺每晚关门睡觉时保存；商店页还标有 Steam 云存档。系统列表覆盖 Windows、macOS 和 SteamOS／Linux，macOS 最低标为 12，并列出 Apple M1 或四核 Intel Core i5。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：CodeSensus Games 官方商店页与抢先体验说明",
+      "url": "https://store.steampowered.com/app/5606400/Bubble_Tea_Simulator/",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-news-bubble-tea-simulator-early-access-20261204.svg",
+    "alt": "杏粉色背景上，几枚深红的圆落在不规则的米白纸带旁。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

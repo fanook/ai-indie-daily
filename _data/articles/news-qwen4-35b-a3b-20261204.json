@@ -1,0 +1,63 @@
+{
+  "id": "news-qwen4-35b-a3b-20261204",
+  "slug": "news-qwen4-35b-a3b-20261204",
+  "category": "news",
+  "type": "模型发布",
+  "label": "开放权重",
+  "date": "2026-12-04",
+  "title": "Qwen4 放出首批权重，名字里的 35B 算了什么？",
+  "summary": "Qwen4-35B-A3B 的主语言模型有 350 亿参数，每个 token 激活约 30 亿；模型卡还另外列了词组嵌入和多 token 预测参数。",
+  "tags": [
+    "Qwen",
+    "开放权重",
+    "混合专家"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Qwen 团队于 12 月 4 日公布 Qwen4-35B-A3B 权重，Hugging Face 官方集合同时列有常规版和 FP8 版，团队也在 ModelScope 发布。模型有视觉编码器，接收文字与图像等输入，输出为文字。"
+    },
+    {
+      "type": "heading",
+      "text": "350 亿、30 亿和 570 亿不是同一个口径"
+    },
+    {
+      "type": "paragraph",
+      "text": "模型卡写的是主语言模型 350 亿参数，其中每个 token 激活约 30 亿；另有 200 亿 n-gram 嵌入和 20 亿多 token 预测参数。三项相加，就是 Hugging Face 列表里显示的约 570 亿。混合专家模型的路由器会为每个 token 选部分专家参与计算，没参与这个 token 的专家权重并没有从模型中消失，所以不能把「激活 30 亿」直接理解成 30 亿参数模型的部署空间。"
+    },
+    {
+      "type": "heading",
+      "text": "百万上下文是容量，不是速度"
+    },
+    {
+      "type": "paragraph",
+      "text": "模型卡给出的原生上下文上限是 1,048,576 个 token。它交替使用两种机制：线性层把历史信息压进状态，稀疏注意力层用轻量索引选取一部分上下文块，而不是每次都扫描全部历史。这个上限说明模型可接收的序列规模，不说明任意设备都能在同样时间或内存预算下处理满长输入。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Qwen 团队：Qwen4 发布记录",
+      "url": "https://github.com/QwenLM/Qwen4",
+      "accessed": "2026-12-05"
+    },
+    {
+      "title": "Qwen 团队：Qwen4-35B-A3B 模型卡",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B?local-app=vllm",
+      "accessed": "2026-12-05"
+    },
+    {
+      "title": "Qwen 团队：Qwen4 官方权重集合",
+      "url": "https://huggingface.co/collections/Qwen/qwen4",
+      "accessed": "2026-12-05"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/news-qwen4-35b-a3b-20261204.svg",
+    "alt": "蓝黑底上的几片银灰纸沿同一方向排开，一道淡珊瑚色切口从中穿过。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}
