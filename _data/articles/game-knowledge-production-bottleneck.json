@@ -1,0 +1,58 @@
+{
+  "id": "game-knowledge-production-bottleneck",
+  "slug": "game-knowledge-production-bottleneck",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "玩法与数值",
+  "date": "2026-12-06",
+  "title": "机器都在转，为什么工厂产量没变？",
+  "summary": "串联生产线的长期产量受最紧的环节限制。堆货和空等看起来相反，却可能来自同一个瓶颈。",
+  "tags": [
+    "核心循环",
+    "瓶颈",
+    "产能"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "生产线的瓶颈是限制最终产量的环节。这里的产量指一段足够长的时间里完成了多少，而不是第一件货多久到手。假如产品要依次经过加工、搬运、装配，即使其中两步很快，第三步来不及处理，整条线也无法长期按照快的两步出货。"
+    },
+    {
+      "type": "heading",
+      "text": "堆货发生在瓶颈前，空等可能发生在瓶颈后"
+    },
+    {
+      "type": "paragraph",
+      "text": "设一条假想生产线，每件成品只需搬运一件原料；加工每秒能供 20 件，搬运能送 15 件，装配能吃下 18 件，而且需求充足。起跑后，搬运前会越堆越多，或在缓冲区满时使加工停机；装配则有余力却等不到料。长期成品上限是每秒 15 件。若只把加工提到 25，成品上限不动；把搬运提到 30，限制才会移到每秒 18 件的装配。"
+    },
+    {
+      "type": "heading",
+      "text": "《异星工厂》的传送带把这个上限摆在眼前"
+    },
+    {
+      "type": "paragraph",
+      "text": "《异星工厂》基础传送带双道铺满时，每游戏秒最多送过 15 个未堆叠物品。物品间距和带速共同决定这个上限；Wube 曾在带速不变的情况下缩短物品间距，把该值从约 13.33 提到 15。只有传送带原本限制了整条线，这份运力才会变成更多成品；如果供料不足或下游来不及接，传送带的上限不是实际流量。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wube：Friday Facts #276，传送带物品间距",
+      "url": "https://www.factorio.com/blog/post/fff-276",
+      "accessed": "2026-12-06"
+    },
+    {
+      "title": "Factorio Wiki：传送带速度、密度和吞吐量",
+      "url": "https://wiki.factorio.com/Transport_belts/Physics",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-knowledge-production-bottleneck.svg",
+    "alt": "长条纸带从稠密的陶红圆片中穿过窄口，另一侧的小形状彼此疏离。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

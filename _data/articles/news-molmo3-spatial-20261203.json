@@ -1,0 +1,58 @@
+{
+  "id": "news-molmo3-spatial-20261203",
+  "slug": "news-molmo3-spatial-20261203",
+  "category": "news",
+  "type": "模型发布",
+  "label": "多模态",
+  "date": "2026-12-03",
+  "title": "Ai2 发布 Molmo 3：隔一个角度，还能找到同一个点",
+  "summary": "Molmo 3 把跨视角定位、距离估计和图像分割纳入同一视觉语言模型，开放 4B、8B 权重及配套数据和代码。",
+  "tags": [
+    "Ai2",
+    "视觉语言模型",
+    "空间理解"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "艾伦人工智能研究所（Ai2）12 月 3 日发布 Molmo 3。它保留前代处理普通图像与视频的能力，也能按文字指令返回目标的点、分割轮廓或三维包围框。发布包括 4B 和 8B 权重、训练数据与代码，Ai2 也提供了在线演示。"
+    },
+    {
+      "type": "heading",
+      "text": "同一处位置，在两张图里不一定长得一样"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设同一间屋子从门口和窗旁各拍一张。任务不是分别找一把椅子，而是把第一张图里指定的椅背一角，对应到第二张图的同一处；第二个角度若被桌子挡住，还要区分这个点被遮住和看得见。Ai2 把这类任务列为多视角指点，与单图找物不同。"
+    },
+    {
+      "type": "heading",
+      "text": "评测分开检验位置、距离和表面方向"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ai2 报告称，8B 版在所测的指定点深度、表面朝向任务上超过其比较中的闭源模型，在多数多视角指点评测中也领先。这里的深度是给定位置的距离估计，表面朝向是判断那一小块表面朝哪边；两项都是专项评测，不代表模型已能把任意视频重建成可编辑的三维场景。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ai2：Molmo 3 发布说明",
+      "url": "https://allenai.org/blog/molmo3",
+      "accessed": "2026-12-06"
+    },
+    {
+      "title": "Ai2：Molmo 3 技术报告",
+      "url": "https://allenai.org/papers/molmo3",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/news-molmo3-spatial-20261203.svg",
+    "alt": "三枚错位的紫色薄片共享一个橙色切口。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

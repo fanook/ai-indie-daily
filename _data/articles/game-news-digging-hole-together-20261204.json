@@ -1,0 +1,54 @@
+{
+  "id": "game-news-digging-hole-together-20261204",
+  "slug": "game-news-digging-hole-together-20261204",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-04",
+  "title": "《A Game About Digging A Hole Together》登陆 Steam，最多四人一起挖",
+  "summary": "合作新作保留挖掘、卖资源和升级装备的循环，改在海滩寻宝；可单人玩，也支持最多四人线上合作。",
+  "tags": [
+    "Steam",
+    "合作游戏",
+    "模拟"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Mi’pu’mi Games 开发的《A Game About Digging A Hole Together》12 月 4 日在 Steam 发售，发行方为 rokaplay Select 和 Shochiku。这是单独销售的合作新作，不是原作的多人更新。Steam 美元店面本次显示单买 5.99 美元，各地区定价可能不同。"
+    },
+    {
+      "type": "heading",
+      "text": "从住宅花园到海滩"
+    },
+    {
+      "type": "paragraph",
+      "text": "原版的起点是一座新买房子的花园，新作换成了海滩。按开发者介绍，玩家挖出资源后卖掉，所得用于升级装备，再继续向下找埋藏的宝藏；合作版把这套挖掘循环放进一至四人同玩的模式里。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 页面标有单人、线上合作和跨平台多人功能，并列出简体中文界面。Steam 所列最低系统为 Windows 10／11 64 位。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：A Game About Digging A Hole Together",
+      "url": "https://store.steampowered.com/app/4018610/A_Game_About_Digging_A_Hole_Together/",
+      "accessed": "2026-12-06"
+    },
+    {
+      "title": "Steam：原版 A Game About Digging A Hole",
+      "url": "https://store.steampowered.com/app/3244220/A_Game_About_Digging_A_Hole/",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/game-news-digging-hole-together-20261204.svg",
+    "alt": "浅蓝天际线下，沙色地层向下收拢，在深色处露出一小颗暖黄形状。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}
