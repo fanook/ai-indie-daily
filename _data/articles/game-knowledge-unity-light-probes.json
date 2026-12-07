@@ -1,0 +1,58 @@
+{
+  "id": "game-knowledge-unity-light-probes",
+  "slug": "game-knowledge-unity-light-probes",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 引擎",
+  "date": "2026-12-07",
+  "title": "灯是烘焙的，动起来的角色怎么跟着变亮？",
+  "summary": "光照贴图记录墙面和地板上的光；光照探针记录空间中的光，让移动物体能在不同位置接到不同的环境色。",
+  "tags": [
+    "Unity",
+    "光照探针",
+    "间接光"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "光照贴图和光照探针都可以存预先算好的光照，但记录的位置不同。贴图把光存到固定表面，墙上某块砖亮不亮可以从贴图查到。探针把光存到场景空间中的采样点，角色走起来时，照在它身上的间接光可以由它当前位置附近的探针估算。"
+    },
+    {
+      "type": "heading",
+      "text": "物体移动，附近的样本权重跟着变"
+    },
+    {
+      "type": "paragraph",
+      "text": "以 Unity 6.0 文档描述的普通 Light Probes 为例，系统用采样点划分空间，根据物体在其中的位置插值，而不是在进入新区域时把旧颜色硬切成新颜色。这里估算的是环境与反弹光，不相当于在运行时重新计算墙壁与角色之间所有的光线，也不能代替实时高光或阴影。"
+    },
+    {
+      "type": "heading",
+      "text": "同一件白物体，在两间房有不同颜色"
+    },
+    {
+      "type": "paragraph",
+      "text": "举一个假想场景：白色机器人从暖灯房走向蓝色走廊。房内地板的暖色已记在光照贴图里；机器人表面的暖色则来自附近的空间样本。越接近走廊，走廊侧样本权重越高，它就越偏蓝。如果过渡区采样过疏，亮房和暗房的数据在不该混合的地方混合，隔墙的一侧也可能透出另一侧的颜色。墙上的贴图仍正确，并不排除角色身上出现这种漏光。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 手册：用 Light Probes 预计算间接光",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/direct-and-indirect-lighting/light-probes",
+      "accessed": "2026-12-07"
+    },
+    {
+      "title": "Unity 6.0 手册：Light Probes 和移动物体",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/direct-and-indirect-lighting/light-probes/moving-objects",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-light-at-the-jamb-20261207.svg",
+    "alt": "靛蓝空间里，一道细长暖光从门框边投到地板上"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

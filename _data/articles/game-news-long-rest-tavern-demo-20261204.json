@@ -1,0 +1,63 @@
+{
+  "id": "game-news-long-rest-tavern-demo-20261204",
+  "slug": "game-news-long-rest-tavern-demo-20261204",
+  "category": "game-news",
+  "type": "试玩消息",
+  "label": "Steam 发行",
+  "date": "2026-12-04",
+  "title": "《长休酒馆》上线 Steam 试玩：英雄出门探险，玩家留下经营",
+  "summary": "《龙与地下城》衍生游戏把冒险带回店里：客人带回的战利品可以成为菜单食材。正式版计划于 2027 年 1 月 21 日推出。",
+  "tags": [
+    "Steam",
+    "经营模拟",
+    "试玩"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Homo Ludens 开发、Dotemu 发行的《Dungeons & Dragons: Long Rest Tavern》已在 Steam 提供免费试玩。Steam 把试玩的上线标作 12 月 3 日，按北京时间已是 12 月 4 日；正式版是另一项，商店页标出的计划日期为 2027 年 1 月 21 日。"
+    },
+    {
+      "type": "heading",
+      "text": "把探险的结果放回店里"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店介绍中，玩家负责菜单、房间、库存与员工。食材既能进货，也能来自店里派出的冒险队；派遣结果受掷骰影响。这里探险不是另一条独立的主线，而是给店内经营补充货源。开发方还介绍，声望提高会解锁菜谱和工作台，扩建后可以加客房和菜园。"
+    },
+    {
+      "type": "heading",
+      "text": "试玩与正式版的范围"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 正式版页标为单人游戏，系统要求列出 Windows 10 起步，并将简体中文标为界面语言。商店描述的是正式版设计，不代表试玩包含所有菜谱、装饰和扩建。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dotemu：《长休酒馆》产品页",
+      "url": "https://www.dotemu.com/games/dungeons-dragons-long-rest-tavern/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "title": "Steam：《长休酒馆》商店与下载入口",
+      "url": "https://store.steampowered.com/app/2837690/Dungeons_Dragons_Long_Rest_Tavern/",
+      "accessed": "2026-12-07"
+    },
+    {
+      "title": "SteamDB：试玩版发行时间记录",
+      "url": "https://steamdb.info/app/4978340/",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-late-place-setting-20261207.svg",
+    "alt": "深棕桌面上一块折起的布、一只不规则的陶盘和一粒琥珀色小点"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}

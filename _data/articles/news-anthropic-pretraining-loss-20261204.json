@@ -1,0 +1,61 @@
+{
+  "id": "news-anthropic-pretraining-loss-20261204",
+  "slug": "news-anthropic-pretraining-loss-20261204",
+  "category": "news",
+  "type": "研究动态",
+  "label": "模型评估",
+  "date": "2026-12-04",
+  "title": "Anthropic 公开预训练损失曲线：预测更准，不等于任务做得更好",
+  "summary": "两条曲线衡量的不是同一件事。一项看模型预测文字的能力，另一项看后训练结束后，它实际能完成哪些任务。",
+  "tags": [
+    "Anthropic",
+    "模型评估",
+    "预训练"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12 月 4 日，Anthropic 联合创始人兼首席科学家 Jared Kaplan 公布了该公司的预训练损失趋势，并回应 OpenAI 首席科学家 Jakub Pachocki 此前提出的想法：把预训练损失等指标，作为观察前沿模型能力增长速度的依据。此次发布是研究披露，不是新模型上线。"
+    },
+    {
+      "type": "heading",
+      "text": "预训练损失量的是下一词元预测"
+    },
+    {
+      "type": "paragraph",
+      "text": "预训练时，模型根据已有内容为下一词元分配概率。平均而言，正确答案被赋予的概率越低，损失越高。它能在模型接受后训练之前持续跟踪，也不会像一套固定题库那样，一接近满分就很难再区分后续进展。"
+    },
+    {
+      "type": "heading",
+      "text": "两类分数为何会分叉"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kaplan 的对照里，OpenAI o1 和 GPT‑4o 在公开曲线中被画成同一损失点，但 Anthropic 内部综合能力指标 AECI 分别为 142.5 和 127。后训练可以改善解题或使用工具等能力，而预训练阶段记录的损失不会因此改写。这个对照并不是说所有分差都能归因于某一种训练手段。"
+    },
+    {
+      "type": "heading",
+      "text": "两家曲线不能直接排名"
+    },
+    {
+      "type": "paragraph",
+      "text": "两家分别用自己的代码样本测损失，横纵尺度不能拿来给两家公司排位。综合能力图的条件也不对等：Claude 使用 Anthropic 的内部最佳设置，OpenAI 模型使用公开设置。Kaplan 主张把预训练损失、训练后的任务表现和独立评估合起来看；这是研究者提出的方案，并非已经实施的行业规则。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic：Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "accessed": "2026-12-07"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/editorial-two-calibrations-20261207.svg",
+    "alt": "浅底面上两条深紫与暗金轨迹经过一道错位窄缝"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
+}
