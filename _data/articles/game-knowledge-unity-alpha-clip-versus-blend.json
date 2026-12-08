@@ -1,0 +1,53 @@
+{
+  "id": "game-knowledge-unity-alpha-clip-versus-blend",
+  "slug": "game-knowledge-unity-alpha-clip-versus-blend",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 引擎",
+  "date": "2026-12-08",
+  "title": "为什么树叶能剪出镂空，玻璃却要和背景混色？",
+  "summary": "同样使用 Alpha，裁切问的是“这个像素要不要画”，透明混合问的是“这个像素和背景各占多少”。",
+  "tags": [
+    "Unity",
+    "材质",
+    "透明渲染"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Alpha 是给像素附上的一个数，通常在 0 到 1 之间。在 Unity 6.0 的 URP 里，Alpha 裁切和透明混合都能用到这个数，却是两种不同的操作：裁切是在丢与留之间做判断，混合则把前景的颜色叠到已经画出来的背景上。"
+    },
+    {
+      "type": "heading",
+      "text": "树叶的洞是没画，玻璃后的景是混出来的"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设一片树叶画在矩形面片上，叶脉周围的纹理 Alpha 是 1，矩形的空白处是 0，边缘则有过渡。在不透明表面上设 0.5 的裁切阈值，低于阈值的像素被丢弃，留下的叶面按不透明像素处理。玻璃不同：如果用普通 Alpha 混合，Alpha 为 0.25 的玻璃颜色会和后方景色共同出现在这同一个像素里。用裁切代替混合，只会让这块区域消失或实打实地挡住背景。"
+    },
+    {
+      "type": "heading",
+      "text": "两块玻璃重叠时，先画谁也会改变颜色"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设两块不同颜色的玻璃各有一半的不透明度。先画蓝玻璃，再画黄玻璃，黄色会占最终像素的一半；顺序反过来，蓝色占一半。Unity 的 URP Lit Shader Graph 默认让不透明物体写入深度，透明物体默认不写入深度。纯裁切的不透明叶片可以靠深度决定遮挡；透明物体则常按物体顺序绘制，两个透明面彼此交叉时，一整件物体一个排序就可能不够。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0：URP Lit Shader Graph 的裁切、混合与深度写入",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/lit",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Unity 6.0：ShaderLab Blend",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/writing-shader-blending-modes.html",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本期采用文字卡片。"
+  }
+}

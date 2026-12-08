@@ -1,0 +1,48 @@
+{
+  "id": "game-news-that-damn-grass-demo-20261205",
+  "slug": "game-news-that-damn-grass-demo-20261205",
+  "category": "game-news",
+  "type": "试玩消息",
+  "label": "Steam 发行",
+  "date": "2026-12-05",
+  "title": "《That Damn Grass》上线试玩：四个机器人从指甲剪开始割草",
+  "summary": "剪下的草能换工具，工具可以传给队友；丢在草坪里的戒指把一连串小升级串了起来。",
+  "tags": [
+    "Steam",
+    "合作模拟",
+    "试玩"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Polygon Paradise Studio 在 Steam 发布了免费试玩《That Damn Grass Demo》，商店标注日期为 12 月 5 日。可以单人游玩，也可最多四人线上合作；试玩页面列出简体中文界面。"
+    },
+    {
+      "type": "heading",
+      "text": "草屑不是清理完就消失"
+    },
+    {
+      "type": "paragraph",
+      "text": "按试玩介绍，玩家是一群被派来找结婚戒指的廉价机器人。起步时只有一把指甲剪，剪下的草得收集起来，收入可换更趁手的工具。工具列表从手剪延伸到电动修剪设备和可驾驶的割草机。戒指是任务目标，收草和换工具则构成反复发生的工作。"
+    },
+    {
+      "type": "heading",
+      "text": "联机分工没有锁在角色上"
+    },
+    {
+      "type": "paragraph",
+      "text": "工具是可以捡起、放下和转交的物件。一台机器人割，另一台收草，第三台把草运走；也可以各选一块地。开发者还描述了队友没电时被带回充电点的情形。这里说的是已上线的试玩，不是正式版发售。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：That Damn Grass Demo 免费试玩与语言支持",
+      "url": "https://store.steampowered.com/app/5645990/That_Damn_Grass_Demo/",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本期采用文字卡片。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "news-amazon-ergo-20261201",
+  "slug": "news-amazon-ergo-20261201",
+  "category": "news",
+  "type": "模型更新",
+  "label": "AI 编程",
+  "date": "2026-12-01",
+  "title": "亚马逊发布开放权重编程模型 Ergo 1.0，Bedrock 不提供单区域推理",
+  "summary": "这款模型支持文本、工具调用和百万词元上下文；下载权重自行部署，与使用 AWS 托管服务是两条不同的途径。",
+  "tags": [
+    "Amazon",
+    "代码模型",
+    "开放权重"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "亚马逊于 12 月 1 日发布 Ergo 1.0。它是面向软件工程和多步骤任务的文本模型：助手可以请求外部工具，再读入工具返回的结果继续处理。文件读取、运行测试等动作仍由接入工具执行，不是模型直接访问电脑。"
+    },
+    {
+      "type": "heading",
+      "text": "每一步只调用部分参数"
+    },
+    {
+      "type": "paragraph",
+      "text": "按 AWS 模型卡的口径，Ergo 是混合专家模型，总计约 1.1 万亿参数，每个词元激活约 550 亿参数。后一个数字反映单个词元参与计算的参数规模，不是自行托管时要存放的完整权重规模。模型卡列出约 100 万词元的上下文上限和 131,072 个词元的单次输出上限，两者不是同一个限制。"
+    },
+    {
+      "type": "heading",
+      "text": "托管与自行部署的区别"
+    },
+    {
+      "type": "paragraph",
+      "text": "权重可在 Hugging Face 下载。Bedrock 的托管版按推理配置定价：截至 12 月 8 日，全球跨区按需价为每百万输入词元 1 美元、输出 3 美元，美国跨区分别为 1.10 和 3.30 美元。AWS 不提供单区域路由，也不在中国区域提供该服务。美国跨区只在其列出的美国区域间路由，全球配置的处理范围则更广。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AWS 发布公告",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+      "accessed": "2026-12-08"
+    },
+    {
+      "title": "Amazon Bedrock：Ergo 1.0 模型卡",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本期采用文字卡片。"
+  }
+}
