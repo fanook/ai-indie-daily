@@ -18,6 +18,17 @@
       "text": "Homo Ludens 开发、Dotemu 发行的《Dungeons & Dragons: Long Rest Tavern》已在 Steam 提供免费试玩。Steam 把试玩的上线标作 12 月 3 日，按北京时间已是 12 月 4 日；正式版是另一项，商店页标出的计划日期为 2027 年 1 月 21 日。"
     },
     {
+      "type": "image",
+      "src": "./assets/editorial/long-rest-tavern-cooking.webp",
+      "alt": "烹饪界面里，一座锅炉旁显示食材和巨蟹天妇罗的配方",
+      "caption": "官方实机截图：菜单中的巨蟹天妇罗。图源：Dotemu / Homo Ludens；不代表试玩版包含该菜谱。"
+    },
+    {
+      "type": "link",
+      "text": "Dotemu 官方媒体包：酒馆、员工及烹饪截图",
+      "url": "https://www.dotemu.com/PressKit/project/Games/DungeonsAndDragonsLongRestTavern"
+    },
+    {
       "type": "heading",
       "text": "把探险的结果放回店里"
     },
@@ -49,15 +60,23 @@
       "title": "SteamDB：试玩版发行时间记录",
       "url": "https://steamdb.info/app/4978340/",
       "accessed": "2026-12-07"
+    },
+    {
+      "title": "Dotemu：官方媒体包与实机截图",
+      "url": "https://www.dotemu.com/PressKit/project/Games/DungeonsAndDragonsLongRestTavern",
+      "accessed": "2026-12-09"
     }
   ],
   "cover": {
-    "src": "./assets/covers/editorial-late-place-setting-20261207.svg",
-    "alt": "深棕桌面上一块折起的布、一只不规则的陶盘和一粒琥珀色小点"
+    "src": "./assets/editorial/long-rest-tavern-floor.webp",
+    "alt": "等距视角下，客人坐在灯光暖暗的酒馆里，角色在桌旁活动"
   },
   "coverProvenance": {
-    "status": "original",
-    "kind": "editorial-illustration",
-    "credit": "AI × INDIE LAB 原创"
+    "status": "verified",
+    "kind": "official-material",
+    "sourceURL": "https://www.dotemu.com/PressKit/project/Games/DungeonsAndDragonsLongRestTavern",
+    "sourceTitle": "Dotemu：《Dungeons & Dragons: Long Rest Tavern》媒体包",
+    "accessed": "2026-12-09",
+    "rightsNote": "发行商官方新闻媒体包面向作品报道提供独立的截图栏目及批量下载；图源署名 Dotemu / Homo Ludens，限本作配图。"
   }
 }

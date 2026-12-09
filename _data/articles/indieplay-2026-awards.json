@@ -18,6 +18,11 @@
       "text": "这次颁了哪些奖"
     },
     {
+      "type": "link",
+      "text": "《浣熊推币机》Steam 官方实机截图",
+      "url": "https://store.steampowered.com/app/3784030/"
+    },
+    {
       "type": "paragraph",
       "text": "第 12 届 indiePlay 中国独立游戏大赛于 11 月 22 日在上海 WePlay Expo 舞台颁奖。4Gamer 现场报道与游戏茶馆均记载，本届收到 700 多份投稿，最高奖 indiePlay Award 没有选出得主。这个数字是赛事投稿量，不是当年国产独游的发行量。"
     },
@@ -55,6 +60,13 @@
       "accessed": "2026-11-25"
     }
   ],
-  "cover": {"src": "./assets/covers/indieplay-2026-awards-editorial.svg", "alt": "空荡的暗厅里，一束暖光从门缝斜照到地板上。"},
-  "coverProvenance": {"status": "original", "kind": "editorial-illustration", "credit": "AI × INDIE LAB 原创"}
+  "cover": {
+    "src": "./assets/covers/indieplay-2026-awards-editorial.svg",
+    "alt": "空荡的暗厅里，一束暖光从门缝斜照到地板上。"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  }
 }
