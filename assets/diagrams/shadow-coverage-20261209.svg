@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="255" viewBox="0 0 720 255">
+<rect width="720" height="255" rx="18" fill="#f3eee2"/>
+<defs><pattern id="tiles" x="58" width="12.5" height="32" patternUnits="userSpaceOnUse"><rect width="12.5" height="32" fill="#72968e"/><path d="M12.5 0v32" stroke="#fcf5df" stroke-width="2"/></pattern><pattern id="wide" x="58" width="50" height="32" patternUnits="userSpaceOnUse"><rect width="50" height="32" fill="#72968e"/><path d="M50 0v32" stroke="#fcf5df" stroke-width="2"/></pattern></defs>
+<g fill="#254b49" font-family="sans-serif" font-weight="600" font-size="23">
+<text x="58" y="55">近区 · 8 m</text><text x="58" y="148">远区 · 32 m</text>
+</g>
+<rect x="58" y="67" width="100" height="33" fill="url(#tiles)"/>
+<rect x="58" y="160" width="400" height="33" fill="url(#wide)"/>
+<g fill="none" stroke="#254b49" stroke-width="2"><path d="M58 67h100v33H58zM58 160h400v33H58z"/><path d="M58 113v7h100v-7M58 206v7h400v-7"/></g>
+<g fill="#254b49" font-size="22" font-family="sans-serif"><text x="482" y="91">同样 8 格</text><text x="482" y="184">同样 8 格</text></g>
+</svg>

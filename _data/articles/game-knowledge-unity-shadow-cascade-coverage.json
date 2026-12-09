@@ -1,0 +1,67 @@
+{
+  "id": "game-knowledge-unity-shadow-cascade-coverage",
+  "slug": "game-knowledge-unity-shadow-cascade-coverage",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 渲染",
+  "date": "2026-12-09",
+  "title": "同一束阳光，为什么脚边的影子需要更多像素？",
+  "summary": "实时方向光用阴影贴图判断遮挡。级联阴影按相机距离划分覆盖区，让近处保留更密的采样。",
+  "tags": [
+    "Unity",
+    "级联阴影",
+    "灯光"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "一根路灯杆在脚边投下的影子，可能比远街整排路灯的影子更显锯齿。原因不一定是模型粗：在透视相机里，近处地面的同样一小段距离占更多屏幕像素。分给这段地面的阴影贴图采样若太稀，一个粗阶梯就会被放大。"
+    },
+    {
+      "type": "heading",
+      "text": "先从光源看，再回到相机画面"
+    },
+    {
+      "type": "paragraph",
+      "text": "实时阴影贴图记录从光源方向看去，挡在最前面的表面深度。画地面时，再把这个位置映射到贴图里，比较它和已记录遮挡表面的深度。落在遮挡物后方的点被判为阴影。贴图采样不足时，相邻多个屏幕像素可能共享同一段粗略的深度信息。这种锯齿和屏幕分辨率不够产生的轮廓锯齿，并不是一回事。"
+    },
+    {
+      "type": "heading",
+      "text": "级联把近处和远处分开覆盖"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 的级联阴影针对方向光。它按摄像机距离划分可见范围，近区只需要覆盖较小的空间，可以得到更密的阴影采样；远区用较粗的采样覆盖更大的空间。假设两块贴图各有 512 个横向采样点，一块覆盖地面 8 米，另一块覆盖 32 米，那么每个采样点分别对应约 1.6 厘米和 6.3 厘米。真实覆盖范围随相机和光线变化，这只是解释密度的例子。"
+    },
+    {
+      "type": "image",
+      "src": "./assets/diagrams/shadow-coverage-20261209.svg",
+      "alt": "两行各八格，近区覆盖八米，远区覆盖三十二米，远处每格宽度为近处四倍。",
+      "caption": "示意图把采样数简化为两边各 8 格，只比较覆盖宽度。"
+    },
+    {
+      "type": "heading",
+      "text": "分区不是免费加清晰度"
+    },
+    {
+      "type": "paragraph",
+      "text": "生成更多分区的贴图会增加阴影渲染工作，同一个遮挡物如果影响不止一个分区，也可能参与多次绘制。级联分配与阴影绘制距离也不同：前者划分覆盖范围内的细节，后者规定实时阴影能画到多远。即使两条街都在这个范围内，离视点更近的那条仍可能分到更细的阴影。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6：级联阴影与透视采样",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/lighting-overview/shadows/shadow-realtime/shadow-cascades/shadow-cascades",
+      "accessed": "2026-12-09"
+    },
+    {
+      "title": "Unity：阴影贴图与相机视锥的关系",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/lighting-overview/shadows/shadow-realtime/shadow-cascades/implementation-details",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本篇采用文字卡片。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "game-news-worker-7549-steam-20261208",
+  "slug": "game-news-worker-7549-steam-20261208",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "Steam 独立游戏",
+  "date": "2026-12-08",
+  "title": "《Worker: 7549》登陆 Steam：让一台工人机器人逃出废矿",
+  "summary": "Mumenta 自研自发的单人独立游戏于 12 月 8 日发售。Steam 页面列有简体中文界面和字幕。",
+  "tags": [
+    "Steam",
+    "独立游戏",
+    "平台跳跃"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "《Worker: 7549》于 12 月 8 日在 Steam 发售，由 Mumenta 开发并发行。商店页已显示可购买，不是试玩或抢先体验公告。页面列出单人模式、Steam 成就，并标注简体中文支持界面和字幕，全语音列为英语。"
+    },
+    {
+      "type": "heading",
+      "text": "开场在一座战后废矿"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店介绍把 7549 设定为替人类工作的机器人。矿场从工作地点变为反抗据点，战后只剩空置设施与危险。开发者把逃离废矿、借助角色的机动性躲避危险、应对黑暗列为作品的主要内容。Steam 社区给它标注了平台解谜和 2D 等标签；这些标签不代表玩法已经过实测，也不等于商店承诺了某种固定关卡结构。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 系统要求仅列 Windows，最低标注 Windows 10 x64、4 GB 内存。商店显示首发折扣 25%、12 月 22 日结束；所见价格为马来西亚区标价，不据此推断国区定价。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：《Worker: 7549》商店页与系统要求",
+      "url": "https://store.steampowered.com/app/3655100/",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本篇采用文字卡片。"
+  }
+}

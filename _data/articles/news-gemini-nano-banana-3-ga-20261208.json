@@ -1,0 +1,58 @@
+{
+  "id": "news-gemini-nano-banana-3-ga-20261208",
+  "slug": "news-gemini-nano-banana-3-ga-20261208",
+  "category": "news",
+  "type": "模型发布",
+  "label": "视觉创作",
+  "date": "2026-12-08",
+  "title": "Nano Banana 3 API 正式开放：生透明图、拆图层是两回事",
+  "summary": "Google 为图像生成与编辑新增原生透明 PNG、栅格拆层和限定区域编辑。API 仅面向付费层。",
+  "tags": [
+    "Google",
+    "图像编辑",
+    "图层"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google 在 12 月 8 日宣布，Gemini Nano Banana 3 以 gemini-nano-banana-3 在 Gemini API 正式开放。它可通过 Interactions API 或 generateContent 生成和编辑图像，不提供 API 免费层；这是 API 公告，不是对 Gemini 消费者界面开放范围的说明。"
+    },
+    {
+      "type": "heading",
+      "text": "透明图是一个素材，拆层是重新拆解现有画面"
+    },
+    {
+      "type": "paragraph",
+      "text": "原生透明 PNG 自带 Alpha 通道，同一张图可以有不透明的主体和透出的背景。拆层针对的则是一张已经合成的图。官方文档在 v1beta 中描述，一次可返回 3 至 6 张与原图等大的位图：底层把遮住的背景补出来，前景各层保留物体在画布上的位置和比例。以海报为例，挪走前景插画后露出的背景是生成的补画，不是从原始设计稿找回的数据；前景文字也仍然是位图。"
+    },
+    {
+      "type": "heading",
+      "text": "可编辑 SVG 是另一类输出"
+    },
+    {
+      "type": "paragraph",
+      "text": "发布说明另列出分组 SVG 的生成能力，包含文本和组，并附一张展平的 PNG 预览。它与从 PNG 拆出几张栅格层不是同一个操作。官方也把硬蒙版编辑单列为一种功能：黑白蒙版指定允许变化的区域，它不需要先把画面拆成一组图层。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google：Gemini API 12 月 8 日更新记录",
+      "url": "https://aistudio.google.com/docs/changelog#12-08-2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "title": "Google：栅格拆层的输出与限制",
+      "url": "https://aistudio.google.com/docs/image-generation#layer-decomposition",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  },
+  "cover": {
+    "src": "./assets/covers/editorial-folded-transparencies-20261209.svg",
+    "alt": "暖纸底上，浅杏、赭红与深青薄片沿斜线错叠。"
+  }
+}
