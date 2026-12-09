@@ -32,6 +32,11 @@
     {
       "type": "paragraph",
       "text": "举一个假想场景：白色机器人从暖灯房走向蓝色走廊。房内地板的暖色已记在光照贴图里；机器人表面的暖色则来自附近的空间样本。越接近走廊，走廊侧样本权重越高，它就越偏蓝。如果过渡区采样过疏，亮房和暗房的数据在不该混合的地方混合，隔墙的一侧也可能透出另一侧的颜色。墙上的贴图仍正确，并不排除角色身上出现这种漏光。"
+    },
+    {
+      "type": "link",
+      "text": "Unity 实景对照：救护车是否收到红墙反射光",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/direct-and-indirect-lighting/light-probes/moving-objects"
     }
   ],
   "sources": [

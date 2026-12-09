@@ -32,6 +32,17 @@
     {
       "type": "paragraph",
       "text": "《异星工厂》基础传送带双道铺满时，每游戏秒最多送过 15 个未堆叠物品。物品间距和带速共同决定这个上限；Wube 曾在带速不变的情况下缩短物品间距，把该值从约 13.33 提到 15。只有传送带原本限制了整条线，这份运力才会变成更多成品；如果供料不足或下游来不及接，传送带的上限不是实际流量。"
+    },
+    {
+      "type": "image",
+      "src": "./assets/editorial/factorio-belt-circuit-demo.webp",
+      "alt": "俯视实机画面中，传送带横跨画面，沿途两个电路读取点连着两排灯",
+      "caption": "Wube Software 的《异星工厂》0.17 开发画面截帧：两组灯接在同一条带的不同位置。原动画用电路读数展示满载带上物品间距的影响。这是历史开发演示，不是本文独立实测。"
+    },
+    {
+      "type": "link",
+      "text": "Wube 原文：两版传送带的实机动画",
+      "url": "https://www.factorio.com/blog/post/fff-276#belt-item-spacing-klonan"
     }
   ],
   "sources": [

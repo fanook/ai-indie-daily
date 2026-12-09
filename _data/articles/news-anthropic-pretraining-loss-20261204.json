@@ -26,6 +26,11 @@
       "text": "预训练时，模型根据已有内容为下一词元分配概率。平均而言，正确答案被赋予的概率越低，损失越高。它能在模型接受后训练之前持续跟踪，也不会像一套固定题库那样，一接近满分就很难再区分后续进展。"
     },
     {
+      "type": "link",
+      "text": "Anthropic 原文图 1：两家实验室的预训练损失曲线",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
       "type": "heading",
       "text": "两类分数为何会分叉"
     },

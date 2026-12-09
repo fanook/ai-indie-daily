@@ -22,6 +22,11 @@
       "text": "相机把视野之外的物体排除，称为视锥剔除。想象镜头对着走廊，一扇实墙背后有一间摆满家具的房间：家具在镜头视野所覆盖的空间内，却被墙完全挡住。视锥剔除不能回答‘有没有被挡’，遮挡剔除才处理这个问题。只露出一角的物体则不是完全遮挡。"
     },
     {
+      "type": "link",
+      "text": "Unity 手册实景对照：打开或关闭遮挡剔除",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/cameras/occlusion-culling/occlusion-culling"
+    },
+    {
       "type": "heading",
       "text": "用预先计算的可见性换取少画一些东西"
     },

@@ -28,6 +28,11 @@
     {
       "type": "paragraph",
       "text": "Unity 将 Spark 定位为从文字提示出发，再用编辑器调整和发布作品。Unity 在 11 月 16 日宣布收购 Synty Studios，并表示 Synty 的美术素材库会从 Spark 封测阶段纳入。公告说的是素材会进入封测，并没有说明这些素材自动获得可在所有第三方环境使用的授权。"
+    },
+    {
+      "type": "link",
+      "text": "Unity 官方演示：提示词、编辑器界面和作品示例",
+      "url": "https://unity.com/spark"
     }
   ],
   "sources": [

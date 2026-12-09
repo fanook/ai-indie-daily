@@ -26,6 +26,11 @@
       "text": "假设近处的树把枝叶拆成很多簇，远处的版本只保留几团更大的叶片。两套都呈现同一棵树，但外缘、叶片空隙和阴影未必对得上。一过阈值就整套替换，这些差异会同一帧出现，特别容易在横向移动的镜头中看到。Unity 文档用树的 LOD 预览展示了这种层级交接。"
     },
     {
+      "type": "link",
+      "text": "Unity 编辑器实例：LOD 预览、过渡区和切换参数",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/class-LODGroup.html"
+    },
+    {
       "type": "heading",
       "text": "渐变把替换摊开，不会让第二套网格免费"
     },

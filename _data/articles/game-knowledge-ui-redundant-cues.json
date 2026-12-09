@@ -36,6 +36,11 @@
     {
       "type": "paragraph",
       "text": "微软的 Xbox 无障碍指南以《Grounded》为例：闪电、水滴、食物和心形区分不同状态量，颜色则进一步帮助扫视；制作界面里，缺料的红色提示并不独自说明数量，库存文字也写着有几份。形状回答这是哪一种信息，文字回答具体状态，颜色让人更快注意到它。"
+    },
+    {
+      "type": "link",
+      "text": "Xbox 官方实机示例：《Grounded》的制作菜单与 HUD",
+      "url": "https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103"
     }
   ],
   "sources": [
