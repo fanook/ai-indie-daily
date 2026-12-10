@@ -1,0 +1,63 @@
+{
+  "id": "game-news-perfectly-folded-launch-20261209",
+  "slug": "game-news-perfectly-folded-launch-20261209",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-09",
+  "title": "《Perfectly Folded》发售：把搞乱服装店的猫招成店员",
+  "summary": "单人整理游戏在 Steam 发售。玩家从手工叠衣和归位开始，也能招猫分担搬运、叠衣与上架。",
+  "tags": [
+    "Steam",
+    "独立游戏",
+    "整理模拟"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Hollow made 自研自发的《Perfectly Folded》于 12 月 9 日在 Steam 推出。商店页列为 Windows 单人游戏，提供简体中文界面；此前 11 月 3 日推出的试玩版仍可下载。"
+    },
+    {
+      "type": "heading",
+      "text": "整理不是一键清空，而是把衣物按位置放回去"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家从第一人称视角接手一家被猫弄乱的服装店，把衣服叠好、挂回去，再把帽子和鞋摆上货架。按正确位置归类会获得技能点，可解锁一次搬更多、随地叠衣或批量折叠手中同类衣物等能力。开发者说明，基础整理没有计时器或失败判定；陈列模特也可自由换衣。"
+    },
+    {
+      "type": "heading",
+      "text": "制造麻烦的猫，也会接手重复劳动"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店页介绍，猫会触发临时事件，抓住后可雇为叠衣、搬运或上架的帮手。整理进度由手工归位积累，升级再改变一次能处理的衣物数量，部分重复工作因此转交给店员。正式商店页的素材栏可看到店内视角和整理动作。"
+    },
+    {
+      "type": "link",
+      "text": "Hollow made 在 Steam 发布的实机预告及截图",
+      "url": "https://store.steampowered.com/app/5136810/Perfectly_Folded/"
+    },
+    {
+      "type": "link",
+      "text": "Steam 官方试玩页",
+      "url": "https://store.steampowered.com/app/5404440/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文链接开发商在 Steam 的实机图库和视频；未核实截图的站外转载许可。"
+  },
+  "sources": [
+    {
+      "title": "Steam：《Perfectly Folded》正式版",
+      "url": "https://store.steampowered.com/app/5136810/Perfectly_Folded/",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Steam：《Perfectly Folded Demo》",
+      "url": "https://store.steampowered.com/app/5404440/",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

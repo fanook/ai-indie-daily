@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 490" role="img" aria-labelledby="ttl desc">
+<title id="ttl">动态分辨率面积关系</title><desc id="desc">整幅区域分成四乘四共十六格。左上深绿活动区域占三乘三格。</desc>
+<rect width="720" height="490" fill="#f6f1e6"/>
+<rect x="108" y="85" width="504" height="300" rx="1" fill="#e9e1cf" stroke="#665c4b" stroke-width="2"/>
+<rect x="108" y="85" width="378" height="225" fill="#245e54"/>
+<g stroke="#fbf6ea" stroke-width="2" opacity=".75"><path d="M234 85v300 M360 85v300 M486 85v300 M108 160h504 M108 235h504 M108 310h504"/></g>
+<g fill="#245e54" stroke="#245e54" stroke-width="2"><path d="M108 60h378 M108 52v16 M486 52v16 M83 85v225 M75 85h16 M75 310h16"/></g>
+<g font-family="system-ui,sans-serif" font-weight="650" font-size="27" fill="#245e54" text-anchor="middle">
+<text x="297" y="42">75%</text><text x="44" y="207" transform="rotate(-90 44 207)">75%</text></g>
+<g font-family="system-ui,sans-serif" font-size="25" fill="#2d3f37"><rect x="108" y="423" width="25" height="25" fill="#245e54"/><text x="146" y="445">活动区域 56.25%</text><rect x="383" y="423" width="25" height="25" fill="#e9e1cf" stroke="#665c4b"/><text x="421" y="445">未使用的区域</text></g>
+</svg>

@@ -1,0 +1,53 @@
+{
+  "id": "news-openai-inference-water-energy-20261209",
+  "slug": "news-openai-inference-water-energy-20261209",
+  "category": "news",
+  "type": "研究报道",
+  "label": "AI 基础设施",
+  "date": "2026-12-09",
+  "title": "OpenAI 披露推理能耗：单次请求中位数 0.33 Wh，平均值 2.9 Wh",
+  "summary": "报告用 2026 年 7 月的 ChatGPT 和 Codex 样本估算用电与耗水。中位数和平均值的差距，说明高消耗请求不能用典型请求来代表。",
+  "tags": [
+    "OpenAI",
+    "推理",
+    "能耗"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "OpenAI 12 月 9 日发布报告，估算 2026 年 7 月 ChatGPT 和 Codex 请求的资源消耗。单次请求总用电量的中位数为 0.33 瓦时，90 分位为 2.7 瓦时，平均值为 2.9 瓦时。也就是说，约九成请求不超过 2.7 瓦时，但消耗较高的那部分请求足以把平均值抬得更高。报告不包含 API 流量。"
+    },
+    {
+      "type": "heading",
+      "text": "这不是给每次请求接了一块电表"
+    },
+    {
+      "type": "paragraph",
+      "text": "研究者抽样约 0.1% 的请求，包含文本、图像和音频，再把这些请求追溯到实际处理它们的服务器。他们结合 GPU 每小时用电与三家云服务提供商的数据，将耗电归到各次请求；除了计算设备，也计入制冷、电力损耗和部分闲置容量。样本覆盖超过 27% 的推理容量，报告还对样本中占比偏低的 Codex 请求重新加权。"
+    },
+    {
+      "type": "heading",
+      "text": "数据中心的水，和发电用的水是两笔账"
+    },
+    {
+      "type": "paragraph",
+      "text": "直接耗水指数据中心现场消耗的水，不等于取水总量。报告估算现场耗水的中位数为 0.002 毫升，平均值为 0.97 毫升。发电侧另算：在美国站点的电网模型中，间接耗水中位数为 0.91 毫升；不计水力发电耗水时，这个数字变为 0.55 毫升。两种估算的差异来自核算口径，不能把现场耗水当成总耗水，也不能把美国电网数字当成全球平均。"
+    },
+    {
+      "type": "link",
+      "text": "OpenAI 原报告表 1：中位数、90 分位与平均值",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf#page=11"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "数字来自官方报告，正文链接原始数据表；未使用产品宣传图。"
+  },
+  "sources": [
+    {
+      "title": "OpenAI：Inference Water and Energy Use",
+      "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "accessed": "2026-12-10"
+    }
+  ]
+}

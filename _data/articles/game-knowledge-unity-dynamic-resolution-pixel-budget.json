@@ -1,0 +1,68 @@
+{
+  "id": "game-knowledge-unity-dynamic-resolution-pixel-budget",
+  "slug": "game-knowledge-unity-dynamic-resolution-pixel-budget",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 渲染",
+  "date": "2026-12-10",
+  "title": "分辨率降到 75%，为什么不只是少画 25%？",
+  "summary": "动态分辨率改变的是渲染目标使用的宽和高，不是屏幕尺寸。宽高一起缩小时，像素数量按面积变化。",
+  "tags": [
+    "Unity 6",
+    "动态分辨率",
+    "GPU 性能"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "动态分辨率是运行中改变相机渲染目标使用尺寸的机制。屏幕仍然保持原来的物理分辨率：引擎先在更小的区域里画出场景，再把结果铺回输出尺寸。这和改变浏览器窗口大小不同，也和固定使用一个较低的渲染比例不同。"
+    },
+    {
+      "type": "heading",
+      "text": "75% 是两条边的比例，不是面积比例"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设一个画面原来按 1920 × 1080 渲染，宽和高都缩到 75%，就变成 1440 × 810。两边相乘，像素数只剩原来的 56.25%。这说的是该渲染目标的像素量，不代表整个游戏的 GPU 时间降低 43.75%。"
+    },
+    {
+      "type": "image",
+      "src": "./assets/diagrams/dynamic-resolution-area-20261210.svg",
+      "alt": "全尺寸矩形里，活动区域的宽和高各占四分之三，面积占百分之五十六点二五。",
+      "caption": "宽和高都乘 0.75，像素数乘的是 0.75 × 0.75。"
+    },
+    {
+      "type": "heading",
+      "text": "少处理像素，不等于每种工作都少做一遍"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设一段移动端 URP 场景的烟雾铺满画面，并且绘制在受缩放的目标里。对同一区域反复混合透明层的操作可以少处理一些像素；但脚本、物理和参与绘制的三角形不会按同一比例减少。若瓶颈在 CPU，或耗时主要出在没随相机一起变小的通道，降分辨率未必明显改善帧率。代价则是细线和远处细节在放大后可能更软。"
+    },
+    {
+      "type": "paragraph",
+      "text": "以 Unity 6.0 手册描述的 URP 与内置管线机制为例，渲染目标仍按全分辨率分配，缩小时只是使用其中一块，所以它并不自动释放这块目标的显存。手册列出的支持包括使用 Metal 的 iOS、使用 Vulkan 的 Android 等组合，不包括 WebGL；HDRP 的启用和配置方式也不同。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "以正文的原创面积示意说明机制，不另加封面。"
+  },
+  "sources": [
+    {
+      "title": "Unity 6.0：动态分辨率",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/cameras/resolution-scale/dynamic-resolution/introduction",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Unity 6.0：URP 渲染比例",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/render-pipelines/universal-render-pipeline/urp-reference/universalrp-asset",
+      "accessed": "2026-12-10"
+    },
+    {
+      "title": "Unity 6.0：区分 CPU 与 GPU 的渲染开销",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/analysis/graphics-performance-profiling/optimizing-graphics-performance",
+      "accessed": "2026-12-10"
+    }
+  ]
+}
