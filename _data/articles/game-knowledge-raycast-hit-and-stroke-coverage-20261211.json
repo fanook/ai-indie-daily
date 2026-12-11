@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-raycast-hit-and-stroke-coverage-20261211",
+  "slug": "game-knowledge-raycast-hit-and-stroke-coverage-20261211",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "引擎技术",
+  "date": "2026-12-11",
+  "title": "都打中了，为什么表面还是一段一段的？",
+  "summary": "射线只查某个方向有没有碰到物体。喷涂能否连起来，则看相邻印迹能不能重叠。",
+  "tags": [
+    "Unity",
+    "射线检测",
+    "交互反馈"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/raycast-stroke-coverage-20261211.svg",
+      "alt": "两块相同平板上，稀疏的圆形印迹彼此分离，更密的同尺寸印迹串成一条连续带",
+      "caption": "机制示意：同一路径、同样大小的笔触，只改变取样间距。本站原创。"
+    },
+    {
+      "type": "paragraph",
+      "text": "射线检测（Raycasting）是从一个点沿指定方向查询：在一定距离内，这条线有没有碰到符合条件的碰撞体。Unity 的 Physics.Raycast 可以返回最近的命中及其位置。它不会替游戏画出一个面。"
+    },
+    {
+      "type": "heading",
+      "text": "每次都命中，也可能留下空隙"
+    },
+    {
+      "type": "paragraph",
+      "text": "想象一支沿平板横移的喷头。每次检测到命中，喷头就在该处留下一个圆形印迹。如果相邻命中点距离超过印迹直径，表面仍会有空隙。同一路径上更密地取样，印迹才能重叠成连续带。这个比较假设表面是平的、印迹大小固定；真实的曲面还要考虑遮挡与边缘，不能把印迹直接连过空隙。"
+    },
+    {
+      "type": "heading",
+      "text": "命中、覆盖、留痕是三件事"
+    },
+    {
+      "type": "paragraph",
+      "text": "命中是物理查询的结果，覆盖是游戏在表面上累积出来的图案，留痕多久又是另一套规则。比如清洗模拟里的泡沫可以在停手后留在板面，也可以随时间淡去；冲水只清除水实际扫过的区域时，泡沫还在不在也不改变之前哪条射线命中过。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 2021.1 文档：Physics.Raycast 的参数与命中结果",
+      "url": "https://docs.unity3d.com/cn/2021.1/ScriptReference/Physics.Raycast.html",
+      "accessed": "2026-12-11"
+    },
+    {
+      "title": "Game Dev Cheat Sheet：射线检测的交互演示",
+      "url": "https://gamedev-cheatsheet.com/concepts/raycasting/",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未使用未经许可或未经独立评审的封面。"
+  }
+}
