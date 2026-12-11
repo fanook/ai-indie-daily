@@ -1,0 +1,72 @@
+{
+  "id": "game-news-dragons-brew-steam-early-access-20261210",
+  "slug": "game-news-dragons-brew-steam-early-access-20261210",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "Steam 发行",
+  "date": "2026-12-10",
+  "title": "《Dragon’s Brew》开启抢先体验：咖啡和桌游要一起选",
+  "summary": "这间像素咖啡馆里，桌游不只是摆设；不同桌游会影响菜品售价或准备时间。",
+  "tags": [
+    "Steam",
+    "经营模拟",
+    "像素美术"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Radic Creative 的《Dragon’s Brew》12 月 10 日在 Steam 开启抢先体验，由 Isolated Games Publishing 与 IndieArk 发行。商店标为单人游戏，提供简体中文界面和字幕。"
+    },
+    {
+      "type": "heading",
+      "text": "桌游架也是经营的一部分"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家在海边小镇开桌游咖啡馆，要备食材、做饮品和小吃，也要决定店里放哪些桌游。开发者介绍，不同桌游带来不同效果，部分能和菜单品项配对。官方早期画面里的桌游架还单列了当前的价格与制作时间效果，桌游选择会影响后厨，而不止换一张桌子的外观。"
+    },
+    {
+      "type": "image",
+      "src": "./assets/editorial/dragons-brew-shelf-20261211.svg",
+      "alt": "像素界面的桌游架分上下两层，左栏列出当前桌游效果",
+      "caption": "官方开发中实机画面：桌游架旁显示影响售价与备餐时间的效果。图源：Radic Creative。"
+    },
+    {
+      "type": "heading",
+      "text": "员工系统仍在路线图上"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 抢先体验说明列出了餐饮、桌游收藏、食材和装饰等现有玩法；雇用员工及完整主线则在后续计划内。开发者的目标是 2027 年推出正式版，未承诺具体日期。"
+    },
+    {
+      "type": "link",
+      "text": "Steam 商店：实机截图和预告",
+      "url": "https://store.steampowered.com/app/3168560/Dragons_Brew/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：《Dragon’s Brew》商店及抢先体验说明",
+      "url": "https://store.steampowered.com/app/3168560/Dragons_Brew/",
+      "accessed": "2026-12-11"
+    },
+    {
+      "title": "Radic Creative：媒体包与开发中实机素材",
+      "url": "https://www.dragonsbrew.net/press-kit/",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "coverProvenance": {
+    "status": "verified",
+    "kind": "official-material",
+    "sourceURL": "https://www.dragonsbrew.net/press-kit/",
+    "sourceTitle": "Radic Creative：《Dragon’s Brew》官方媒体包",
+    "accessed": "2026-12-11",
+    "rightsNote": "开发者在 Press Kit 明确提供媒体用截图，本图取自 Screenshots/Screenshot 3.jpg，经缩放并保留原全幅；图源：Radic Creative。"
+  },
+  "cover": {
+    "src": "./assets/editorial/dragons-brew-cafe-20261211.svg",
+    "alt": "俯视像素咖啡馆，客人围着数张摆有桌游的桌子"
+  }
+}
