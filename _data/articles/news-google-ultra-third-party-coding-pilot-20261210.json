@@ -1,0 +1,48 @@
+{
+  "id": "news-google-ultra-third-party-coding-pilot-20261210",
+  "slug": "news-google-ultra-third-party-coding-pilot-20261210",
+  "category": "news",
+  "type": "工具更新",
+  "label": "AI 编程",
+  "date": "2026-12-10",
+  "title": "Google AI Ultra 试点接入七款第三方编程工具",
+  "summary": "个人 Ultra 订阅新增独立用量，试点到 2027 年 1 月 9 日；不占 Gemini 应用的现有额度。",
+  "tags": [
+    "Gemini",
+    "编程 Agent",
+    "订阅额度"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google 于 12 月 9 日发布试点公告。个人 Google AI Ultra 订阅者可以在指定工具里使用订阅所含的独立月度用量。Google 表示，这不会减少 Gemini 应用、Google AI Studio 或 Antigravity 原有额度。试点目前到 2027 年 1 月 9 日。"
+    },
+    {
+      "type": "heading",
+      "text": "这不是所有编辑器都能用的额度"
+    },
+    {
+      "type": "paragraph",
+      "text": "首批支持 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。官方列出的模型是 Gemini 4 Neon、Carbon、Hydrogen，以及 Gemini 3.5 Flash-Lite。连接只授予推理权限，不会把邮箱、网盘或 Gemini 对话开放给第三方工具。"
+    },
+    {
+      "type": "heading",
+      "text": "个人订阅和按量 API 仍是两回事"
+    },
+    {
+      "type": "paragraph",
+      "text": "使用范围取决于当地是否同时支持 AI Ultra 和 Gemini API。Google 列出的资格是个人 Ultra 订阅者或家庭方案管理员；被共享的家庭成员、Pro、Plus 和 Workspace 等账户不在试点内。公告未公布具体用量数。Google 也把工作或商业代码区分为付费 Gemini API Key 的用途，第三方工具自己的服务费不在订阅内。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google：个人 AI Ultra 接入第三方编程工具的公告",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未使用未经许可或未经独立评审的封面。"
+  }
+}
