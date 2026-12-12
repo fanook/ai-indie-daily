@@ -1,0 +1,53 @@
+{
+  "id": "game-news-drink-the-ocean-fizzbox-20261211",
+  "slug": "game-news-drink-the-ocean-fizzbox-20261211",
+  "category": "game-news",
+  "type": "发售",
+  "label": "Steam 独立游戏",
+  "date": "2026-12-11",
+  "title": "《Drink the Ocean》登陆 Steam：海平面是这款增量游戏的进度条",
+  "summary": "Fizzbox 把容量、厕所和帮手串成第一人称循环：喝得更多，不只改变数字，也会让海床露出来。",
+  "tags": [
+    "Steam",
+    "增量游戏",
+    "第一人称"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Fizzbox 开发并发行的 Windows 游戏《Drink the Ocean》于 12 月 11 日在 Steam 发售，官方页面列为单人游戏，界面支持简体中文，并提供试玩。这里指 Steam 应用 3498670，不是其他平台上的同名作品。"
+    },
+    {
+      "type": "link",
+      "text": "看 Fizzbox 的官方实机预告与截图",
+      "url": "https://store.steampowered.com/app/3498670/Drink_the_Ocean/#game_highlights"
+    },
+    {
+      "type": "heading",
+      "text": "喝水、清空容量、再扩大吞吐"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家从岸边拿吸管喝水，每喝下一定数量就获得收入；肚子装满后得去厕所清空，才能继续。收入可用于换更大的容器，也能招募螃蟹、鹈鹕或机器人当帮手。按官方介绍，帮手也有容量限制，因此厕所不仅是笑点，也是循环的一部分。"
+    },
+    {
+      "type": "heading",
+      "text": "海湾本身会随进度改变"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方商店把持续下降的水位列为机制：海水后退后，会露出此前被盖住的海床及其物件。另一条长期进度是把积累熔成金锭、重新开始并获得更强的增长能力。前者改变的是眼前的场景，后者改变的是下一轮积累的效率。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "已提供 Steam 官方图库与预告入口，未核实允许转载截图。"
+  },
+  "sources": [
+    {
+      "title": "Fizzbox：Steam 官方商店与实机媒体",
+      "url": "https://store.steampowered.com/app/3498670/Drink_the_Ocean/",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

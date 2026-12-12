@@ -1,0 +1,61 @@
+{
+  "id": "news-openai-gpt-6-3-astra-20261212",
+  "slug": "news-openai-gpt-6-3-astra-20261212",
+  "category": "news",
+  "type": "模型更新",
+  "label": "AI 模型",
+  "date": "2026-12-12",
+  "title": "GPT‑6.3 Astra 开始推出：直接理解音视频，长任务可用持续模式",
+  "summary": "新版可以把录音、动作和画面放在一起理解；Codex 和 Responses API 的持续模式给单个任务更多运行时间。",
+  "tags": [
+    "OpenAI",
+    "多模态",
+    "Codex"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "OpenAI 于美国时间 12 月 11 日发布 GPT‑6.3 Astra。更新的两项变化分别是输入和运行时间：模型能够直接理解音频和视频，持续模式（persistent mode）则让一个请求能运行更久。二者不是同一个功能。"
+    },
+    {
+      "type": "heading",
+      "text": "从静帧和转写，扩展到连续的声画"
+    },
+    {
+      "type": "paragraph",
+      "text": "一段录像里，画面变化、环境声音与台词可能发生在同一时刻。OpenAI 表示，新版可以直接处理这些信号之间的关系，而不必仅靠视频截帧或音频转写推断。音视频理解正在 ChatGPT 和 Codex 推出，API 侧可通过 Responses API 和 Agents API 使用。"
+    },
+    {
+      "type": "heading",
+      "text": "持续模式单独提供"
+    },
+    {
+      "type": "paragraph",
+      "text": "持续模式面向 Codex 和 Responses API，可为单次请求留出数小时，有些任务超过一天；这不是每次请求的默认时间。OpenAI 在一项内部数学评测中为每题提供最多 24 小时，报告持续模式得分 78.5%，普通最高推理档为 67.3%。这是指定题集与时间预算下的对比，不能视为日常任务的完成率。"
+    },
+    {
+      "type": "heading",
+      "text": "覆盖范围和计费"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI 公布的首批逐步推出范围为 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise；API 模型 ID 为 gpt-6.3-astra。公告列出的每百万 token 费率为输入 8 美元、缓存输入 0.40 美元、输出 40 美元，与上一代相同。单价不变不等于持续模式每次任务总费用不变。"
+    },
+    {
+      "type": "link",
+      "text": "看 OpenAI 官方能力与演示",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方演示可跳转查看，暂无已核实可转载的界面截图。"
+  },
+  "sources": [
+    {
+      "title": "OpenAI：Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

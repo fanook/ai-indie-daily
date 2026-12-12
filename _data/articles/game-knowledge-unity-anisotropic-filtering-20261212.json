@@ -1,0 +1,63 @@
+{
+  "id": "game-knowledge-unity-anisotropic-filtering-20261212",
+  "slug": "game-knowledge-unity-anisotropic-filtering-20261212",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏引擎",
+  "date": "2026-12-12",
+  "title": "各向异性过滤：为什么斜着看地砖时，纹理会糊成一片？",
+  "summary": "贴地看向远处时，屏幕上一个像素覆盖的纹理范围不再接近方形；各向异性过滤按这个方向差异做采样。",
+  "tags": [
+    "Unity",
+    "纹理过滤",
+    "实时渲染"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/anisotropic-footprint.svg",
+      "alt": "同一张规则砖纹：上方用方形区域覆盖屏幕像素对应的狭长范围，下方的取样区域顺着长轴排开，横向不再跨越多条砖缝。",
+      "caption": "原创机制示意。斜视时，一个屏幕像素对应的纹理范围是细长的；沿长轴取样可避免额外混入横向的纹理细节。不是引擎实测截图。"
+    },
+    {
+      "type": "paragraph",
+      "text": "各向异性过滤（Anisotropic Filtering）是一种纹理采样方式：当一个屏幕像素对应到纹理上的覆盖范围在不同方向上不一样大时，它沿覆盖范围较长的方向分布样本，避免把较窄方向上的细节也过度平均掉。"
+    },
+    {
+      "type": "heading",
+      "text": "同一块地砖，俯视和贴地看为什么不一样"
+    },
+    {
+      "type": "paragraph",
+      "text": "正上方看地面时，一个像素在纹理上覆盖的范围通常接近方形。镜头放低后，同一像素可能从近到远跨过几排砖缝，但横向只跨很窄的一段。如果用较粗的 Mipmap 处理长轴，短轴的信息也一起被平均，远处地砖就容易横着糊掉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "各向异性过滤在细长范围里取多个较小的样本再合并。它与 Mipmap 可以一起用：Mipmap 是预先缩小的纹理层级，过滤决定怎么组合采样；Mipmap Streaming 则是决定哪些层级驻留内存，解决的是另一件事。"
+    },
+    {
+      "type": "heading",
+      "text": "它修的是斜视纹理，不是整个画面"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 的默认纹理导入参考把 Aniso Level 描述为改善斜视质量的设置，地面是典型场景。额外采样不是免费的，且它不能凭空补回低分辨率原图丢掉的细节，也不负责处理模型轮廓的锯齿。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文用原创采样机制图；封面采用文字卡片。"
+  },
+  "sources": [
+    {
+      "title": "Unity 6.0：默认纹理导入设置",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/textures/textures-reference/texture-type-default",
+      "accessed": "2026-12-12"
+    },
+    {
+      "title": "Arm：Unity 开发指南，纹理过滤章节",
+      "url": "https://developer.arm.com/-/media/developer/Graphics%20and%20Multimedia/VR%20Downloads/VR%20on%20Arm%20-%20Developer%20Guide%20Unity.v2.pdf#page=16",
+      "accessed": "2026-12-12"
+    }
+  ]
+}

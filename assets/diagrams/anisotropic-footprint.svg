@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 548" role="img" aria-label="地砖贴图上的方形过滤与长轴过滤取样对照">
+ <defs>
+  <pattern id="tiles" width="78" height="38" patternUnits="userSpaceOnUse">
+   <rect width="78" height="38" fill="#e8bf87"/>
+   <path d="M0 0H78 M0 19H78 M0 0V19 M39 19V38" fill="none" stroke="#986947" stroke-width="1.8"/>
+  </pattern>
+  <rect id="grid" x="43" y="61" width="614" height="160" rx="13" fill="url(#tiles)"/>
+ </defs>
+ <rect width="700" height="548" rx="22" fill="#f6f0e3"/>
+ <g font-family="system-ui, sans-serif" font-size="32" font-weight="650" fill="#282721">
+  <text x="43" y="44">用一个大方形覆盖</text>
+  <text x="43" y="282">沿长轴排列小样本</text>
+ </g>
+ <use href="#grid"/><use href="#grid" y="238"/>
+ <g fill="#263a42" fill-opacity=".25" stroke="#263a42" stroke-width="3">
+  <rect x="281" y="72" width="138" height="138" rx="2"/>
+  <rect x="326" y="310" width="48" height="48" rx="4"/>
+  <rect x="326" y="355" width="48" height="48" rx="4"/>
+  <rect x="326" y="400" width="48" height="48" rx="4"/>
+ </g>
+ <g fill="none" stroke="#fffdfa" stroke-width="4" stroke-dasharray="10 7">
+  <rect x="324" y="72" width="52" height="138" rx="21"/>
+  <rect x="324" y="310" width="52" height="138" rx="21"/>
+ </g>
+ <g fill="none" stroke="#514434" stroke-width="2" stroke-dasharray="7 5"><path d="M45 479H91"/></g>
+ <path d="M45 479H91" stroke="#514434" stroke-width="3" stroke-dasharray="7 5"/>
+ <text x="108" y="487" font-family="system-ui, sans-serif" font-size="27" fill="#514434">虚线：一个屏幕像素对应的纹理范围</text>
+ <path d="M45 518H91" stroke="#514434" stroke-width="3"/>
+ <text x="108" y="526" font-family="system-ui, sans-serif" font-size="27" fill="#514434">实线框：单次取样覆盖的纹理范围</text>
+</svg>
