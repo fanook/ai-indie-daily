@@ -1,0 +1,58 @@
+{
+  "id": "news-anthropic-interviewer-economic-stories-20261210",
+  "slug": "news-anthropic-interviewer-economic-stories-20261210",
+  "category": "news",
+  "type": "研究报道",
+  "label": "AI 使用研究",
+  "date": "2026-12-10",
+  "title": "Anthropic 访谈：人们谈自己的 AI 收益，谈别人的 AI 损失",
+  "summary": "近 49 万次 Claude 用户访谈中，关于本人和他人经济处境的故事呈现相反倾向。这里数的是受访者讲述的故事，不是工作岗位。",
+  "tags": [
+    "Anthropic",
+    "AI 访谈",
+    "研究方法"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Anthropic Institute 12 月 10 日公布一项面向 Claude 用户的访谈研究。2026 年 9 月 29 日至 10 月 7 日，Claude 驱动的访谈工具 Anthropic Interviewer 进行了 490,074 次开放式访谈，每次约 15 分钟。参与者可在结束后决定是否公开，最终有 187,098 份公开。"
+    },
+    {
+      "type": "heading",
+      "text": "同一种影响，讲到自己和别人时不一样"
+    },
+    {
+      "type": "paragraph",
+      "text": "研究者从访谈中识别出 22,285 条讲述本人经济处境的故事，其中 76% 被归为正面；在 9,062 条讲述他人经济处境的故事里，82% 被归为负面。报告列出的正面例子包括做出产品、降低外包开支和找到工作；负面例子包括失去客户或因工具出错蒙受损失。两个百分比的分母是对应组里的故事数，不是访谈总人数，也不是发生裁员或收入变化的比例。"
+    },
+    {
+      "type": "heading",
+      "text": "样本来自主动参加访谈的 Claude 用户"
+    },
+    {
+      "type": "paragraph",
+      "text": "研究通过 Claude 内弹窗招募，面向满足账户开通时间条件的 Free、Pro 和 Max 用户，并不是随机抽取劳动人口。分析用模型归类访谈内容，而不是查工资单或公司的裁员记录。公开数据是参加者同意公开的那一部分；报告的主要分析则可同时使用公开与非公开访谈。"
+    },
+    {
+      "type": "link",
+      "text": "Anthropic 原报告：看经济影响对照图",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic Institute：报告与图 6",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+      "accessed": "2026-12-13"
+    },
+    {
+      "title": "Anthropic Institute：访谈与编码方法",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+      "accessed": "2026-12-13"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "使用文字卡片，正文链接官方图表。"
+  }
+}

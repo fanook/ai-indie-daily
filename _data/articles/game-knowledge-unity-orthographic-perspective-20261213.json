@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-unity-orthographic-perspective-20261213",
+  "slug": "game-knowledge-unity-orthographic-perspective-20261213",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏引擎",
+  "date": "2026-12-13",
+  "title": "同样高的两扇门，为什么有的镜头里远处也不变小？",
+  "summary": "透视投影里，远处同尺寸物体显得更小；正交投影里，距离本身不改变它在屏幕上的大小。",
+  "tags": [
+    "Unity",
+    "镜头",
+    "投影"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/camera-projection-doorways.svg",
+      "alt": "同样高的近、远两扇门：透视画面中远门只有近门一半高，正交画面中两扇门一样高。",
+      "caption": "原创机制示意。两扇门实际同高，朝向相同；两种镜头以同一近门大小对照。"
+    },
+    {
+      "type": "paragraph",
+      "text": "正交投影（Orthographic projection）是一种不靠距离缩小物体的成像方式。透视投影（Perspective projection）则会让相同物体在远处显得更小。在示意图里，两扇门同高、平行于镜头画面，且远门的相机空间深度是近门的两倍，所以透视画面中远门恰好只有近门一半高。"
+    },
+    {
+      "type": "heading",
+      "text": "镜头拉远和缩小画面，不总是同一个动作"
+    },
+    {
+      "type": "paragraph",
+      "text": "在透视镜头里，机位后退会改变场内各物体的深度，近处和远处的相对大小也可能改变。在固定朝向的正交镜头里，单纯沿视线方向移动不会改变被摄物体的屏幕尺寸；能否被近、远裁剪面容纳仍是另一回事。Unity 6 的 orthographicSize 指的是正交画面在世界空间中一半的垂直高度，而不是相机离目标多远。"
+    },
+    {
+      "type": "heading",
+      "text": "斜俯拍也可以是正交"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如俯看一个棋盘，若想让远处同方向的棋子和近处棋子一样大，可以用正交镜头。这不表示没有立体感：棋子的侧面、遮挡和阴影还在。反过来，透视镜头也能俯拍；只要机位和视场角搭配得当，近大远小可以很明显，也可以比较克制。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6：相机与两种投影",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/cameras/overview",
+      "accessed": "2026-12-13"
+    },
+    {
+      "title": "Unity 6：Camera.orthographicSize",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/camera/orthographicsize",
+      "accessed": "2026-12-13"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文使用原创机制示意；封面使用文字卡片。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "game-news-bulb-keeper-steam-20261212",
+  "slug": "game-news-bulb-keeper-steam-20261212",
+  "category": "game-news",
+  "type": "发售",
+  "label": "独立游戏",
+  "date": "2026-12-12",
+  "title": "《Bulb Keeper》登上 Steam：归位灯泡，逐段点亮街道",
+  "summary": "这款单人整理游戏用灯泡的形状和名字做匹配线索。装完整组灯还能解锁更快的搬运和查找方式。",
+  "tags": [
+    "Steam",
+    "整理游戏",
+    "独立游戏"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "YUKU Game 开发并发行的《Bulb Keeper: Tidy up the Night》于 12 月 12 日在 Steam 开放购买。商店列为单人游戏，支持简体中文界面，公布的系统要求为 Windows。"
+    },
+    {
+      "type": "heading",
+      "text": "整理进度直接改变街景"
+    },
+    {
+      "type": "paragraph",
+      "text": "这是一款第一人称整理游戏。玩家要把被风吹散的灯泡放回原位，靠形状和名字辨认它们，例如星星、雪花、鹿和花。按开发者的说明，任务涉及一千多个灯泡；每补回一个，就让街道恢复一部分照明。装完整组灯后，街道上方的霓虹也会重新亮起来。"
+    },
+    {
+      "type": "heading",
+      "text": "后面的整理不必重复同一套搬运动作"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者还列出了几种随进度解锁的能力。例如，手上已有一只灯泡时，可以标出地上同类的灯泡或正确安装点；另一种能力能增加一次携带的数量。前两种改变查找过程，后一种改变往返次数。"
+    },
+    {
+      "type": "link",
+      "text": "Steam 官方画面：第一人称整理与灯光变化",
+      "url": "https://store.steampowered.com/app/5312030/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "YUKU Game：Steam 页面、发售与玩法",
+      "url": "https://store.steampowered.com/app/5312030",
+      "accessed": "2026-12-13"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "实机画面见开发者的 Steam 页面；不转载未核实授权的截图。"
+  }
+}

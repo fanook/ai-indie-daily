@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="310" viewBox="0 0 640 310">
+<title>近远两扇门在透视和正交画面中的高度</title>
+<defs>
+<g id="door"><rect x="0" y="0" width="62" height="92" rx="3" fill="#c67a55"/><path d="M8 88V8H54V88" fill="none" stroke="#623d31" stroke-width="3"/><circle cx="44" cy="50" r="4" fill="#fff2dc"/></g>
+</defs>
+<rect width="640" height="310" rx="18" fill="#f0ebe2"/>
+<rect x="16" y="17" width="608" height="132" rx="12" fill="#fffaf0"/><rect x="16" y="161" width="608" height="132" rx="12" fill="#fffaf0"/>
+<g fill="#25362d" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-weight="600" font-size="24">
+<text x="39" y="55">透视</text><text x="39" y="199">正交</text>
+<text x="300" y="143" text-anchor="middle">近门</text><text x="490" y="143" text-anchor="middle">远门</text>
+<text x="300" y="287" text-anchor="middle">近门</text><text x="490" y="287" text-anchor="middle">远门</text>
+</g>
+<g stroke="#c6bbae" stroke-width="2"><path d="M249 116H541M249 260H541"/></g>
+<use href="#door" x="269" y="24"/><use href="#door" transform="translate(474.5 70) scale(.5)"/><use href="#door" x="269" y="168"/><use href="#door" x="459" y="168"/>
+</svg>
