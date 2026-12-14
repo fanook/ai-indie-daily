@@ -1,0 +1,48 @@
+{
+  "id": "news-github-copilot-decision-models-20261212",
+  "slug": "news-github-copilot-decision-models-20261212",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 编程",
+  "date": "2026-12-12",
+  "title": "GitHub Copilot 预览决策模型：给自动化流程做分类和打分",
+  "summary": "SDK 可把最多 32 道共享同一上下文的问题放在一个请求里；结果是结构化选项及概率，不是一段聊天回复。",
+  "tags": [
+    "GitHub Copilot",
+    "Agent",
+    "结构化输出"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "GitHub 12 月 12 日宣布，Copilot 决策模型（Decision Models）进入公开预览。它面向流程中短小的判断：例如读完同一份提交说明，判断该不该转交人工，再从预设类别里选出最接近的一类。模型给出结构化答案和各选项的概率；是否真的执行后续动作，仍由调用它的程序决定。"
+    },
+    {
+      "type": "heading",
+      "text": "一次请求可以复用同一段材料"
+    },
+    {
+      "type": "paragraph",
+      "text": "SDK 的 decisions.ask 接口在一次请求里最多接收 32 道共享上下文的问题，可做是非、多选项择一或打分等判断。GitHub 列出的模型包括 gpt-6-luna-decisions 与 microsoft-decision-1-1；可用模型通过 SDK 查询。CLI 则可用 --decision 做是非或选项判断，并输出简短文本或逐行 JSON。"
+    },
+    {
+      "type": "heading",
+      "text": "不出现在聊天的模型选择器里"
+    },
+    {
+      "type": "paragraph",
+      "text": "GitHub 将公开预览开放给所有 Copilot 方案，但入口是程序调用或无界面命令行，不是聊天界面中切换聊天模型。选项概率是模型的输出，不等于该判断在真实任务中已有相同的验证准确率。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GitHub Changelog：Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "没有核实适合本次发布的官方界面图。"
+  }
+}

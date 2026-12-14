@@ -1,0 +1,59 @@
+{
+  "id": "game-news-ten-million-pixels-20261210",
+  "slug": "game-news-ten-million-pixels-20261210",
+  "category": "game-news",
+  "type": "发售",
+  "label": "独立游戏",
+  "date": "2026-12-10",
+  "title": "《10 Million Pixels》上线：发射弹球，从像素矿里挖出一枚金像素",
+  "summary": "挖到的像素能换更多弹球，特殊像素解锁新的挖掘效果；继续挖掘不只为了升级，也为了找出埋在地图里的东西。",
+  "tags": [
+    "Steam",
+    "增量游戏",
+    "物理"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "BATTLE LAB 开发并发行的《10 Million Pixels》于 12 月 10 日在 Steam 发售。玩家发射会弹跳的球，打掉像素块，把得到的像素换成更多发射机会。目标是在程序生成的可挖区域里找到一枚金像素；其中也埋有手工制作的物件。"
+    },
+    {
+      "type": "heading",
+      "text": "有的球沿直线打洞，有的会慢慢腐蚀一片"
+    },
+    {
+      "type": "paragraph",
+      "text": "按商店页说明，特殊像素用于解锁弹球或升级其能力，正式版列有七种球。蓝球沿横向或纵向直线运动；红球撞击会波及周围；绿球的效果则随时间侵蚀附近的像素。这些球不只是让同一个数值变大，也改变了像素从哪儿开始消失、会消失多大一片。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 商店标注为单人游戏，最低系统要求为 64 位 Windows 10，支持简体中文界面，并提供独立的试玩版。"
+    },
+    {
+      "type": "link",
+      "text": "观看开发商发布的发售预告",
+      "url": "https://www.youtube.com/watch?v=1RY-oOB8J_E"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：10 Million Pixels 游戏商店页",
+      "url": "https://store.steampowered.com/app/4738100/10_Million_Pixels/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "Steam：10 Million Pixels Demo",
+      "url": "https://store.steampowered.com/app/5358150/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "BATTLE LAB：官方发售预告",
+      "url": "https://www.youtube.com/watch?v=1RY-oOB8J_E",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未确认可转载的实机图授权；正文附开发商预告入口。"
+  }
+}

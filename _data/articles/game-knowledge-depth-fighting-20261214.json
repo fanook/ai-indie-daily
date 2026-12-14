@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-depth-fighting-20261214",
+  "slug": "game-knowledge-depth-fighting-20261214",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏引擎",
+  "date": "2026-12-14",
+  "title": "贴在地上的标记没动，为什么镜头一动它就闪？",
+  "summary": "两个表面重叠或间距太小时，深度缓冲可能分不清前后，原本完整的标记就会露出底下的表面。",
+  "tags": [
+    "深度缓冲",
+    "Unity",
+    "渲染"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/z-fighting-floor-mark.svg",
+      "alt": "同一块灰地面和蓝色标记：贴得太近时蓝色中露出灰碎斑，能稳定区分前后时蓝色完整。",
+      "caption": "原创现象示意，不是游戏实录。两幅机位与材质相同，只对比表面的间距是否足以区分。"
+    },
+    {
+      "type": "paragraph",
+      "text": "深度冲突（Z-fighting）是两个在画面上重叠的表面，因为深度相同或过于接近，渲染时无法稳定决定哪一个挡住另一个的现象。比如一条蓝色引导线用独立平面画在灰地板上，重叠处可能有些像素显示蓝色，有些露出灰色；换一点镜头角度，碎斑的位置又可能变化。"
+    },
+    {
+      "type": "heading",
+      "text": "深度缓冲存的是有限精度的数"
+    },
+    {
+      "type": "paragraph",
+      "text": "画不透明物体时，GPU 会按屏幕位置比较片元深度，决定新片元是否被已经画过的表面挡住。深度值只有有限精度；几何上前后不同的两个片元，也可能被映射为同一个值。对常见透视深度映射，精度并非均匀分给每一米；实际分布还受近远裁剪面、深度格式和是否采用反转 Z 等因素影响。"
+    },
+    {
+      "type": "heading",
+      "text": "贴在地上的两层几何，不等于一张地板纹理"
+    },
+    {
+      "type": "paragraph",
+      "text": "地板和几乎共面的标记是两套参与比较的几何。若蓝线本来就是同一个地板材质上的一部分，就没有第二层共面几何与地板争深度；而如果蓝色区域自身是一张缩小后闪烁的细纹贴图，那又是另一类采样问题。画面都会闪，但成因不同。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NVIDIA：Visualizing Depth Precision",
+      "url": "https://developer.nvidia.com/blog/visualizing-depth-precision/",
+      "accessed": "2026-12-14"
+    },
+    {
+      "title": "Unity 6.0：不同图形 API 的坐标和深度约定",
+      "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/SL-PlatformDifferences.html",
+      "accessed": "2026-12-14"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "机制对照图置于正文；列表使用文字卡片。"
+  }
+}
