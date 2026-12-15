@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img" aria-labelledby="t d">
+<title id="t">同样三片透明图形，错开和重叠的区别</title>
+<desc id="d">上方三片错开，取样点经过一层。下方三片叠在一起，取样点经过三层。</desc>
+<rect width="480" height="390" rx="18" fill="#f4f2ea"/>
+<g fill="#fffefa" stroke="#deddd2"><rect x="18" y="17" width="444" height="169" rx="11"/><rect x="18" y="204" width="444" height="169" rx="11"/></g>
+<g font-family="sans-serif" fill="#233b35">
+<text x="42" y="55" font-size="23" font-weight="700">A · 三片错开</text><text x="42" y="242" font-size="23" font-weight="700">B · 三片重叠</text>
+<text x="240" y="166" text-anchor="middle" font-size="22" font-weight="600">取样点：1 层</text><text x="240" y="353" text-anchor="middle" font-size="22" font-weight="600">取样点：3 层</text>
+</g>
+<g fill="#348a73" fill-opacity=".28" stroke="#267660" stroke-width="2">
+<rect x="90" y="75" width="90" height="59" rx="10"/><rect x="195" y="75" width="90" height="59" rx="10"/><rect x="300" y="75" width="90" height="59" rx="10"/>
+<rect x="175" y="262" width="90" height="59" rx="10"/><rect x="195" y="262" width="90" height="59" rx="10"/><rect x="215" y="262" width="90" height="59" rx="10"/>
+</g>
+<g fill="#b74b2d" stroke="#fffefa" stroke-width="2.5"><circle cx="240" cy="105" r="6.5"/><circle cx="240" cy="292" r="6.5"/></g>
+</svg>

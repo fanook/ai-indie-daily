@@ -1,0 +1,59 @@
+{
+  "id": "game-news-minato-launch-20261215",
+  "slug": "game-news-minato-launch-20261215",
+  "category": "game-news",
+  "type": "发售动态",
+  "label": "独立游戏",
+  "date": "2026-12-15",
+  "title": "《Minato》在 Steam 发售，把扫雷变成一趟地牢远征",
+  "summary": "关卡仍靠数字排雷；职业、道具和跨关资源，让每一盘开格影响接下来的路线。",
+  "tags": [
+    "Steam",
+    "扫雷",
+    "Roguelike"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "noshuio 的《Minato》于 Steam 商店标注的 12 月 14 日发售（北京时间 12 月 15 日），支持 Windows 和 Linux。美国区原价 2.99 美元，核对时首发价 2.69 美元。"
+    },
+    {
+      "type": "heading",
+      "text": "关卡内扫雷，关卡之间管资源"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店把游戏描述为经典扫雷与 Roguelike 的结合。玩家选择有不同能力的职业，逐层通过棋盘；道具、护盾和金币会影响这一轮接下来的选择。正式版的金币可以藏在格子里，开格不只为了排除危险，也可能直接获得资源。"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者在发售公告里列出几处规则变化：开局第一格不会踩雷，普通关卡从第二层起也可能带诅咒，护盾不再自行恢复，而是交给铁匠修理。试玩版的已发现道具、已解锁职业和奖杯可带入正式版，但更新前进行中的一局不会保留。"
+    },
+    {
+      "type": "link",
+      "text": "看 Steam 商店的实机演示和截图",
+      "url": "https://store.steampowered.com/app/3165740/Minato/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "《Minato》Steam 商店",
+      "url": "https://store.steampowered.com/app/3165740/Minato/",
+      "accessed": "2026-12-15"
+    },
+    {
+      "title": "noshuio：Minato is out now!",
+      "url": "https://steamcommunity.com/games/3165740/announcements/detail/680769372964259853",
+      "accessed": "2026-12-15"
+    },
+    {
+      "title": "发售公告存档及 UTC 时间",
+      "url": "https://steamdb.info/patchnotes/27385182/",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "实机来自官方 Steam 商店，暂无核实的转载许可；正文提供原页链接。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "news-claude-code-eval-builder-20261215",
+  "slug": "news-claude-code-eval-builder-20261215",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 编程",
+  "date": "2026-12-15",
+  "title": "Claude Code 用历史 PR 检验代码评审规则",
+  "summary": "新版加入付费计划 Beta：拿过去的拉取请求比较评审规则修改后的表现。",
+  "tags": [
+    "Claude Code",
+    "代码审查",
+    "评测"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Anthropic 在 Claude Code 2.1.347 加入了 /eval-builder。这个命令以付费 Claude 计划的 Beta 功能推出，用项目过去的拉取请求（PR）测试 /code-review，查看改动 REVIEW.md 后，评审表现是否变好。"
+    },
+    {
+      "type": "heading",
+      "text": "评估对象是评审规则，不是代码变更本身"
+    },
+    {
+      "type": "paragraph",
+      "text": "比如，团队原有规则要求提示资源释放问题，新版规则进一步指定只在会造成实际影响时提示。过去的 PR 提供一批可重复使用的案例，让团队看到新版规则是否减少无关提醒，还是连该报的问题也漏了。这里比较的是规则变化后的评审反馈，不是让旧 PR 再走一次合并。"
+    },
+    {
+      "type": "paragraph",
+      "text": "发布说明确认了历史 PR 的用途和付费 Beta 范围，但没有交代固定的评分细则或公布效果数据。对历史案例的表现也不等于对未来提交的预测。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic：Claude Code v2.1.347 发布说明",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未找到这项 Beta 功能可核实授权的官方界面图。"
+  }
+}

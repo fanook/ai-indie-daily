@@ -1,0 +1,68 @@
+{
+  "id": "game-knowledge-unity-pixel-overdraw-20261215",
+  "slug": "game-knowledge-unity-pixel-overdraw-20261215",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "引擎技术",
+  "date": "2026-12-15",
+  "title": "重复绘制：为什么同一个像素会画三次？",
+  "summary": "同样三片半透明雾，错开只画一层，重叠处却要把三层颜色先后混合。",
+  "tags": [
+    "Unity",
+    "渲染",
+    "GPU"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/overdraw-same-pixel.svg",
+      "alt": "同样三片透明图形，错开时中心橙点被一片覆盖，叠起来时被三片覆盖。",
+      "caption": "原创机制示意：只改位置，比较同一个橙色取样点叠了几层。不含底图，不是性能实测。"
+    },
+    {
+      "type": "paragraph",
+      "text": "重复绘制（Overdraw）指同一帧内，同一屏幕位置被绘制多次。图里两组都只有三片相同的半透明图形：上方橙点只落在一片上，下方橙点却落在三片的重叠区。"
+    },
+    {
+      "type": "heading",
+      "text": "屏幕只留一个结果，透明层却得参与混合"
+    },
+    {
+      "type": "paragraph",
+      "text": "普通半透明混合会拿当前图层的颜色与该位置已有的颜色合成，再把结果留给下一层。以 Unity 内置渲染管线的透明队列为例，透明物体通常从远到近绘制；只要相应片元通过深度测试，后面那层也可能透过前面那层被看见，所以不能直接省掉。"
+    },
+    {
+      "type": "heading",
+      "text": "为什么粒子数量没变，局部也会变贵？"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如三团雾在画面不同位置时，各自混合到不同区域；挤到镜头正前方时，同一个位置可能连续混合三次。局部重叠会加深，而整帧有多贵还取决于它们各自覆盖多少像素、能否被深度测试挡下、计算每个片元有多贵。示意图里三片面积不变，不能把橙点的三层理解为整帧耗时增加三倍。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 场景视图的 Overdraw 模式将物体画成可累积的半透明轮廓，亮区表示叠得更密。它显示的是哪里画得多，不是 GPU 耗时图。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity：GPU 优化中的重复绘制与像素填充",
+      "url": "https://unity.com/how-to/gpu-optimization",
+      "accessed": "2026-12-15"
+    },
+    {
+      "title": "Unity 6.0：场景视图的 Overdraw 模式",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/working-with-scenes/scenes-manage-gameobjects/overlays/view-modes",
+      "accessed": "2026-12-15"
+    },
+    {
+      "title": "Unity 6.0：透明渲染队列的顺序",
+      "url": "https://docs.unity3d.com/ja/6000.0/ScriptReference/Rendering.RenderQueue.Transparent.html",
+      "accessed": "2026-12-15"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文使用本站原创机制图，不重复用作封面。"
+  }
+}
