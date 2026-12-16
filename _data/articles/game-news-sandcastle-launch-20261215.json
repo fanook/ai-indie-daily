@@ -1,0 +1,59 @@
+{
+  "id": "game-news-sandcastle-launch-20261215",
+  "slug": "game-news-sandcastle-launch-20261215",
+  "category": "game-news",
+  "type": "发售",
+  "label": "独立游戏",
+  "date": "2026-12-15",
+  "title": "《Sandcastle》登陆 Steam：给沙堡挖一条能引走海水的沟",
+  "summary": "Bubblebird Studio 的单人沙盒把堆沙和潮水放在一起。没有倒计时，沙滩形状和水流会改变可以造什么。",
+  "tags": [
+    "独立游戏",
+    "Steam",
+    "沙盒"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Bubblebird Studio 开发、Future Friends Games 发行的《Sandcastle》于 12 月 15 日在 Steam 发售。它是一款单人沙滩沙盒，商店列出 Windows、macOS 和 Linux，官网列有简体中文。美区商店核查时首发价为 6.99 美元，原价 9.99 美元。"
+    },
+    {
+      "type": "heading",
+      "text": "护城河不只是装饰"
+    },
+    {
+      "type": "paragraph",
+      "text": "按开发商介绍，玩家用湿沙堆起墙和塔，也可以挖沟改变涌进来的海水路径，再用贝壳、漂流木或海藻装饰。墙和沟都属于同一片沙滩：一边在往上堆，另一边在往下挖，造型也在改动水会流到哪。"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏没有倒计时，但潮水还在推进。官网列出九种可解锁的沙滩地形，包括潟湖、岛屿和三角洲。变化来自沙滩轮廓与水路，而不只是换一种背景。以上玩法来自开发商资料，本刊未实测。"
+    },
+    {
+      "type": "link",
+      "text": "查看官方实机截图和媒体资料",
+      "url": "https://sandcastlegame.com/#presskit"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam 商店：Sandcastle",
+      "url": "https://store.steampowered.com/app/3216520/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "title": "Bubblebird Studio：Sandcastle 官网及媒体资料",
+      "url": "https://sandcastlegame.com/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "title": "Steam 商店数据（美区价格及平台）",
+      "url": "https://store.steampowered.com/api/appdetails?appids=3216520&cc=us&l=en",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未采用未经独立审图的配图。"
+  }
+}

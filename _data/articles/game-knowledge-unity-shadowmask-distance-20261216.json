@@ -1,0 +1,57 @@
+{
+  "id": "game-knowledge-unity-shadowmask-distance-20261216",
+  "slug": "game-knowledge-unity-shadowmask-distance-20261216",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 光照",
+  "date": "2026-12-16",
+  "title": "Unity 的 Shadowmask：为什么远处的树影还能留在路上",
+  "summary": "Shadow Distance 限制的是实时阴影。混合光照下，静态遮挡可以用预烘焙数据留在更远处。",
+  "tags": [
+    "Unity",
+    "光照",
+    "Shadowmask"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "想象一条有围墙和行人的街。镜头退远，围墙投在路上的阴影还在，行人移动的影子却消失了。不是两者的受光规则突然变了，而是围墙的遮挡能提前烘焙，行人的影子得随动作现场更新。这是机制示例，不是实机性能测量。"
+    },
+    {
+      "type": "heading",
+      "text": "Shadowmask 储存的是遮挡"
+    },
+    {
+      "type": "paragraph",
+      "text": "Shadowmask（阴影遮罩）是 Unity 混合光照用来存储静态物体遮挡信息的数据。对参与烘焙的表面，Unity 用与光照贴图对齐的遮罩纹理存遮挡；动态物体可以通过光照探针取得静态遮挡信息。这里的遮罩不是把最终画面画暗：这两种 Shadowmask 模式下，混合灯的直接光仍是实时计算的。"
+    },
+    {
+      "type": "heading",
+      "text": "两种模式的分界"
+    },
+    {
+      "type": "paragraph",
+      "text": "在普通 Shadowmask 模式，静态投影物不进入实时阴影图，由烘焙遮挡负责。在 Distance Shadowmask 模式，阴影距离以内也实时绘制静态投影物，超过距离再用烘焙遮挡。移动物体投出的实时影子则仍受阴影距离约束。"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一条街上，镜头近时 Distance Shadowmask 会实时绘制围墙的阴影，镜头远时仍保留墙的烘焙影子；如果只有实时阴影而没有这份烘焙数据，远处地面就不能靠这个机制保留墙影。区别不只是阴影画多远，也在于哪些物体需要每帧进入阴影图、哪些可以事先记录。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 手册：Mixed Lights 的光照模式",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/lighting-light-sources/components/configuring/lighting-mode/lighting-mode",
+      "accessed": "2026-12-16"
+    },
+    {
+      "title": "Unity 6.0 API：ShadowmaskMode",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/shadowmaskmode",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未采用未经独立审图的配图。"
+  }
+}

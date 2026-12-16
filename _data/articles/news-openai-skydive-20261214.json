@@ -1,0 +1,57 @@
+{
+  "id": "news-openai-skydive-20261214",
+  "slug": "news-openai-skydive-20261214",
+  "category": "news",
+  "type": "产品更新",
+  "label": "电脑操作",
+  "date": "2026-12-14",
+  "title": "OpenAI 推出 Skydive：在 Mac 上边看屏幕边操作",
+  "summary": "Skydive 可用语音或文字指导 Mac 应用操作；支持范围有限，而且会与 Work 和 Codex 共用额度。",
+  "tags": [
+    "OpenAI",
+    "Skydive",
+    "macOS"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "OpenAI 在 12 月 14 日公布了 Skydive。它是 ChatGPT 的 Mac 桌面功能，不是一个单独供选择的 GPT 模型。获得权限后，它既可以在屏幕上圈出要点的位置，也可以用自己的光标点击、输入和切换应用。用户可以边看操作边调整方向。"
+    },
+    {
+      "type": "heading",
+      "text": "它加快的是哪一段？"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI 用同一个模型比较两套电脑操作方式，测的是看到画面更新后到点击的响应时间：Skydive 的 Default 档约快 17 倍，Fastest 档约快 26 倍。这是局部动作延迟的比较，不代表整理表格或改完一张图所需的总时间也按这个比例缩短。"
+    },
+    {
+      "type": "heading",
+      "text": "只有支持的 Mac 和套餐能用"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方帮助中心列出的系统要求为 macOS 26 或更新版本。个人套餐支持 Pro 100、Pro 200、Pro 500，但暂不覆盖欧洲经济区、英国及瑞士；ChatGPT 可用地区的 Business Premium 席位也支持。Plus、Business Standard 和 Windows 版当前不支持。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Skydive 与 ChatGPT Work、Codex 共用套餐额度。语音会话开始监听后，即使用户暂时没说话也会计入；Fastest 仅对 Pro 500 开放，并比 Default 消耗额度更快。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenAI：Skydive 发布公告与速度测试",
+      "url": "https://openai.com/index/meet-skydive/",
+      "accessed": "2026-12-16"
+    },
+    {
+      "title": "OpenAI 帮助中心：系统、套餐和用量",
+      "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+      "accessed": "2026-12-16"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未采用未经独立审图的配图。"
+  }
+}
