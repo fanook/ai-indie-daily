@@ -1,0 +1,63 @@
+{
+  "id": "game-knowledge-unity-reflection-probe-box-projection-20261217",
+  "slug": "game-knowledge-unity-reflection-probe-box-projection-20261217",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 渲染",
+  "date": "2026-12-17",
+  "title": "反光为什么像粘在物体上？Unity 的盒投影",
+  "summary": "同样一张环境反射图，盒投影用房间的近似边界修正取样，让金属表面移动时，倒影也会跟着场景位置变化。",
+  "tags": [
+    "Unity",
+    "盒投影",
+    "反射探针"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "想象推着一块抛光金属板经过走廊。旁边墙上的灯带明明只有一截，但金属板沿墙移动时，倒影却几乎不挪，像是贴在金属上。问题可以出在反射取样，而不一定是灯带或材质做错了。"
+    },
+    {
+      "type": "image",
+      "src": "./assets/diagrams/reflection-box-projection-20261217.svg",
+      "alt": "上下两幅俯视图。上图两个表面位置因平行反射而按同一个方向查反射图；下图用墙上的不同交点校正取样方向。",
+      "caption": "机制示意。两个表面点的反射方向相同；盒投影先定墙面交点，再从探针中心看向交点。"
+    },
+    {
+      "type": "heading",
+      "text": "同一张反射图，有两种查法"
+    },
+    {
+      "type": "paragraph",
+      "text": "反射探针（Reflection Probe）从一个固定位置记录四周的环境，存成六面的立方体贴图（Cubemap）。一种常见的取样方式只看反射方向，把记录下来的环境视为无穷远。同一方向查到的是同一片环境；在以天空为主的室外，这种近似往往不明显，但室内的墙离物体很近。"
+    },
+    {
+      "type": "paragraph",
+      "text": "盒投影（Box Projection）用一个盒子近似房间边界。它先从表面的着色点沿反射方向找到盒面交点，再用「探针中心指向交点」的新方向取样。这样，沿墙平移时，两个反射方向即使平行，交点也可能不同，倒影就不必一直卡在同一处。靠近墙时，墙面细节在反射中的尺度也能随距离变化。"
+    },
+    {
+      "type": "heading",
+      "text": "盒子不是一面实时镜子"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Unity 6.0 的 URP 里，这种反射需要渲染管线资源和探针都启用盒投影。修正的是同一张反射贴图的取样位置，不是逐帧重建真实房间。盒子可以近似直角走廊，却无法准确表达拐角后的房间、凹进去的门洞或烘焙图里没有的移动角色。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0：反射故障排查与盒投影",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/reflections/advanced-ref-probe",
+      "accessed": "2026-12-17"
+    },
+    {
+      "title": "Unity 6.0：反射探针组件参考",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/reflections/class-reflection-probe",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "无匹配的已核实可转载封面，论文式原理对照仅用于正文。"
+  }
+}

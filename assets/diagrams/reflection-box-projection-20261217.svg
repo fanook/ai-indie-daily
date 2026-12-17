@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="610" viewBox="0 0 640 610" role="img" aria-labelledby="title desc">
+<title id="title">反射探针盒投影对照</title><desc id="desc">两块纵向比较图，展示平行反射方向如何因盒壁交点不同而成为不同的查图方向。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#25604d"/></marker><marker id="mat" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#94541c"/></marker></defs>
+<rect width="640" height="610" rx="24" fill="#eeeae0"/>
+<g font-family="system-ui, sans-serif" fill="#21362d">
+<g transform="translate(22 22)"><rect width="596" height="236" rx="16" fill="#fffcf4"/>
+<text x="25" y="47" font-size="28" font-weight="700">不做盒投影</text>
+<rect x="63" y="70" width="468" height="139" fill="#f4f0e7" stroke="#c4bba9" stroke-width="2"/>
+<path d="M531 70V209" stroke="#bcac90" stroke-width="8"/>
+<path d="M270 110h161" stroke="#94541c" fill="none" stroke-width="3" marker-end="url(#mat)"/>
+<path d="M270 172h161" stroke="#94541c" fill="none" stroke-width="3" marker-end="url(#mat)"/>
+<path d="M173 141h124" stroke="#25604d" fill="none" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="166" y="134" width="14" height="14" rx="2" fill="#25604d"/>
+<circle cx="270" cy="110" r="7" fill="#94541c"/><circle cx="270" cy="172" r="7" fill="#94541c"/>
+</g><g transform="translate(22 278)">
+<rect width="596" height="236" rx="16" fill="#fffcf4"/>
+<text x="25" y="47" font-size="28" font-weight="700">做盒投影</text>
+<rect x="63" y="70" width="468" height="139" fill="#f4f0e7" stroke="#c4bba9" stroke-width="2"/>
+<path d="M531 70V209" stroke="#bcac90" stroke-width="8"/>
+<path d="M270 110H512 M270 172H512" stroke="#94541c" fill="none" stroke-width="3"/>
+<path d="M503 110H514" stroke="#94541c" fill="none" stroke-width="3" marker-end="url(#mat)"/><path d="M503 172H514" stroke="#94541c" fill="none" stroke-width="3" marker-end="url(#mat)"/>
+<path d="M173 141L531 110" stroke="#25604d" fill="none" stroke-width="4" marker-end="url(#arrow)" stroke-dasharray="10 7"/><path d="M173 141L531 172" stroke="#25604d" fill="none" stroke-width="4" marker-end="url(#arrow)" stroke-dasharray="10 7"/>
+<rect x="166" y="134" width="14" height="14" rx="2" fill="#25604d"/>
+<circle cx="270" cy="110" r="7" fill="#94541c"/><circle cx="270" cy="172" r="7" fill="#94541c"/>
+</g><g font-size="24">
+<circle cx="55" cy="551" r="8" fill="#94541c"/><text x="75" y="560">表面点</text>
+<rect x="189" y="542" width="16" height="16" rx="2" fill="#25604d"/><text x="216" y="560">探针中心</text>
+<path d="M369 550h48" stroke="#25604d" stroke-width="4" marker-end="url(#arrow)"/><text x="431" y="560">查图方向</text>
+<path d="M45 583h47" stroke="#94541c" stroke-width="3" marker-end="url(#mat)"/><text x="108" y="592">反射方向</text>
+</g></g></svg>

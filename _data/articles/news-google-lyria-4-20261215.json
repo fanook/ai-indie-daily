@@ -1,0 +1,63 @@
+{
+  "id": "news-google-lyria-4-20261215",
+  "slug": "news-google-lyria-4-20261215",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 音乐",
+  "date": "2026-12-15",
+  "title": "Google 发布 Lyria 4：一首歌可以只重做副歌",
+  "summary": "新版把段落和分轨纳入编辑流程。Flow Music 已开始推出，Gemini 应用和 API 的输入、编辑能力并不相同。",
+  "tags": [
+    "Google DeepMind",
+    "音乐生成",
+    "音频编辑"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google DeepMind 在 12 月 15 日发布音乐模型 Lyria 4。过去，如果一首生成曲的主歌合适、只有副歌不对，重新生成整首歌会连同已经满意的部分一起改变。按 Google 的说明，新版可指定时间段改写歌词或重做器乐段落，也可单独更换一条乐器分轨。"
+    },
+    {
+      "type": "heading",
+      "text": "模型先划分段落，再生成音频"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lyria 4 会先形成一份带时间戳的曲式方案，记录段落、速度、配器和歌词。创作者可以用自己的鼓点或旋律片段作为起点，再围绕它生成编曲。Google 公布的成曲范围为 45 秒到 5 分钟，输出采样率为 48 kHz；生成或编辑后的音频会加入 SynthID 水印。"
+    },
+    {
+      "type": "heading",
+      "text": "能上传什么，要看入口"
+    },
+    {
+      "type": "paragraph",
+      "text": "Flow Music 已开始推出分轨与段落编辑。Gemini API 日志把 lyria-4 列为付费层正式可用，但面向 API 的参考音频目前只支持器乐，不接受带人声上传。Gemini 应用先向符合资格的 Google AI Ultra 订阅者开放预览，编辑能力不在此次应用预览范围内。"
+    },
+    {
+      "type": "link",
+      "text": "看 Google 的曲式计划与官方音频演示",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google DeepMind：Lyria 4 发布说明与示例",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "accessed": "2026-12-17"
+    },
+    {
+      "title": "Google Labs：Lyria 4 在 Flow Music 上线",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "accessed": "2026-12-17"
+    },
+    {
+      "title": "Gemini API：12 月 15 日版本日志",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方提供分轨与曲式的原始演示，正文链接原站；不转载未核实授权的素材。"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "game-news-stablemaster-demo-20261216",
+  "slug": "game-news-stablemaster-demo-20261216",
+  "category": "game-news",
+  "type": "试玩上线",
+  "label": "Steam 独立游戏",
+  "date": "2026-12-16",
+  "title": "马场经营游戏《Stablemaster》开放完整首季试玩",
+  "summary": "Steam 免费试玩版提供 48 个游戏内周。繁育、赛马、骑术学校和拍卖都能在这一个赛季内体验。",
+  "tags": [
+    "Steam",
+    "模拟经营",
+    "试玩版"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "TD Games 开发、Tycoon Managers 发行的《Stablemaster》于 12 月 16 日在 Steam 上架免费试玩版。它给玩家一块空地和完整的首个赛季，由马厩建设起步，再决定马匹如何繁育、训练和参赛。试玩版为 Windows 单人游戏，Steam 列出的六种界面语言不含中文。"
+    },
+    {
+      "type": "heading",
+      "text": "试玩截止在赛季末，不是只开放几个关卡"
+    },
+    {
+      "type": "paragraph",
+      "text": "这 48 周是游戏内时间。商店页列出的经营活动包括骑术学校、寄养和国内拍卖；马匹的毛色遗传、性格和谱系是繁育系统的一部分。赛马则开放华沙、弗罗茨瓦夫和索波特三条赛道，选择骑手与战术后，最后直道还有一次决策。另有赛马骑手、梳理马匹和风暴事件三个小游戏。"
+    },
+    {
+      "type": "heading",
+      "text": "首季结束后可以导出存档"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发商说明，试玩存档可导出文件，之后导入正式版，从第二个赛季继续；试玩期间已达成的 Steam 成就也可在正式版解锁。商店页提到的 32 条全球赛道和更多赛季属于正式版，不在这次试玩范围内。"
+    },
+    {
+      "type": "link",
+      "text": "看 Steam 官方商店页的预告与画面",
+      "url": "https://store.steampowered.com/app/5638350/Stablemaster_Demo/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：《Stablemaster Demo》官方页",
+      "url": "https://store.steampowered.com/app/5638350/Stablemaster_Demo/",
+      "accessed": "2026-12-17"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店画面仅链接展示，未找到已核实的站外转载许可。"
+  }
+}
