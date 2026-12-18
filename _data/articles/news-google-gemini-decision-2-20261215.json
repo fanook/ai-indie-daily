@@ -1,0 +1,58 @@
+{
+  "id": "news-google-gemini-decision-2-20261215",
+  "slug": "news-google-gemini-decision-2-20261215",
+  "category": "news",
+  "type": "模型更新",
+  "label": "Google DeepMind",
+  "date": "2026-12-15",
+  "title": "Gemini Decision 2：不写答案，给固定选项打分",
+  "summary": "Google 将第二代决策模型带到 AI Studio 和企业公开预览。一份视频、PDF 或文本可以在同一次请求里接受多项判定。",
+  "tags": [
+    "Gemini",
+    "多模态",
+    "模型评测"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google DeepMind 于 12 月 15 日发布 Gemini Decision 2。它和聊天模型的区别在输出：调用者先给出问题和候选项，模型直接给选项打分，不逐字生成一段解释。同一份输入可以接受多道是非题、分类题和按标准打分的问题。"
+    },
+    {
+      "type": "heading",
+      "text": "一段视频可以同时回答几类问题"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方示例把视频交给模型，分别判断画面有无火焰、给视频类型分类，并按标准给画面的动作激烈程度打分。视频不用为每一道题分别提交。除了视频，新版本也接收文本、图片、音频和 PDF；适用的是事先能定义选项或评分标准的判断，不是让模型自由写出分析报告。"
+    },
+    {
+      "type": "heading",
+      "text": "速度与费用"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google 公布的端到端 API 延迟为 120–170 毫秒，并称该模型在 Artificial Analysis Decision Index 上得 79 分，较前代提高 13 分。延迟和分数来自公开评测口径，不代表任意长度视频或每次调用都能达到。模型可经 Google AI Studio 的 Gemini Decisions API 使用，也面向 Gemini for business 公开预览。官方标价为每百万输入 token 0.10 美元，不额外收输出 token 费。同一请求中的共享输入只计费一次，AI Studio 另有用于原型测试的免费档。"
+    },
+    {
+      "type": "link",
+      "text": "查看 Google 的视频判定示例与评测图",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google：Gemini Decision 2 发布与示例",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "accessed": "2026-12-18"
+    },
+    {
+      "title": "Google：Gemini Decisions API 初代发布与接口定位",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "没有核实可转载的产品图，正文链接原始示例。"
+  }
+}

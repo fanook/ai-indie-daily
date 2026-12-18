@@ -1,0 +1,60 @@
+{
+  "id": "game-knowledge-unity-animation-avatar-mask-20261218",
+  "slug": "game-knowledge-unity-animation-avatar-mask-20261218",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 动画",
+  "date": "2026-12-18",
+  "title": "为什么角色挥手时突然停步？Unity 动画遮罩",
+  "summary": "动画遮罩（Avatar Mask）限定一层动画能改动哪些身体部位，让角色的上半身挥手，下半身继续走路。",
+  "tags": [
+    "Unity",
+    "动画分层",
+    "骨骼动画"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/animation-avatar-mask-20261218.svg",
+      "alt": "上下对照图：两幅人物同样抬手；全身覆盖时双脚靠拢，遮罩只允许上半身覆盖时双脚保持跨步。",
+      "caption": "机制示意。同一时刻、同一挥手片段；只改变上层动画能写入的身体部位。"
+    },
+    {
+      "type": "paragraph",
+      "text": "同一个角色正在走路。如果上层的挥手片段是站着录的，并且在满权重下覆盖全身，腿也会采用片段里的站姿。挥手姿势是对的，脚却不再迈步；如果角色位置仍在向前移动，视觉上就会像在滑。"
+    },
+    {
+      "type": "heading",
+      "text": "动画层决定怎么合成，遮罩决定改哪里"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Unity 6.0 的 Animator 里，动画层（Animation Layer）可以让不同状态机同时提供动作。覆盖（Override）层在相应权重下，用自己的动作替换下层动作；加法（Additive）层则叠加动作变化。动画遮罩（Avatar Mask）限制该层影响的身体部位，本身不会把覆盖层变成加法层。"
+    },
+    {
+      "type": "paragraph",
+      "text": "以走路挥手为例，基础层继续播放走路。挥手层只覆盖手臂与需要参与的上身骨骼，不覆盖腿，腿就沿用基础层当时的姿势。同一套逻辑也能让原地站立的角色挥手，此时腿沿用的是基础层的站姿。遮罩只解决谁控制姿势，不会自动修正脚滑，也不会补上动作原本需要的跨步和重心转移。"
+    },
+    {
+      "type": "link",
+      "text": "看原演示：Unity 官方的 Avatar Masks 教程",
+      "url": "https://www.youtube.com/watch?v=1dMoRECcstQ"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 手册：Animation Layers",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/animation-animator-controller/animation-state-machines/animation-layers",
+      "accessed": "2026-12-18"
+    },
+    {
+      "title": "Unity 官方教程：Avatar Masks",
+      "url": "https://www.youtube.com/watch?v=1dMoRECcstQ",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "无已核实可转载的封面；正文单独使用原创机制示意。"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "game-news-30-days-last-melody-20261217",
+  "slug": "game-news-30-days-last-melody-20261217",
+  "category": "game-news",
+  "type": "发售",
+  "label": "独立游戏",
+  "date": "2026-12-17",
+  "title": "《30 Days: The Last Melody》发售，把日常小游戏写进告别故事",
+  "summary": "MW Interaction 的手绘单人叙事游戏已在 Steam 开售；主角在生命最后 30 天重新走近身边的人。",
+  "tags": [
+    "Steam",
+    "叙事游戏",
+    "手绘"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "看 Steam 商店页上的实机预告与截图",
+      "url": "https://store.steampowered.com/app/4836000/30_Days_The_Last_Melody/"
+    },
+    {
+      "type": "paragraph",
+      "text": "由 MW Interaction 开发并自行发行的《30 Days: The Last Melody》已在 Steam 开售。团队在 12 月 17 日的发售帖中说，这是其两人团队的首作，开发历时约十个月。Steam 当前购买页列为 Windows 单人游戏，界面语言有英语和越南语，没有列出中文。"
+    },
+    {
+      "type": "heading",
+      "text": "小游戏放在故事里，而非独立闯关"
+    },
+    {
+      "type": "paragraph",
+      "text": "故事跟随一位只剩 30 天的年轻人。他重新联系身边的人，在相处中回看自己重视的生活。按开发者的商店说明，玩家会穿插完成取材于日常活动的小互动；这些小游戏是叙事的一部分，而不是商店页所主打的独立关卡模式。游戏用手绘二维场景承载故事，配乐也会随情节变化。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：正式商店页、购买状态、实机图库及语言",
+      "url": "https://store.steampowered.com/app/4836000/30_Days_The_Last_Melody/",
+      "accessed": "2026-12-18"
+    },
+    {
+      "title": "MW Interaction 团队的发售帖",
+      "url": "https://www.reddit.com/r/cozygames/comments/1ymom6o/after_10_months_of_hard_work_countless_challenges/",
+      "accessed": "2026-12-18"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方图库可在商店页观看，未核实其截图的转载许可。"
+  }
+}
