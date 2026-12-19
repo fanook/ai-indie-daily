@@ -1,0 +1,68 @@
+{
+  "id": "game-knowledge-unity-root-motion-20261219",
+  "slug": "game-knowledge-unity-root-motion-20261219",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "Unity 动画",
+  "date": "2026-12-19",
+  "title": "角色迈了同一步，为什么一个向前走、一个留在原地？",
+  "summary": "根运动指动画提供给角色对象的位移或转向：骨骼怎么摆，和角色在场景里走了多远，是两件事。",
+  "tags": [
+    "Unity",
+    "根运动",
+    "角色动画"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/root-motion-step-20261219.svg",
+      "alt": "两边是同一跨步姿势。左边原点仍在起始虚线上，右边原点沿箭头前移。",
+      "caption": "机制示意。同一跨步姿势与地面刻度；虚线标起点，绿点是当前角色原点。AI × INDIE LAB 原创。"
+    },
+    {
+      "type": "paragraph",
+      "text": "想象同一段向前跨步：左边的人抬脚再落下，角色原点留在原地；右边做同样的跨步，原点也随身体向前移动。在这个对照里，没有施加任何程序位移。"
+    },
+    {
+      "type": "heading",
+      "text": "姿势和位移不是一回事"
+    },
+    {
+      "type": "paragraph",
+      "text": "根运动（Root Motion）是从动画提取、用来驱动角色对象的位移或转向。以 Unity 6.0 的人形动画为例，引擎在播放时逐帧计算 Root Transform 的变化；当这一变化应用到角色对象时，动画既提供身体姿势，也带动游戏对象走过场景。"
+    },
+    {
+      "type": "heading",
+      "text": "一次跨步，谁决定跨多远"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如一段固定距离的跨步，动画可以在脚抬起之后逐渐推动对象，让迈步节奏和前移来自同一片段；同样的骨骼姿势也能用于原地动画，由角色控制器单独确定位移。导入设置允许将 XZ、Y 和转向分开处理，所以只由动画带动地面位移，不等于跳跃高度或转向也必须交给动画。"
+    },
+    {
+      "type": "paragraph",
+      "text": "根运动提供的是一帧一帧的位移变化，不代表角色一定能走到终点。墙面阻挡、斜坡和落点仍取决于角色如何处理这些位移。"
+    },
+    {
+      "type": "link",
+      "text": "看原示意：Unity 手册里的角色根变换",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/avatar-creationand-setup/root-motion"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 手册：How Root Motion works",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/animation-section/animation-mecanim/avatar-creationand-setup/root-motion",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "Unity 6000.6 手册：Scripting Root Motion",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/animation-section/animation-mecanim/avatar-creationand-setup/scripting-root-motion",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本篇只用正文机制示意，不另制封面。"
+  }
+}

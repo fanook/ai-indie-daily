@@ -1,0 +1,53 @@
+{
+  "id": "news-pytorch-216-metal-20261218",
+  "slug": "news-pytorch-216-metal-20261218",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 框架",
+  "date": "2026-12-18",
+  "title": "PyTorch 2.16 发布，Apple Silicon 的注意力运算换用原生 Metal 内核",
+  "summary": "新版把部分 Mac GPU 算子从 MPSGraph 迁到原生 Metal，也增加了可提前捕获并保存计算图的推理编译功能。",
+  "tags": [
+    "PyTorch",
+    "Apple Silicon",
+    "推理"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "PyTorch 团队在 12 月 17 日（北京时间 12 月 18 日）宣布 2.16.0 正式可用，二进制包已发布到 PyPI 和 PyTorch 下载站。更新覆盖 Mac GPU 运算和模型服务部署，两者不是同一项优化。"
+    },
+    {
+      "type": "heading",
+      "text": "注意力、LSTM 与 FFT 换用原生 Metal 内核"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Apple Silicon 上，新版让这些算子直接用 Metal 内核执行。官方报告称，其比较中的注意力算子约为旧 MPSGraph 路径的两倍速度；该数字只描述这项算子对比，不能外推为聊天生成或整套模型的速度翻倍。新版还为 MPS 加入了 MXFP8 和 NVFP4 矩阵乘法。"
+    },
+    {
+      "type": "heading",
+      "text": "把编译工作移到服务启动之前"
+    },
+    {
+      "type": "paragraph",
+      "text": "另一项更新允许提前捕获函数的计算图并保存编译产物，之后在新进程中加载，减少首次请求时现编译的等待。CUDA Graph 回放则属于 AOTInductor 的 CUDA 部署路径，不是这次 Apple Silicon Metal 内核更新的一部分。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PyTorch 官方 2.16 发布说明",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "PyTorch 开发者邮件列表：2.16.0 正式发布",
+      "url": "https://dev-discuss.pytorch.org/t/pytorch-2-16-0-general-availability/3689",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方发布页未核实到适合转载为封面的独立产品画面。"
+  }
+}

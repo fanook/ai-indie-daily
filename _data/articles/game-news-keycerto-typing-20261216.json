@@ -1,0 +1,58 @@
+{
+  "id": "game-news-keycerto-typing-20261216",
+  "slug": "game-news-keycerto-typing-20261216",
+  "category": "game-news",
+  "type": "发售",
+  "label": "独立游戏",
+  "date": "2026-12-16",
+  "title": "《KEYCERTO》发售：把节奏打成一页带错字的故事",
+  "summary": "同一套曲目能用单键、双键或英语打字来玩；打错的字和漏掉的输入会留在纸上。",
+  "tags": [
+    "Steam",
+    "节奏游戏",
+    "打字"
+  ],
+  "blocks": [
+    {
+      "type": "link",
+      "text": "看原演示：Steam 商店页的实机预告与截图",
+      "url": "https://store.steampowered.com/app/5469410/KEYCERTO/"
+    },
+    {
+      "type": "paragraph",
+      "text": "PlayerZero 的 Windows 节奏游戏《KEYCERTO》已于 12 月 15 日太平洋时间（北京时间 12 月 16 日）在 Steam 发售。它不只在曲终报分，还会留下一页随节拍写出来的文字。"
+    },
+    {
+      "type": "heading",
+      "text": "跟上节拍，也要打对字母"
+    },
+    {
+      "type": "paragraph",
+      "text": "单键模式用一个键跟拍，双键模式把节奏分给两个键。英语打字模式则要求按对应字母；打错字会留下错字，漏按会留下缺口。这样，同一篇故事在不同玩家手里会留下不同的错误痕迹。简体中文属于界面语言，不等于打字模式改用中文。"
+    },
+    {
+      "type": "heading",
+      "text": "试玩保留三种输入方式"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方发售公告列出 71 首曲目，每首设三种难度；免费试玩含 8 首曲目，三种输入方式都在。正式版还有谱面编辑器，可把自备音频和文字放进同一个可玩谱面。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：KEYCERTO 官方商店与实机预告",
+      "url": "https://store.steampowered.com/app/5469410/KEYCERTO/",
+      "accessed": "2026-12-19"
+    },
+    {
+      "title": "PlayerZero：Steam 正式发售公告",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Upgrade+to+GLOBAL+MEGALORD+EDITION&enddate=1797424686&feed=steam_community_announcements",
+      "accessed": "2026-12-19"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "实机画面直接链接 Steam，未核实可在本站转载。"
+  }
+}
