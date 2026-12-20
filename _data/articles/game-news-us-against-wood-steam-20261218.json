@@ -1,0 +1,45 @@
+{
+  "id": "game-news-us-against-wood-steam-20261218",
+  "slug": "game-news-us-against-wood-steam-20261218",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-18",
+  "title": "《Us Against Wood》发售：一群人只砍同一棵树",
+  "summary": "Henry Mead 的 Steam 新作只有一个共同目标，支持单人和在线合作。",
+  "tags": [
+    "Steam",
+    "联机",
+    "休闲游戏"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Henry Mead 开发并发行的《Us Against Wood》于 12 月 18 日在 Steam 发售。商店列出单人和在线合作模式。两种模式的目标相同：把一棵巨大树木砍倒。"
+    },
+    {
+      "type": "heading",
+      "text": "所有动作都落在同一个物体上"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店没有描述需要分别完成的订单或个人任务，也没有给出可确认的联机人数上限。页面介绍的循环围绕不断砍入树干展开。多人时，每个人朝同一棵树投入动作，进度通过树干缺口表现。"
+    },
+    {
+      "type": "link",
+      "text": "到 Steam 看官方实机素材",
+      "url": "https://store.steampowered.com/app/4801630/Us_Against_Wood/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店有实机素材，但未核实转载许可，正文链接到原页。"
+  },
+  "sources": [
+    {
+      "title": "Steam 商店：Us Against Wood",
+      "url": "https://store.steampowered.com/app/4801630/Us_Against_Wood/",
+      "accessed": "2026-12-20"
+    }
+  ]
+}

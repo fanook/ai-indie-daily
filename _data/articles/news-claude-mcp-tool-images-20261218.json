@@ -1,0 +1,53 @@
+{
+  "id": "news-claude-mcp-tool-images-20261218",
+  "slug": "news-claude-mcp-tool-images-20261218",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 工具",
+  "date": "2026-12-18",
+  "title": "Claude API 的 MCP 工具现在可以把图片交给模型",
+  "summary": "Anthropic 给远程 MCP 连接器加入图片返回的测试功能。图表和截图不必只用文字转述。",
+  "tags": [
+    "Claude",
+    "MCP",
+    "多模态"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Anthropic 12 月 18 日为 Claude 的 MCP 连接器增加了图片返回支持，仍处于测试阶段。工具如果返回一张图表或截图，Claude 可以接收图像；消息响应的工具结果中也会包含该图像。发布说明指定的测试请求头为 mcp-client-2026-11-21。"
+    },
+    {
+      "type": "heading",
+      "text": "变化发生在工具的返回值"
+    },
+    {
+      "type": "paragraph",
+      "text": "例如，远程工具生成一张关卡性能图。纯文字报表只能提供工具整理过的数字；以图片返回时，模型还可以看到坐标轴、尖峰与曲线之间的关系。前提仍是服务器实际返回图像，而不是仅给出图片网页的地址或一段说明。"
+    },
+    {
+      "type": "heading",
+      "text": "支持远程工具调用，不等于通用文件访问"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方文档将这项功能放在 MCP 连接器下。连接器访问的是可通过 HTTP 到达的远程 MCP 服务，目前覆盖工具调用；不能因此直接连接只跑在本机、通过标准输入输出通信的服务。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "暂无经核实可重新发布的对应产品实图。"
+  },
+  "sources": [
+    {
+      "title": "Anthropic：2026 年 12 月 18 日发布说明",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-18-2026",
+      "accessed": "2026-12-20"
+    },
+    {
+      "title": "Anthropic：MCP 连接器文档",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/mcp-connector",
+      "accessed": "2026-12-20"
+    }
+  ]
+}

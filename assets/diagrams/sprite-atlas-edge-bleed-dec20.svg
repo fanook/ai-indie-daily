@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+<title id="title">精灵图集串色对照</title><desc id="desc">两幅图都显示绿色地砖。第一幅的右边有一条洋红色细边，第二幅的边缘保持绿色。</desc>
+<defs>
+<pattern id="tiles" width="92" height="42" patternUnits="userSpaceOnUse"><rect width="92" height="42" fill="#719b64"/><path d="M0 41H92M0 0v20M46 21v20M0 20h92" stroke="#9ac084" stroke-width="2" opacity=".66"/></pattern>
+<clipPath id="a"><rect x="53" y="105" width="534" height="103" rx="9"/></clipPath>
+<clipPath id="b"><rect x="53" y="337" width="534" height="103" rx="9"/></clipPath>
+<linearGradient id="edge"><stop stop-color="#d7859c" stop-opacity="0"/><stop offset="1" stop-color="#bc4266"/></linearGradient>
+</defs>
+<rect width="640" height="520" rx="22" fill="#edece2"/>
+<rect x="25" y="27" width="590" height="218" rx="17" fill="#f9f7ed"/>
+<rect x="25" y="259" width="590" height="218" rx="17" fill="#f9f7ed"/>
+<g fill="#224638" font-family="sans-serif" font-weight="700" font-size="28"><text x="53" y="79">A · 边缘混入邻图颜色</text><text x="53" y="311">B · 留出隔离边界</text></g>
+<g clip-path="url(#a)"><rect x="53" y="105" width="534" height="103" fill="url(#tiles)"/><rect x="562" y="105" width="25" height="103" fill="url(#edge)"/></g>
+<rect x="53" y="337" width="534" height="103" rx="9" fill="url(#tiles)"/>
+<g font-family="sans-serif" font-size="19" fill="#667468"><text x="53" y="230">同一块绿地砖 · 同一缩放</text><text x="53" y="462">同一块绿地砖 · 同一缩放</text></g>
+</svg>

@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-sprite-atlas-edge-bleed-20261220",
+  "slug": "game-knowledge-sprite-atlas-edge-bleed-20261220",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "渲染与资源",
+  "date": "2026-12-20",
+  "title": "地砖一缩放就冒出粉边？精灵图集的串色",
+  "summary": "相邻素材在同一张贴图上，采样又会混合近邻像素，边线就可能露出来。",
+  "tags": [
+    "Unity",
+    "精灵图集",
+    "2D 渲染"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/sprite-atlas-edge-bleed-dec20.svg",
+      "alt": "同样大小的两块绿色地砖，第一块右边出现洋红细边，第二块右边保持绿色",
+      "caption": "机制示意：只改变图集边界处的隔离条件，不是 Unity 实测截图。"
+    },
+    {
+      "type": "paragraph",
+      "text": "图集串色（texture bleeding）是渲染一张精灵时，图集里相邻素材的颜色混进了它的边缘。比如绿地砖旁挨着粉色花朵：贴图本身没有画粉边，画面缩放后却可能露出一条粉线。"
+    },
+    {
+      "type": "heading",
+      "text": "过滤看的不一定是一个像素"
+    },
+    {
+      "type": "paragraph",
+      "text": "图集（Sprite Atlas）把多张小图排进同一张纹理。双线性过滤会加权混合采样点附近的四个纹素；采样点靠近地砖的图集边界时，这一组邻居可能跨进旁边那张图。开启 Mipmap 后，缩小时还可能使用低分辨率纹理层级，该层级的颜色预先由更多原始像素汇合而成。"
+    },
+    {
+      "type": "heading",
+      "text": "隔离间距和边缘扩色不是一件事"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Unity 的 Sprite Atlas 中，Padding 是素材之间预留的像素间距；Alpha Dilation 则把精灵边缘颜色扩展至相邻透明像素。前者让相邻素材离得远一些，后者改变透明边附近参与过滤的颜色。图上的两块地砖只是解释这种边界效应，不用来估算所有缩放下需要多少像素。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文使用一张有明确用途的原创机制图，首页保留文字卡片。"
+  },
+  "sources": [
+    {
+      "title": "Unity 6.3 LTS：Sprite Atlas Inspector",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/unity2d/sprite/atlas/sprite-atlas-reference",
+      "accessed": "2026-12-20"
+    },
+    {
+      "title": "Unity 6.6：Padding、Alpha Dilation 和纹理过滤",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/unity2d/sprite/atlas/sprite-atlas-reference",
+      "accessed": "2026-12-20"
+    }
+  ]
+}
