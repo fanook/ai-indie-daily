@@ -1,0 +1,44 @@
+{
+  "id": "news-gemini-helium-20261218",
+  "slug": "news-gemini-helium-20261218",
+  "category": "news",
+  "type": "模型发布",
+  "label": "开发工具",
+  "date": "2026-12-18",
+  "title": "Google 发布 Gemini Helium，瞄准高频编码任务",
+  "summary": "Google 的测试显示，Helium 在默认思考档达到 Hydrogen 的推理评分，输出 token 用量则少了逾四成。",
+  "tags": [
+    "Google",
+    "Gemini",
+    "编程"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google 于 12 月 18 日发布 Gemini Helium，定位是需要频繁调用模型的任务，包括代码修改、跨工具工作流及并行运行的子代理。Google 宣布开发者可通过 Gemini API、Google AI Studio 和 Google Antigravity 使用；面向普通用户的 Gemini 应用与搜索也开始接入。"
+    },
+    {
+      "type": "heading",
+      "text": "少用 token，不等于按同一比例降价"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google 称，Helium 在默认思考档对比 Hydrogen，以少逾四成的输出 token 达到对照中的推理评分。在另一组内部实时代码测试中，中等思考档的估算成本低两至三成；最高档部分编码轮次最快约为对照的两倍。这是不同档位、不同任务的比较，不能把三个数字当成同一个运行条件下的收益。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Google 把并行子代理列为主要使用场景之一：主任务可以把彼此独立的检查交给多个子任务，再汇总。这里单次模型的输出用量与整次工作流的调用次数是两个量；并行缩短等待时间，不表示总用量也会按相同比例下降。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "发布公告的主图是产品字标，正文保留文字卡。"
+  },
+  "sources": [
+    {
+      "title": "Google：Gemini Helium 发布公告",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

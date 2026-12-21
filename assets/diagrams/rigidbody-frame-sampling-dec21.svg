@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="414" viewBox="0 0 680 414">
+<rect x="2" y="2" width="676" height="410" rx="28" fill="#f5f2eb" stroke="#ded9cd" stroke-width="2"/>
+<g font-family="sans-serif" font-weight="600" fill="#24443a" font-size="26">
+<text x="48" y="57">逐帧看到的位置</text>
+<text x="48" y="107" font-size="22">关闭插值</text><text x="48" y="245" font-size="22">开启插值</text>
+</g>
+<g stroke="#d0cbc0" stroke-width="2" stroke-dasharray="4 7">
+<path d="M90 125V330 M190 125V330 M290 125V330 M390 125V330 M490 125V330 M590 125V330"/>
+</g>
+<path d="M90 181H290V161H490V141H590" fill="none" stroke="#976641" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#976641" stroke="#f5f2eb" stroke-width="3"><circle cx="90" cy="181" r="9"/><circle cx="190" cy="181" r="9"/><circle cx="290" cy="161" r="9"/><circle cx="390" cy="161" r="9"/><circle cx="490" cy="141" r="9"/><circle cx="590" cy="141" r="9"/></g>
+<path d="M90 321L590 271" fill="none" stroke="#267260" stroke-width="4"/>
+<g fill="#267260" stroke="#f5f2eb" stroke-width="3"><circle cx="90" cy="321" r="9"/><circle cx="190" cy="311" r="9"/><circle cx="290" cy="301" r="9"/><circle cx="390" cy="291" r="9"/><circle cx="490" cy="281" r="9"/><circle cx="590" cy="271" r="9"/></g>
+<path d="M88 357H606l-12-7m12 7-12 7" fill="none" stroke="#4c6257" stroke-width="2.5" stroke-linecap="round"/>
+<text x="90" y="389" font-family="sans-serif" font-size="20" fill="#40554b">渲染帧的先后顺序</text></svg>

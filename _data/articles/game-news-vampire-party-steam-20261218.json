@@ -1,0 +1,54 @@
+{
+  "id": "game-news-vampire-party-steam-20261218",
+  "slug": "game-news-vampire-party-steam-20261218",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-18",
+  "title": "poncle 发售 Vampire Party：吸血鬼幸存者做成四人派对",
+  "summary": "系列新作把单方向刷怪换成小场地里的即兴投掷，支持单人、同屏和在线对局。",
+  "tags": [
+    "Steam",
+    "同屏多人",
+    "poncle"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "《吸血鬼幸存者》的工作室 poncle 于 12 月 18 日在 Steam 推出独立作品 Vampire Party。它不是原作的多人更新，而是一款最多四人参加的 3D 派对游戏。"
+    },
+    {
+      "type": "heading",
+      "text": "场地里的东西，就是这一回合的招式"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家在小场地里移动，捡起地上的石块等道具投掷；特殊招式甚至能把另一个角色举起来扔出去。比起原作不断升级武器并撑过敌潮，新作一轮里的选择更多来自角色站位、手边有什么，以及谁先把道具抢走。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 商店列有单人、同屏与在线的合作和对战。开发商注明，同一键盘最多两人，三到四人同机需要手柄补足。"
+    },
+    {
+      "type": "link",
+      "text": "看 Steam 商店里的官方玩法演示",
+      "url": "https://store.steampowered.com/app/5711280/Vampire_Party/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "商店有官方玩法演示，可直达原页；未核实截图的站外复用条件，不转载。"
+  },
+  "sources": [
+    {
+      "title": "Steam：Vampire Party 商店页及官方演示",
+      "url": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+      "accessed": "2026-12-21"
+    },
+    {
+      "title": "poncle：Vampire Party 发售说明",
+      "url": "https://store.steampowered.com/news/app/5711280/view/373399425881473591",
+      "accessed": "2026-12-21"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-rigidbody-interpolation-20261221",
+  "slug": "game-knowledge-rigidbody-interpolation-20261221",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "物理与渲染",
+  "date": "2026-12-21",
+  "title": "画面帧率很高，刚体为什么还是一顿一顿？",
+  "summary": "物理每隔固定时间才给出位置，渲染却可能更频繁；插值补的是画面，不是物理计算。",
+  "tags": [
+    "Unity",
+    "刚体",
+    "插值"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/rigidbody-frame-sampling-dec21.svg",
+      "alt": "同样间隔的渲染帧下，关闭插值时位置重复并跳变，开启时显示位置逐帧变化",
+      "caption": "等间隔渲染帧的示意：纵向位置只表示物体在沿行进方向移动，不是 Unity 实测曲线。"
+    },
+    {
+      "type": "paragraph",
+      "text": "刚体插值（Rigidbody Interpolation）是在两个已算出的物理姿态之间，为渲染帧计算显示位置和旋转。物理仍按固定步长更新，插值只决定画面这一帧把刚体画在哪里。"
+    },
+    {
+      "type": "heading",
+      "text": "一帧一帧在画，物理位置却不一定一帧一换"
+    },
+    {
+      "type": "paragraph",
+      "text": "以 Unity 6 的刚体为例，假设物理每 20 毫秒更新一次，画面每秒渲染 120 帧。两个物理更新之间通常夹着不止一张画面。没有插值时，这些帧可能重复显示同一个刚体位置，下一次物理更新又一下子跳到新位置，镜头跟着刚体时尤其显眼。"
+    },
+    {
+      "type": "heading",
+      "text": "用已经发生的运动换取连续画面"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 的 Interpolate 用前两次物理更新得到的姿态补中间位置，显示结果因此比模拟落后一步；在这个例子里是 20 毫秒。Extrapolate 不等下一次计算，而是根据现有速度往前估计。匀速时它可能看起来更及时；物体突然撞墙时，预估姿态可能越过墙面，再在下一次更新后回正。两者变化的是渲染姿态，不是撞墙本身的求解精度。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "原创建模关系图只用于正文，首页保留文字卡。"
+  },
+  "sources": [
+    {
+      "title": "Unity 6.6：Rigidbody interpolation",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/rigidbody/rigidbody-interpolation",
+      "accessed": "2026-12-21"
+    },
+    {
+      "title": "Unity 6.3：固定更新",
+      "url": "https://docs.unity.com/en-us/engine/6000.3/manual/scripting/managing-time-and-frame-rate/fixed-updates",
+      "accessed": "2026-12-21"
+    }
+  ]
+}
