@@ -1,0 +1,49 @@
+{
+  "id": "game-news-for-good-measure-release-20261214",
+  "slug": "game-news-for-good-measure-release-20261214",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-14",
+  "title": "两把卷尺共用一条尺带，《For Good Measure》在 Steam 发售",
+  "summary": "Not For Cats 的解谜游戏让两个角色用推开和收近过关，可单人控制两边，或双人合作。",
+  "tags": [
+    "Steam",
+    "解谜",
+    "合作"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Not For Cats 自研自发的《For Good Measure》于 12 月 14 日在 Steam 发售。两把卷尺共用同一条尺带，每个玩家只控制自己一端推开或收近。过关目标不是让先到的人独自离开，而是让两端都抵达各自的目标。"
+    },
+    {
+      "type": "heading",
+      "text": "同样两种动作，不同顺序"
+    },
+    {
+      "type": "paragraph",
+      "text": "单人模式由同一人操作两端，双人则可以本地或在线合作。商店展示里还有受重力影响的推箱、按钮、门和彩色箱子；卷尺的移动因此不只决定自己落在哪，还会改变接下来如何摆放机关。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 页面列出 96 关、免费试玩版、关卡编辑器与 Steam 创意工坊，界面语言只列英语。"
+    },
+    {
+      "type": "link",
+      "text": "看 Steam 上的开发者玩法演示",
+      "url": "https://store.steampowered.com/app/4293800/For_Good_Measure/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam：For Good Measure 官方商店页",
+      "url": "https://store.steampowered.com/app/4293800/For_Good_Measure/",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "已有开发者实机演示链接，未核实单独转载画面的许可。"
+  }
+}

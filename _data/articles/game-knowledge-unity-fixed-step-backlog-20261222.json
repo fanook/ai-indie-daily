@@ -1,0 +1,59 @@
+{
+  "id": "game-knowledge-unity-fixed-step-backlog-20261222",
+  "slug": "game-knowledge-unity-fixed-step-backlog-20261222",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 引擎",
+  "date": "2026-12-22",
+  "title": "为什么一帧卡住后，Unity 可能还要补算几步物理？",
+  "summary": "物理按固定步长推进，画面并不一定匀速输出。出现长帧时，两条时间线的差距会反过来增加 CPU 工作。",
+  "tags": [
+    "Unity",
+    "物理",
+    "性能"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/unity-fixed-step-backlog.svg",
+      "alt": "同为每步二十毫秒，正常帧补算一步，六十毫秒的长帧可能补算三步。",
+      "caption": "固定步长都是 20 毫秒，只改变这一帧经过的时间；图为机制示意，不是性能实测。"
+    },
+    {
+      "type": "paragraph",
+      "text": "固定时间步（Fixed Timestep）是每次物理模拟推进的游戏时间，不是画面刷新间隔。画面可以时快时慢；当积累的时间超过一个固定步长，Unity 会在进入本帧其余逻辑前执行到期的固定更新。"
+    },
+    {
+      "type": "heading",
+      "text": "差的不是一次移动，而是几次计算"
+    },
+    {
+      "type": "paragraph",
+      "text": "想象一个弹球在墙间反弹：以 20 毫秒为一步，在没有前帧余量、时间缩放为 1 且没触及补算上限的简化例子里，20 毫秒对应一次物理推进，60 毫秒则可对应三次。每一步都可能处理新的接触，而不是直接把球放到 60 毫秒之后的位置。连续的长帧可能因此让 CPU 更忙。"
+    },
+    {
+      "type": "heading",
+      "text": "上限能截断补算"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 的 Maximum Allowed Timestep 限制单帧追赶的模拟时间。超过上限时，物理可以暂时落后于现实时间，避免把所有欠下的步骤塞进同一帧。刚体插值则只让两次更新之间的显示更平滑，不改变物理计算的步数。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0：理解物理性能问题",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/physics-optimization/physics-performance-issues",
+      "accessed": "2026-12-22"
+    },
+    {
+      "title": "Unity 6.6：固定步长与 CPU 开销",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/physics-section/physics-overview/physics-optimization/cpu/frequency",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文已有原创时间对照图，封面采用文字卡片。"
+  }
+}

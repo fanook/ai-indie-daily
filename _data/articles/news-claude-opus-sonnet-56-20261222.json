@@ -1,0 +1,53 @@
+{
+  "id": "news-claude-opus-sonnet-56-20261222",
+  "slug": "news-claude-opus-sonnet-56-20261222",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 模型",
+  "date": "2026-12-21",
+  "title": "Claude Opus 与 Sonnet 同升 5.6，Sonnet 成为免费默认",
+  "summary": "两款模型的 API 单价沿用 5.5。Anthropic 的公布结果也显示，不是每项编程测试都同步上涨。",
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "编程"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Anthropic 在标注 12 月 21 日的公告中发布 Claude Opus 5.6 和 Sonnet 5.6。Claude 免费用户默认使用 Sonnet 5.6；付费用户可选择两款。Claude Platform 的模型 ID 分别是 claude-opus-5-6 和 claude-sonnet-5-6；公司称两款模型每 token 的输入与输出价格均与各自的 5.5 相同。"
+    },
+    {
+      "type": "heading",
+      "text": "编程提升并不整齐"
+    },
+    {
+      "type": "paragraph",
+      "text": "在 Anthropic 公布的 FrontierCode 2.0 Main 测试中，Opus 从 47.3% 到 57.6%，Sonnet 从 42.2% 到 52.1%。但在 Terminal-Bench 4.1 中，Sonnet 5.6 为 67.9%，略低于 Sonnet 5.5 的 68.8%。前者只是这一套任务和配置下的提升，不能概括所有终端编程工作。"
+    },
+    {
+      "type": "heading",
+      "text": "视觉演示来自软件，不是原生图像生成"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方展示了用软件生成的可视化和界面。在 Blender 的对照里，模型通过键鼠操作制作同一个桥梁场景；另一些演示则由模型编写程序来渲染。Anthropic 明确区分了这类产出和直接生成像素的图像或视频模型。"
+    },
+    {
+      "type": "link",
+      "text": "看 Anthropic 原演示",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anthropic：Claude Opus 5.6 与 Sonnet 5.6 发布公告",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "accessed": "2026-12-22"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "以原公告链接保留官方演示，不另行复制未核实转载条件的画面。"
+  }
+}
