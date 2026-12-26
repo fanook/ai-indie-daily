@@ -1,0 +1,57 @@
+{
+  "id": "game-news-card-werewolf-buzzrow-20261225",
+  "slug": "game-news-card-werewolf-buzzrow-20261225",
+  "category": "game-news",
+  "type": "发售资讯",
+  "label": "独立游戏",
+  "date": "2026-12-22",
+  "title": "把狼人杀变成单人的手牌辩论：《Card Werewolf: Buzzrow Academy》发售",
+  "summary": "GIGABIT GAME LAB 把多人语音推理、发言时机与逐步解锁的身份压进单人卡牌叙事。",
+  "tags": [
+    "Steam",
+    "卡牌",
+    "社交推理"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "独立开发与发行方 GIGABIT GAME LAB 的 Card Werewolf: Buzzrow Academy 已于北京时间 12 月 22 日推出 Steam 版；美区商店日期标为 12 月 21 日，正式发售公告标为 12 月 22 日。核查时美区可购买，标准价 4.99 美元，首发八折 3.99 美元，优惠至 1 月 4 日。"
+    },
+    {
+      "type": "heading",
+      "text": "发言成为可操作的手牌"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家面对的是自动行动的同学：可以暂时不发言，也可以打出怀疑、支持或赞同等对话卡片，并选择发言的对象和时机。它将自然语言争论转换为有限的卡牌与回合决策，不需要召集其他玩家或开启语音聊天。"
+    },
+    {
+      "type": "paragraph",
+      "text": "首轮只有五名参与者，后续循环引入更多身份和卡片，最终会议可容纳十五名角色。校园中的时间循环会重启一天，但此前积累的信任保留下来；课后访问同学还能够揭开故事并得到新牌。"
+    },
+    {
+      "type": "heading",
+      "text": "范围及素材披露"
+    },
+    {
+      "type": "paragraph",
+      "text": "以上机制来自开发方资料，本站未实测。Steam 标注单人、Windows 10 64 位起步；开发方披露美术、音乐、文本和宣传使用过生成式 AI 辅助，但游玩时不会即时生成内容。"
+    },
+    {
+      "type": "link",
+      "text": "看官方商店的实机画面与发售公告",
+      "url": "https://store.steampowered.com/app/5633030/Card_Werewolf_Buzzrow_Academy/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam 官方商店与发售公告",
+      "url": "https://store.steampowered.com/app/5633030/Karetn%C3%AD_Vlkodlaci_Akademie_Buzzrow/",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店提供游戏画面；未核实转载授权，保留原图链接。"
+  }
+}

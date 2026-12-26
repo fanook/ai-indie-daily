@@ -1,0 +1,59 @@
+{
+  "id": "game-news-digging-for-worms-steam-20261224",
+  "slug": "game-news-digging-for-worms-steam-20261224",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-23",
+  "title": "《A Game About Digging For Worms》发售：从一把铲子挖到地下矿场",
+  "summary": "USUBOV GAMES 的第一人称挖掘游戏用出售蚯蚓、升级工具和逐层探索构成成长循环，支持单人与在线合作。",
+  "tags": [
+    "Steam",
+    "独立游戏",
+    "挖掘",
+    "合作"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "USUBOV GAMES 的《A Game About Digging For Worms》于 12 月 23 日在 Steam 发售。北京时间 12 月 24 日查询 Steam 美区商店数据，已解除发售锁定，支持 Windows，原价 6.99 美元、当时折后 6.29 美元。价格会随地区和促销变化。"
+    },
+    {
+      "type": "heading",
+      "text": "蚯蚓是从浅到深的交换媒介"
+    },
+    {
+      "type": "paragraph",
+      "text": "按开发者商店介绍，玩家从一座花园、一把铲子开始，在土墙里寻找蚯蚓，带到码头换取报酬，再购买更强的挖掘装备。较大的石块需要用镐破碎，再由吸尘设备收集，石块里还可能出现矿产。"
+    },
+    {
+      "type": "heading",
+      "text": "升级改变挖掘方式"
+    },
+    {
+      "type": "paragraph",
+      "text": "随着装备升级，玩家可以驾驶有双钻头的挖掘机器人，并用充电装置和发电机保持它的工作能力。开发者称地下有 24 层，还包括旧矿井、矿车和船只；水泵、任务与隐蔽发现让挖掘路径不局限于不断下沉。游戏同样支持 Steam 好友在线合作，多个玩家在同一场地分工。以上来自官方玩法介绍，并非本站完成的游戏实测。"
+    },
+    {
+      "type": "link",
+      "text": "看原实机：Steam 商店中的挖土、破岩和机器人工作演示",
+      "url": "https://store.steampowered.com/app/5518400/A_Game_About_Digging_For_Worms/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam｜A Game About Digging For Worms",
+      "url": "https://store.steampowered.com/app/5518400/A_Game_About_Digging_For_Worms/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "title": "Steam 商店公开数据（美区）",
+      "url": "https://store.steampowered.com/api/appdetails?appids=5518400&cc=us&l=english",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "开发者实机视频在官方商店可见，未确认媒体转载许可，保留原视频链接。"
+  }
+}

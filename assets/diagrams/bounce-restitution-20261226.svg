@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" role="img" aria-labelledby="title desc">
+<title id="title">相同落下高度，不同回弹高度</title>
+<desc id="desc">两个相同的球从同样的高度落下。有效恢复系数0.8时回弹高度为原落下高度64%，0.3时为9%，高度从接触时球心位置算起。</desc>
+<rect x="0" y="0" width="720" height="540" rx="18" fill="#f4f0e8"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#233f39" text-anchor="middle">
+ <text x="360" y="51" font-size="31" font-weight="600">从相同位置落下</text>
+ <rect x="24" y="81" width="330" height="435" rx="15" fill="#fffdf8"/>
+ <rect x="366" y="81" width="330" height="435" rx="15" fill="#fffdf8"/>
+ <text x="189" y="128" font-size="30" font-weight="600">e = 0.8</text>
+ <text x="531" y="128" font-size="30" font-weight="600">e = 0.3</text>
+</g>
+<!-- Common reference height and ground; ghost circles indicate start position. -->
+<g fill="none" stroke="#b0b4a4" stroke-width="2.6" stroke-dasharray="7 6">
+ <path d="M53 181 H325 M395 181 H667"/>
+ <path d="M189 207 V415 M531 207 V415"/>
+ <circle cx="189" cy="181" r="20"/><circle cx="531" cy="181" r="20"/>
+</g>
+<g stroke="#324d44" stroke-width="3" stroke-linecap="round">
+ <path d="M53 435 H325 M395 435 H667"/>
+</g>
+<g fill="#dadfd0">
+ <path d="M54 438H325V450H54zM396 438H667V450H396z"/>
+</g>
+<!-- Contact height measured at center: y=415. Drop displacement:234. 0.8²=64%, 0.3²=9%. -->
+<g fill="none" stroke="#d0a472" stroke-width="2.8" stroke-dasharray="6 5">
+ <path d="M90 265.24H325 M432 393.94H667"/>
+</g>
+<g fill="#648d77" stroke="#355d4a" stroke-width="2.5">
+ <circle cx="189" cy="265.24" r="20"/><circle cx="531" cy="393.94" r="20"/>
+</g>
+<g fill="#fff" opacity="0.55"><circle cx="183" cy="258.24" r="5"/><circle cx="525" cy="386.94" r="5"/></g>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#233f39" text-anchor="middle">
+ <text x="189" y="490" font-size="32" font-weight="700">回到 64%</text>
+ <text x="531" y="490" font-size="32" font-weight="700">回到 9%</text>
+</g>
+</svg>

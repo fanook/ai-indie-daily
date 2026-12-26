@@ -1,0 +1,67 @@
+{
+  "id": "news-openai-sound-generation-20261226",
+  "slug": "news-openai-sound-generation-20261226",
+  "category": "news",
+  "type": "产品更新",
+  "label": "AI 创作工具",
+  "date": "2026-12-23",
+  "title": "ChatGPT 与 Codex 新增声音生成：从环境音到游戏事件的音效",
+  "summary": "OpenAI 12 月 23 日公布新声音模型，支持从文字描述生成并叠加立体声环境音、音效、器乐和合成对白；目前不接受音频输入，也未开放 API。",
+  "tags": [
+    "OpenAI",
+    "Codex",
+    "声音生成",
+    "游戏音效"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12 月 23 日，OpenAI 在 ChatGPT 更新日志和独立安全说明中公布声音生成能力。它面向游戏、动画、视频等创作项目，可以按文字描述产生立体声素材，再将多种声音叠加到同一个项目中。"
+    },
+    {
+      "type": "heading",
+      "text": "声音可以连续存在，也可以跟着事件发生"
+    },
+    {
+      "type": "paragraph",
+      "text": "除了描述声源的性质，提示中还可以指定它何时出现。例如，一段原创的室内场景可以持续保有低声的机器运转声，门打开时再出现一声短促的铰链摩擦。前者负责维持环境氛围，后者为可见事件提供听觉反馈。官方说明支持通过文字描述调整声音强弱和出现时刻，而不是只生成一段与画面无关的音频。这个室内场景是机制示例，并非实测结果。"
+    },
+    {
+      "type": "paragraph",
+      "text": "声音由专门学习文本到音频映射的新模型生成。安全说明将人声部分描述为基于用户提供台词的合成语音：它能以不同方式念出台词，但不能可靠地自行编出并演绎未提供的对白。"
+    },
+    {
+      "type": "heading",
+      "text": "有器乐和合成对白，但不是歌曲生成或录音编辑器"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方帮助文档把功能范围限定在创作项目的器乐、环境音、音效及合成语音。独立歌曲、歌词和歌唱不在支持范围内，也不支持指定某位艺人的音乐风格或克隆人声。声音生成模型不能接收一段录音作为参考，不能直接修复录音、降噪或编辑已有音轨。"
+    },
+    {
+      "type": "paragraph",
+      "text": "OpenAI 表示，该功能正向全球全部付费 ChatGPT 方案的网页端和桌面端推出，ChatGPT 端需要开启较高推理档位的 Work 模式，Instant 模式不支持。使用仍受到额度限制；截至 12 月 26 日，官方文档没有提供这一声音生成模型的 API 接口。此处讨论的是新声音生成功能，不代表其他语音 API 同步发生变化。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方发布和安全说明以文字为主；未核实到可转载且对应真实产品界面的配图，保留文字卡片。"
+  },
+  "sources": [
+    {
+      "title": "ChatGPT release notes · December 23, 2026（OpenAI）",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "accessed": "2026-12-26"
+    },
+    {
+      "title": "Generating sound in ChatGPT and Codex（OpenAI 帮助中心）",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "accessed": "2026-12-26"
+    },
+    {
+      "title": "Sound System Card（OpenAI，2026-12-23）",
+      "url": "https://deploymentsafety.openai.com/sound/introduction",
+      "accessed": "2026-12-26"
+    }
+  ]
+}

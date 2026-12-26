@@ -1,0 +1,72 @@
+{
+  "id": "game-knowledge-unity-texture-runtime-format-20261223",
+  "slug": "game-knowledge-unity-texture-runtime-format-20261223",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 引擎",
+  "date": "2026-12-23",
+  "title": "同一张贴图，为什么运行时占用可以差四倍？",
+  "summary": "PNG 是源文件格式，GPU 采用自身的采样格式。运行时的位深、尺寸、设备支持与文件压缩分别决定不同成本。",
+  "tags": [
+    "Unity",
+    "纹理压缩",
+    "GPU 内存",
+    "移动端"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/texture-gpu-formats-20261223.svg",
+      "alt": "同一张1024乘1024纹理，RGBA32 GPU数据占4 MiB，ASTC 4×4占1 MiB，两种矩形条严格按4比1画出",
+      "caption": "这里只比较相同尺寸的最高分辨率纹理数据，不计 mipmap 或其他开销；原创机制示意，数据按 Unity 6.6 纹理格式表计算，非实机性能测试。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一张图保存为很小的 PNG 文件，并不意味着它进入游戏后仍然只占这么多内存。GPU 纹理格式（GPU texture format）是显卡或移动设备的图形芯片在运行时保存、读取纹理数据所采用的格式。Unity 导入 PNG 或 JPEG 后，可以根据构建目标转换成另一种格式。"
+    },
+    {
+      "type": "heading",
+      "text": "四倍差距从每个像素需要多少位而来"
+    },
+    {
+      "type": "paragraph",
+      "text": "以 1024×1024、带透明通道的纹理为例，RGBA32 为红、绿、蓝、透明度各保存 8 位，共 32 位，也就是每像素 4 字节。最高分辨率这一层需要 4,194,304 字节，即 4 MiB。"
+    },
+    {
+      "type": "paragraph",
+      "text": "ASTC 4×4 把 4×4 个像素组成一个编码块：每块 128 位，16 个像素平均每个 8 位。对于同样尺寸且设备原生支持这一格式的纹理，最高分辨率层是 1 MiB。压缩块不能逐像素无损地保存所有原始颜色，因此不同内容上的画质差异取决于编码结果。"
+    },
+    {
+      "type": "heading",
+      "text": "压小下载包，不一定压小显存"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.6 文档还区分了 Crunch 与 GPU 格式。Crunch 可以在 DXT 或 ETC 的结果外追加可变码率压缩，减少磁盘或包体上的数据；加载时 CPU 把这一层还原成 DXT 或 ETC，再交给 GPU。两份相同 GPU 格式、相同尺寸的纹理，即使其中一份在磁盘上经过了 Crunch，常驻 GPU 的格式大小也不会因为额外的文件压缩而下降。"
+    },
+    {
+      "type": "heading",
+      "text": "设备不支持，计算结果就可能改变"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果设备不支持目标纹理格式，Unity 会解压到平台回退格式，同时可能增加额外的内存和加载时间。ASTC 的 1 MiB 计算只适用于支持该格式、未发生回退的情形。运行时内存之外，包体大小、加载耗时、纹理采样带宽与画质是不同指标，不能用其中一个直接代替另外几个。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.6 User Manual：GPU texture format fundamentals",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/fundamentals",
+      "accessed": "2026-12-23"
+    },
+    {
+      "title": "Unity 6.6 User Manual：GPU texture formats reference",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本文使用原创正文机制图，不另设装饰性封面。"
+  }
+}

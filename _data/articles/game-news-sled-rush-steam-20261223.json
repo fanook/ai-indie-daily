@@ -1,0 +1,63 @@
+{
+  "id": "game-news-sled-rush-steam-20261223",
+  "slug": "game-news-sled-rush-steam-20261223",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-22",
+  "title": "《Sled Rush》登上 Steam：越滑越快，也越难舍弃路边的礼物",
+  "summary": "Hoax Games 的单人无尽雪橇游戏让最远距离与漫画收集共存：安全路线和追逐奖励往往不是同一条路。",
+  "tags": [
+    "Steam",
+    "独立游戏",
+    "无尽跑酷",
+    "收集"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "由 Hoax Games 开发并发行的《Sled Rush》于 12 月 22 日在 Steam 发售，支持 Windows 单人游玩。截至北京时间 12 月 23 日，Steam 商店数据已经显示解除发售锁定；美区标价 2.49 美元，当时折后为 1.74 美元。地区与折扣变化不代表固定售价。"
+    },
+    {
+      "type": "heading",
+      "text": "雪坡在每一次出发后重新生成"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏把雪橇放在一条持续向下延伸的雪坡上。按开发商对玩法的说明，每局地形重新生成，冰面、沟壑和倒下的松树等障碍会影响滑行路径；越往后雪橇速度越快。单次最长距离用于 Steam 全球排行榜，好友榜则呈现身边玩家的记录。"
+    },
+    {
+      "type": "heading",
+      "text": "同一条坡上存在两种目标"
+    },
+    {
+      "type": "paragraph",
+      "text": "滑得更远之外，玩家还可收集沿途礼物，用来解锁画廊里的漫画。在开发商给出的例子里，一份礼物出现在坡道前方，玩家既可以选择跳跃去够到礼物，也可以维持更稳妥的路线争取距离纪录。解锁的漫画在两次滑行之间阅读，和即时的距离分数形成两套不同节奏的反馈。"
+    },
+    {
+      "type": "paragraph",
+      "text": "商店还披露开发中曾使用生成式 AI 协助漫画插画、游戏文字和翻译、部分 3D 模型及玩法实现。这是开发者自己的披露，并不说明各种资产中 AI 生成内容的具体占比。"
+    },
+    {
+      "type": "link",
+      "text": "看原实机：开发者在 Steam 发布的雪坡滑行画面与预告",
+      "url": "https://store.steampowered.com/app/5555420/Sled_Rush/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sled Rush｜Steam 官方商店及开发者玩法披露",
+      "url": "https://store.steampowered.com/app/5555420/Sled_Rush/",
+      "accessed": "2026-12-23"
+    },
+    {
+      "title": "Steam 商店公开数据（美区）",
+      "url": "https://store.steampowered.com/api/appdetails?appids=5555420&cc=us&l=english",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店展示实机视频及截图，但未找到可确认的媒体转载许可，保留官方实机链接。"
+  }
+}

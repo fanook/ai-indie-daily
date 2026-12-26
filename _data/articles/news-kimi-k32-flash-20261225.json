@@ -1,0 +1,71 @@
+{
+  "id": "news-kimi-k32-flash-20261225",
+  "slug": "news-kimi-k32-flash-20261225",
+  "category": "news",
+  "type": "模型更新",
+  "label": "AI 模型",
+  "date": "2026-12-22",
+  "title": "Kimi K3.2 Flash：将速度和成本放在旗舰能力之前",
+  "summary": "月之暗面发布首款 Flash 模型，支持百万 token 上下文与图像、视频输入；应用先上线，开放权重和通用 API 尚在计划内。",
+  "tags": [
+    "Kimi",
+    "多模态",
+    "Agent"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "月之暗面研究博客在 12 月 22 日发布 Kimi K3.2 Flash。它是 Kimi 系列首次面向速度和成本推出的较小模型，并不是替代所有场景的旗舰版本。官方称 K3.1 Pro 仍在复杂任务中更强。"
+    },
+    {
+      "type": "heading",
+      "text": "实际可用范围"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kimi.com、移动端、Kimi Work 和 Kimi Code 已宣布开放；Kimi Code 文档显示 k3.2-flash 面向 Andante / Plus 及以上会员，支持低、高、最高三档推理强度，默认高档。官方发布时称通用 API 和开放权重将在未来数周陆续推出，不能把已宣布的价格当作通用 API 已开放。"
+    },
+    {
+      "type": "heading",
+      "text": "面向游戏开发的视觉编程示例"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方让强化学习不同训练阶段的三个检查点在 Godot 4 中用程序化美术生成同一个互动微型花园。展示中后期版本的场景构成、玻璃材质、动态光照与粒子反馈更完整。这是官方展示的单项案例，不等于独立的游戏开发成功率，也不是本站实测。"
+    },
+    {
+      "type": "link",
+      "text": "看原演示与模型公告",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash?query=getting-started"
+    },
+    {
+      "type": "heading",
+      "text": "价格与边界"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方公布的未来通用 API 价格，以每百万 token 计，输入 0.30 美元，输出 1.20 美元，命中缓存的输入 0.006 美元。官方也记录了高推理档过度推敲以及任务范围扩张的问题。应用内会员额度与未来 API 计费属于不同渠道。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kimi Research Blog 发布日期",
+      "url": "https://www.kimi.com/en/blog/",
+      "accessed": "2026-12-25"
+    },
+    {
+      "title": "K3.2 Flash 官方技术公告",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash?query=getting-started",
+      "accessed": "2026-12-25"
+    },
+    {
+      "title": "Kimi Code 使用范围与推理档",
+      "url": "https://www.kimi.com/code/docs/en/",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方示例可从原文查看，未确认图片转载权。"
+  }
+}

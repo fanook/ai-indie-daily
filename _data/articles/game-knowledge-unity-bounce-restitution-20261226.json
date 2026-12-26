@@ -1,0 +1,56 @@
+{
+  "id": "game-knowledge-unity-bounce-restitution-20261226",
+  "slug": "game-knowledge-unity-bounce-restitution-20261226",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "引擎技术",
+  "date": "2026-12-26",
+  "title": "弹力设为 0.8，为什么球没有弹回原高度的八成？",
+  "summary": "恢复系数描述碰撞后沿碰撞方向保留的相对速度，而非回弹高度。",
+  "tags": ["Unity", "物理碰撞", "游戏手感"],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/bounce-restitution-20261226.svg",
+      "alt": "两个球从相同位置落下，有效恢复系数为 0.8 时回到落下高度的 64%，为 0.3 时回到 9%。",
+      "caption": "原创机制示意：虚线圆是起始位置，实心圆是第一次回弹的最高位置。高度按球心从接触位置向上计算。"
+    },
+    {
+      "type": "paragraph",
+      "text": "设想一个弹球解谜场景：两个大小、质量相同的球从同一高度落到固定的水平地面，只改变碰撞表现。一个反弹到半空，另一个几乎停在地面。两者的区别可以用恢复系数（Coefficient of Restitution）来描述：它表示碰撞前后沿碰撞方向的相对速度之比。"
+    },
+    {
+      "type": "heading",
+      "text": "速度不是高度"
+    },
+    {
+      "type": "paragraph",
+      "text": "以球垂直落到固定地面为例，恢复系数记作 e。球以速度 v 撞击地面后，理想回弹速度就是 e × v，方向相反。0 表示法向没有回弹，1 表示法向速度完整恢复。由于升空所需的能量与速度平方成正比，在忽略空气阻力、碰撞变形等因素时，第一次回弹的相对高度是 e²。若球从接触位置上方 1 米处自由落下，e = 0.8 时约回到 0.64 米，e = 0.3 时约回到 0.09 米。这是理想计算，不是 Unity 实测数据。"
+    },
+    {
+      "type": "heading",
+      "text": "接触的两种材质共同决定弹性"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 的内置 3D 物理中，Physics Material 的 Bounciness 表示材质的恢复系数，范围为 0 到 1。两件物体接触时，求解器需要一个碰撞所用的共同系数；Bounce Combine 提供平均值、最小值、乘积和最大值四种组合方式。例如球的数值为 0.8、地面为 0.2，若两者均采用 Average，共同系数为 0.5，而不是球自身的 0.8。"
+    },
+    {
+      "type": "heading",
+      "text": "为什么落地后不会一直弹"
+    },
+    {
+      "type": "paragraph",
+      "text": "每次碰撞消耗部分法向运动能量时，回弹会越来越低。此外 Unity 6.0 的 3D 物理有 Bounce Threshold：低于该相对速度时不再触发回弹，文档给出的默认值为 2。这个阈值能让物体在足够慢时结束细小反弹，因此理想高度公式只适用于实际触发回弹、且主要作垂直运动的情况。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "本篇卡片保留文字，正文另有原创机制示意。"
+  },
+  "sources": [
+    {"title": "Unity 6.0 User Manual — Collider surface bounciness", "url": "https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/collider-surfaces/collider-surface-bounce", "accessed": "2026-12-26"},
+    {"title": "Unity 6.0 Scripting API — PhysicsMaterialCombine", "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/physicsmaterialcombine", "accessed": "2026-12-26"},
+    {"title": "Unity 6.0 Scripting API — Physics.bounceThreshold", "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/physics/bouncethreshold", "accessed": "2026-12-26"}
+  ]
+}

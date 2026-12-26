@@ -1,0 +1,73 @@
+{
+  "id": "game-knowledge-unity-2d-ground-sort-20261224",
+  "slug": "game-knowledge-unity-2d-ground-sort-20261224",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 引擎",
+  "date": "2026-12-24",
+  "title": "人物走到树前，为什么还被树遮住？",
+  "summary": "俯视 2D 游戏的前后关系不仅取决于贴图画了什么，还取决于渲染顺序和用于排序的地面落点。",
+  "tags": [
+    "Unity",
+    "2D 渲染",
+    "精灵排序",
+    "俯视游戏"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/sprite-ground-sort-20261224.svg",
+      "alt": "同样的位置和贴图，固定树在上层时树盖住站在较低位置的角色；按地面落点排序后，角色显示在树前",
+      "caption": "同一位置、同一套图形，只改变树与人物的绘制先后。原创机制示意，不是实际 Unity 截图。"
+    },
+    {
+      "type": "paragraph",
+      "text": "精灵排序（Sprite Sorting）决定多个 2D 图像重叠时的前后关系。在简单俯视游戏里，人物的脚比树根更靠近屏幕下侧，玩家通常预期人物遮住树的一部分。如果树始终位于一个更靠前的固定渲染层，人物即使走到树前也仍可能被它挡住。"
+    },
+    {
+      "type": "heading",
+      "text": "图形坐标和绘制先后不是同一回事"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 先比较 Sorting Layer，再比较该层中的 Order in Layer，以及材质的渲染队列等条件。已经由高优先级条件区分了前后，后续距离排序不会推翻它。处在相同层级、顺序和渲染队列的精灵，才会继续以距离等规则区分。"
+    },
+    {
+      "type": "heading",
+      "text": "俯视场景可以用地面方向作为距离"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.6 的 2D 渲染文档说明，自定义透明排序轴可以用 (0, 1, 0) 将世界 Y 方向作为远近判断依据。较高位置的对象被视为更远，较低位置的对象较晚绘制而显示在前方。这是一种平面景深关系，不要求每张贴图都有真实三维体积。"
+    },
+    {
+      "type": "heading",
+      "text": "为什么排序点常与脚底或树根有关"
+    },
+    {
+      "type": "paragraph",
+      "text": "一棵很高的树，其图像中心可能位于空中的树冠，而人物图像中心通常在躯干。如果把两个中心直接用于平面方向排序，临近树根时前后切换位置就不一定与地面关系一致。Sprite Renderer 的排序点可以取中心或 Pivot；当 Pivot 与脚底、树根等地面落点对应时，示例中的遮挡切换更接近俯视空间的视觉预期。该方式并不等于碰撞检测，也不能单靠一个排序值解决所有跨越多物体的遮挡。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.6：Change the sorting order of 2D GameObjects",
+      "url": "https://docs.unity.com/en-us/engine/6000.6/manual/unity2d/sprite/sort-sprites/2d-renderer-sorting",
+      "accessed": "2026-12-24"
+    },
+    {
+      "title": "Unity 6.5：2D rendering order",
+      "url": "https://docs.unity.com/en-us/engine/6000.5/manual/unity2d/sprite/sort-sprites/sort-sprites",
+      "accessed": "2026-12-24"
+    },
+    {
+      "title": "Unity 6.6：Sprites sorting order 与 Sprite Sort Point",
+      "url": "https://docs.unity.cn/6000.6/Documentation/Manual/sprite/sort-sprites/sort-sprites-landing.html",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文含原创机制图，不另设装饰性封面。"
+  }
+}

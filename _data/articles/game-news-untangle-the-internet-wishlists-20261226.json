@@ -1,0 +1,72 @@
+{
+  "id": "game-news-untangle-the-internet-wishlists-20261226",
+  "slug": "game-news-untangle-the-internet-wishlists-20261226",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "独立游戏",
+  "date": "2026-12-24",
+  "title": "《Untangle The Internet》愿望单破20万：一间机房，六个人整理电缆",
+  "summary": "开发者公布正式发售前的关注数据，同时回应免费试玩15%的进度上限；正式版计划于2027年1月13日登陆 Steam。",
+  "tags": [
+    "独立游戏",
+    "联机合作",
+    "模拟经营",
+    "Steam"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12月24日，独立工作室 Loudbox Games 在 Steam 官方社区公告中披露，其第一人称整理模拟游戏《Untangle The Internet》的愿望单数量已超过20万。这是开发者公布的关注数据，并非销量。商店页面显示，Windows 版本计划于2027年1月13日发售，目前完整游戏尚未解锁。"
+    },
+    {
+      "type": "heading",
+      "text": "把理线做成可以共同推进的工作"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏假设互联网中断，数据中心地面堆满了纠缠的电缆。玩家需要从线堆里抽出一根线，找到对应端口并将它接好。连接成功后，线路逐渐整齐、机房灯光依次亮起；工作获得的收入可以投入工具升级，但实际理线仍要由玩家完成。"
+    },
+    {
+      "type": "paragraph",
+      "text": "正式版商店列出单人和最多6人在线合作。在合作模式中，玩家共用机房和资金，而不是各自完成彼此独立的关卡。"
+    },
+    {
+      "type": "heading",
+      "text": "试玩有15%的进度上限"
+    },
+    {
+      "type": "paragraph",
+      "text": "免费试玩已于12月8日开放。工作室解释，它采用正式游戏中的一间完整尺寸机房，而不是缩小的教学场景；为避免试玩包含整间机房的数小时内容，进度到15%就停止，按开发者估计，多数玩家约需一个半小时。团队承认初期未把这一限制交代清楚。"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者表示，正式版会移除这一上限，允许整理完整机房并前往其他地点；同一台电脑上的试玩存档可以延续到正式版。团队当前仍在根据试玩反馈改善性能、好友加入联机的故障、说明文字和已报告的问题。"
+    },
+    {
+      "type": "link",
+      "text": "官方预告与实机截图（Steam 商店）",
+      "url": "https://store.steampowered.com/app/5577160/Untangle_The_Internet/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店提供实机预告及截图，但未核实截图的转载授权，保留文字卡并链接官方画面。"
+  },
+  "sources": [
+    {
+      "title": "Loudbox Games：Thank you for 200,000 wishlists! + Updates（2026-12-24）",
+      "url": "https://steamcommunity.com/app/5577160/allnews/",
+      "accessed": "2026-12-26"
+    },
+    {
+      "title": "Untangle The Internet Steam 正式版商店页",
+      "url": "https://store.steampowered.com/app/5577160/Untangle_The_Internet/",
+      "accessed": "2026-12-26"
+    },
+    {
+      "title": "Untangle The Internet Demo Steam 试玩页",
+      "url": "https://store.steampowered.com/app/5586490/Untangle_The_Internet_Demo/",
+      "accessed": "2026-12-26"
+    }
+  ]
+}

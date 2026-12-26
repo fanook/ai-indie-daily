@@ -1,0 +1,76 @@
+{
+  "id": "news-google-antigravity-mobile-20261223",
+  "slug": "news-google-antigravity-mobile-20261223",
+  "category": "news",
+  "type": "产品更新",
+  "label": "AI 编程",
+  "date": "2026-12-21",
+  "title": "Google Antigravity 上线手机端：代理任务不必守在电脑前",
+  "summary": "原生 Android 与 iOS 应用将云端代理和已配对电脑的代理放到同一个任务面板，还能查看代码差异和应用预览。",
+  "tags": [
+    "Google",
+    "AI 编程",
+    "远程代理",
+    "移动端"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Google 于 12 月 21 日发布 Antigravity 的原生移动应用。它不是把桌面编辑器等比例缩到手机上，而是把任务发起、进度查看、修改审阅和权限确认集中在手机。应用的通知针对代理等候输入或任务完成等状态，用户可以从通知回到具体任务。"
+    },
+    {
+      "type": "heading",
+      "text": "同一个面板，两种运行位置"
+    },
+    {
+      "type": "paragraph",
+      "text": "Remote Agents（云端代理）在 Google 管理的独立环境中运行，手机锁屏或电脑关闭不影响执行。个人 Google 账号可以在手机上连接 GitHub 仓库、选择分支，或者启动无项目任务，并查看云端应用预览或浏览器操作画面。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Remote Control（远程控制）则把原有桌面任务留在已配对的电脑上。构建、调试和其他工具调用仍由电脑完成，手机负责发出消息、查看结果或确认操作；因此连接的电脑仍需能够提供服务。两条路线并不是同一种执行环境。"
+    },
+    {
+      "type": "heading",
+      "text": "手机能审阅差异，但不是完整 IDE"
+    },
+    {
+      "type": "paragraph",
+      "text": "移动端能查看逐行代码差异、计划、测试结果，并对代理的关键操作答复。官方文档列明，完整文件树、终端和 Git 界面仍属于桌面及 CLI，手机更侧重启动、审阅和继续已有任务。"
+    },
+    {
+      "type": "heading",
+      "text": "可用范围"
+    },
+    {
+      "type": "paragraph",
+      "text": "Android 最低要求 Android 14，iPhone 和 iPad 最低要求 iOS 26 或 iPadOS 26。个人账号的免费方案也可以使用远程代理，Pro 与 Ultra 的用量和模型选择更多；工作账号的远程功能还依赖方案和管理员开关，GitHub 仓库连接等能力限定个人账号。原生应用暂不覆盖欧洲经济区、英国及瑞士，相关地区仍有网页和桌面入口。"
+    },
+    {
+      "type": "link",
+      "text": "看原演示：官方发布页中的手机界面和代码审阅画面",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Introducing Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "accessed": "2026-12-23"
+    },
+    {
+      "title": "Antigravity Mobile overview：系统、方案与功能",
+      "url": "https://antigravity.google/docs/mobile/overview/",
+      "accessed": "2026-12-23"
+    },
+    {
+      "title": "Remote Agents：云端运行及计划限制",
+      "url": "https://antigravity.google/docs/remote-agents/",
+      "accessed": "2026-12-23"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方发布页含产品演示，但尚未确认界面图再发布许可，本文保留原演示链接。"
+  }
+}

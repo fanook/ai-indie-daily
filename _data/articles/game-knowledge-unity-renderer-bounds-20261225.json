@@ -1,0 +1,65 @@
+{
+  "id": "game-knowledge-unity-renderer-bounds-20261225",
+  "slug": "game-knowledge-unity-renderer-bounds-20261225",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "引擎技术",
+  "date": "2026-12-25",
+  "title": "明明还在镜头里，为什么旗子突然消失？",
+  "summary": "GPU 顶点变形改变可见轮廓，却不一定改变 CPU 用于剔除的包围盒。",
+  "tags": [
+    "Unity",
+    "渲染",
+    "剔除"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "设想一面随风摆动的旗子：镜头移到边缘时，它的一半仍伸进画面，但旗子突然整块消失。另一个旗子使用相同网格和风动画，却在伸进镜头时继续显示。两者唯一不同的是用于渲染剔除的包围范围。这是机制示例，而非实测截图。"
+    },
+    {
+      "type": "heading",
+      "text": "包围盒是什么"
+    },
+    {
+      "type": "paragraph",
+      "text": "渲染器包围盒（Renderer Bounds）是包裹可渲染对象的轴对齐盒子。Unity 用这种简化范围辅助判断渲染对象是否可能进入相机视野。这样不必为每个对象的全部顶点逐一判断能否看见。"
+    },
+    {
+      "type": "heading",
+      "text": "为什么画面与包围盒会分离"
+    },
+    {
+      "type": "paragraph",
+      "text": "常规顶点着色器可以让草、布、旗子摆动，变形发生在 GPU 的渲染过程中；CPU 上原先的包围盒未必知道新的顶点位置。当旧盒子已经完全离开视锥，而变形后的几何仍伸进视锥时，剔除判断可能让整件物体消失。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 文档区分 localBounds 与 bounds：前者描述局部空间中的盒子，后者描述世界空间中的盒子。自定义局部边界能覆盖顶点变形最大范围；世界空间覆盖值也可用于同类情况。文档提醒这些运行时自定义边界不会自动保存在场景或预制件中。"
+    },
+    {
+      "type": "heading",
+      "text": "范围并非越大越好"
+    },
+    {
+      "type": "paragraph",
+      "text": "如果最大摆幅已经包含在边界内，旗子仍在画面时就不会因为旧边界完全在相机外而被错误剔除。但是边界大得过多，会让无法看见的物体也更可能被保留，降低剔除效率。包围盒不代表实际造型，也不等同物理碰撞体；它是保守的可见性范围。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 Renderer.localBounds",
+      "url": "https://docs.unity3d.com/kr/6000.0/ScriptReference/Renderer-localBounds.html",
+      "accessed": "2026-12-25"
+    },
+    {
+      "title": "Unity 6.0 Renderer.bounds",
+      "url": "https://docs.unity3d.com/kr/6000.0/ScriptReference/Renderer-bounds.html",
+      "accessed": "2026-12-25"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "文字对照说明，暂无经独立评审的图片。"
+  }
+}

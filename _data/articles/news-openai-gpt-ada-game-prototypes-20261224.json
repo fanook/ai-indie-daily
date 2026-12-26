@@ -1,0 +1,72 @@
+{
+  "id": "news-openai-gpt-ada-game-prototypes-20261224",
+  "slug": "news-openai-gpt-ada-game-prototypes-20261224",
+  "category": "news",
+  "type": "研究案例",
+  "label": "AI 创作",
+  "date": "2026-12-21",
+  "title": "OpenAI 用 GPT-Ada 制作两款游戏原型，公布可试玩研究版本",
+  "summary": "两项 Unreal Engine 原型分别探索电影世界的交互化，以及可破坏物件的制作。模型目前通过 Voyager 向选定组织开放。",
+  "tags": [
+    "GPT-Ada",
+    "OpenAI",
+    "游戏创作",
+    "Unreal Engine"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "OpenAI 于 12 月 21 日公开 GPT-Ada 的两项游戏研究案例：一个来自尚在制作中的动画电影 CRITTERZ，另一个是从零设计的 Bite Size Town。团队报告两项原型的探索历时约两周。"
+    },
+    {
+      "type": "heading",
+      "text": "从动画角色到可操作角色"
+    },
+    {
+      "type": "paragraph",
+      "text": "CRITTERZ 的制作方提供影视片段和概念稿，OpenAI 团队据此在 Unreal Engine 中重建岛屿。GPT-Ada 参与生成角色网格、材质与动作，也处理草叶交互、湖面反光和滑翔逻辑。团队另做了表情编辑工具，让创作者分别调节眉毛、眼睑和嘴部，而不是只能重新生成整张脸。"
+    },
+    {
+      "type": "heading",
+      "text": "可以咬开的物件，不只是完整模型"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bite Size Town 中玩家从小物件逐步成长，吞咬不同尺度的家具。开发者展示了一只木鸭，从完整外观、分裂后的木纹延续到碎块碰撞形状均需建模。官方报告单个木鸭制作约四小时，并将类似流程拓展到约 600 个不同物件。它们是同一项目的过程记录，不是不同工作室的横向效率测试。"
+    },
+    {
+      "type": "heading",
+      "text": "可玩的是研究版本，模型并未全面开放"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方文章提供两项 Windows 与 Mac 下载链接，但明确为研究预览，设备兼容性与运行表现可能不同。GPT-Ada 本身是 Voyager 首个模型，按项目向受邀企业或研究组织提供；这与公众可以下载原型是两回事，当前未公布面向普通使用者的 API 定价或通用开放日期。"
+    },
+    {
+      "type": "link",
+      "text": "看原演示：官方研究文章中的实机、角色编辑与物件碎裂画面",
+      "url": "https://openai.com/index/next-generation-game-development/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "accessed": "2026-12-24"
+    },
+    {
+      "title": "GPT-Ada System Card addendum",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "accessed": "2026-12-24"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方文章有实际研究演示，未确认截图转载许可，保留原演示链接。"
+  }
+}

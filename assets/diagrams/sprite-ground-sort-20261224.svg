@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 520 540" role="img" aria-labelledby="t">
+<title id="t">固定绘制顺序与按地面落点排序的遮挡对照</title>
+<defs>
+ <g id="ground">
+  <rect x="16" y="16" width="488" height="235" rx="19" fill="#fcfaf4"/>
+  <rect x="32" y="70" width="456" height="162" rx="12" fill="#e6ead6"/>
+  <path d="M32 106H488M32 151H488M32 196H488M101 70V232M180 70V232M260 70V232M340 70V232M420 70V232" fill="none" stroke="#cfd7bf" stroke-width="1.5" opacity=".5"/>
+  <ellipse cx="241" cy="184" rx="43" ry="13" fill="#6d8264" opacity=".25"/>
+  <ellipse cx="284" cy="211" rx="30" ry="9" fill="#6d8264" opacity=".27"/>
+ </g>
+ <g id="tree">
+  <path d="M225 114L250 114L252 181Q241 191 227 182Z" fill="#9a6846"/>
+  <circle cx="216" cy="112" r="43" fill="#507c55"/>
+  <circle cx="258" cy="107" r="47" fill="#466f50"/>
+  <circle cx="240" cy="86" r="36" fill="#70975d"/>
+  <ellipse cx="205" cy="92" rx="24" ry="18" fill="#86a76b"/>
+  <circle cx="270" cy="86" r="20" fill="#648a59"/>
+ </g>
+ <g id="person">
+  <path d="M270 178L270 203M295 178L295 203" stroke="#533f35" stroke-width="15" stroke-linecap="round"/>
+  <path d="M262 207H275M290 207H302" stroke="#41372f" stroke-width="9" stroke-linecap="round"/>
+  <rect x="257" y="150" width="51" height="43" rx="11" fill="#e7a746"/>
+  <path d="M261 160L250 179M305 160L316 179" stroke="#e7a746" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="283" cy="140" r="24" fill="#efa974"/>
+  <path d="M260 139Q261 112 283 115Q306 117 307 135Q288 132 278 125Q271 137 260 139Z" fill="#604339"/>
+  <circle cx="276" cy="142" r="2.8" fill="#3d3630"/><circle cx="290" cy="142" r="2.8" fill="#3d3630"/>
+ </g>
+</defs>
+<rect width="520" height="540" rx="22" fill="#f3f0e7"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#273d34" font-size="26" font-weight="700">
+ <use xlink:href="#ground"/>
+ <text x="36" y="41">固定：树始终画在前面</text>
+ <use xlink:href="#person"/><use xlink:href="#tree"/>
+ <g transform="translate(0 269)">
+  <use xlink:href="#ground"/>
+  <text x="36" y="41">按地面落点：人物在树前</text>
+  <use xlink:href="#tree"/><use xlink:href="#person"/>
+ </g>
+</g>
+<g stroke="#334f40" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-dasharray="4 4">
+ <path d="M240 186L118 186"/><path d="M283 212L118 212"/>
+ <path d="M240 455L118 455"/><path d="M283 481L118 481"/>
+</g>
+<g fill="#304d40" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="20" text-anchor="end">
+ <text x="110" y="192">树根</text><text x="110" y="218">脚底</text>
+ <text x="110" y="461">树根</text><text x="110" y="487">脚底</text>
+</g>
+<g fill="#304d40"><circle cx="240" cy="186" r="4"/><circle cx="283" cy="212" r="4"/><circle cx="240" cy="455" r="4"/><circle cx="283" cy="481" r="4"/></g>
+</svg>

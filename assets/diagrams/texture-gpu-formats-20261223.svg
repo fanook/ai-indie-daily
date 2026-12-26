@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 392" role="img" aria-labelledby="t">
+<title id="t">GPU 纹理数据对比：4 MiB 与 1 MiB</title>
+<rect width="520" height="392" rx="20" fill="#f3f0e7"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#253a35">
+ <text x="26" y="39" font-size="25" font-weight="700">1024 × 1024 纹理</text>
+ <text x="26" y="66" font-size="20" fill="#526862">GPU 数据量</text>
+ <rect x="20" y="83" width="480" height="129" rx="15" fill="#fffdf8"/>
+ <text x="40" y="116" font-size="25" font-weight="700">RGBA32</text>
+ <text x="40" y="145" font-size="20" fill="#526862">32 bit/像素</text>
+ <rect x="40" y="160" width="320" height="32" rx="5" fill="#315c51"/>
+ <path d="M120 160v32 M200 160v32 M280 160v32" stroke="#d0e0d5" stroke-opacity=".55" stroke-width="2"/>
+ <text x="380" y="185" font-size="27" font-weight="700">4 MiB</text>
+ <rect x="20" y="227" width="480" height="129" rx="15" fill="#fffdf8"/>
+ <text x="40" y="260" font-size="25" font-weight="700">ASTC 4×4</text>
+ <text x="40" y="289" font-size="20" fill="#526862">8 bit/像素</text>
+ <rect x="40" y="304" width="320" height="32" rx="5" fill="#e4e9dd"/>
+ <rect x="40" y="304" width="80" height="32" rx="5" fill="#315c51"/>
+ <path d="M120 304v32 M200 304v32 M280 304v32" stroke="#fffdf8" stroke-width="2"/>
+ <text x="380" y="329" font-size="27" font-weight="700">1 MiB</text>
+</g>
+</svg>
