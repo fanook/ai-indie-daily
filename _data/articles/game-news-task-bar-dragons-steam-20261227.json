@@ -1,0 +1,77 @@
+{
+  "id": "game-news-task-bar-dragons-steam-20261227",
+  "slug": "game-news-task-bar-dragons-steam-20261227",
+  "category": "game-news",
+  "type": "发行动态",
+  "label": "游戏发行",
+  "date": "2026-12-23",
+  "title": "《智龙迷城》首款 PC 游戏，把冒险挪到桌面底部",
+  "summary": "GungHo 推出免费的桌面常驻放置游戏《TASK BAR & DRAGONS》，将怪物养成与自动战斗结合，并用可选付费内容提供永久便利。",
+  "tags": [
+    "Steam",
+    "放置游戏",
+    "桌面游戏",
+    "抢先体验"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12月23日（北京时间），GungHo Online Entertainment 的《TASK BAR & DRAGONS》在 Steam 面向 Windows 开启抢先体验。官方将它称为《Puzzle & Dragons》（《智龙迷城》）系列的首款 PC 游戏。原系列以移动端消除、怪物收集和地牢冒险著称；这次没有直接搬移消除玩法，而是把怪物战斗做成桌面常驻的放置游戏。"
+    },
+    {
+      "type": "heading",
+      "text": "冒险只是桌面的一小条"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏运行在屏幕下方的狭长区域，还提供透明显示模式。怪物可自动召唤、攻击和推进地牢，玩家无需一直切回游戏操作，即可继续工作或观看视频。官方商店介绍称，关闭游戏后金币仍能积累。"
+    },
+    {
+      "type": "paragraph",
+      "text": "交互重点转向战斗前后的决策：选择前排防御、后排远程怪物与技能组合；关卡奖励提供怪物蛋和宝箱，可用于收集及强化。怪物既可随机融合，也可按固定配方融合，金币则用于扩大据点、开放养成功能及增加队伍位置。"
+    },
+    {
+      "type": "heading",
+      "text": "基础免费，便利功能付费"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 页面已显示免费游玩入口，并列出三项可选付费附加内容：初期扩容与奖励套装、加速套装和指定怪物融合配方。开发者预计抢先体验持续三至六个月，但会随反馈而改变；正式版仍将免费，计划增加成就、新内容并调整平衡。"
+    },
+    {
+      "type": "paragraph",
+      "text": "截至12月27日核查，Steam 商店显示203条评价中约49%为好评，评级为褒贬不一；SteamDB 12月27日北京时间07:15的公开快照显示约1.03万人同时在线。这两项只是当时的平台指标，不能推导游戏销量或未来表现。"
+    },
+    {
+      "type": "link",
+      "text": "查看官方预告与 Steam 商店截图",
+      "url": "https://store.steampowered.com/app/5099520/"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官网及商店有演示画面，但具体图片转载授权未独立核实，保留文字卡并链接官方展示。"
+  },
+  "sources": [
+    {
+      "title": "GungHo：Puzzle & Dragons Makes Its PC Debut with TASK BAR & DRAGONS（12月8日官方预告）",
+      "url": "https://gunghoonline.com/2026/12/08/puzzle-dragons-makes-its-pc-debut-with-task-bar-dragons-launching-in-early-access-december-23/",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TASK BAR & DRAGONS Steam 商店（玩法、付费、抢先体验与公开评价）",
+      "url": "https://store.steampowered.com/app/5099520/TASK_BAR_DRAGONS/?l=english",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "SteamDB：TASK BAR & DRAGONS（UTC解锁时间及在线快照）",
+      "url": "https://steamdb.info/app/5099520/",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "TASK BAR & DRAGONS 官方网站",
+      "url": "https://tad.gungho.jp/",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

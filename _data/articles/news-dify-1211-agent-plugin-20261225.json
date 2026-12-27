@@ -1,0 +1,76 @@
+{
+  "id": "news-dify-1211-agent-plugin-20261225",
+  "slug": "news-dify-1211-agent-plugin-20261225",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI Agent",
+  "date": "2026-12-25",
+  "title": "Dify 1.21.1 发布：Claude Code 和 Codex 可以直接构建工作流",
+  "summary": "Dify 新版推出测试阶段的 Agent 插件，让编程助手连接自部署工作空间，创建、测试并发布 AI 应用，同时为 MCP 客户端引入更细致的访问授权。",
+  "tags": [
+    "Dify",
+    "Claude Code",
+    "Codex",
+    "MCP"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12 月 25 日，Dify 发布 1.21.1。此次更新将可视化 AI 应用搭建平台与 Claude Code、Codex 的本地会话连接起来。通过处于测试阶段的 Dify 插件，编程助手能够参与工作流的创建和测试，不再只生成供人手动配置的方案。"
+    },
+    {
+      "type": "heading",
+      "text": "从对话中的需求变成 Dify 工作流"
+    },
+    {
+      "type": "paragraph",
+      "text": "插件通过 Dify 的命令行工具 difyctl 和管理接口访问工作空间。用户描述应用需求后，助手可以构建 Workflow 或 Chatflow，测试尚未发布的草稿，并在取得用户批准后执行发布。这里创建的是 Dify 平台内的应用，而不是任意类型的独立软件。官方发布说明明确支持连接自部署实例，插件目前仍处于测试阶段。"
+    },
+    {
+      "type": "heading",
+      "text": "每个连接的 Agent 可以有不同的权限"
+    },
+    {
+      "type": "paragraph",
+      "text": "新版同时统一了 MCP 客户端的 OAuth 登录方式。授权可限定为当前工作空间或账号所属的全部工作空间，再分别选择只读或者读写权限。这些权限不会超出用户已有的访问范围。即使是导出工作流定义这样的操作，也可能暴露敏感配置，因此 Dify 将它划入需要读写授权的操作。已连接的 Agent 可以在账户设置中单独查看和断开。"
+    },
+    {
+      "type": "heading",
+      "text": "可视化画布同样增加了对话编辑"
+    },
+    {
+      "type": "paragraph",
+      "text": "对于继续使用网页编辑器的用户，Dify 加入名为 Point and Talk 的功能，可指定画布中的节点或空白位置，用文字描述修改要求。已配置语音识别模型的实例也可通过语音输入。改动直接出现在草稿画布中，并支持撤销。"
+    },
+    {
+      "type": "paragraph",
+      "text": "这次版本还包含部署兼容性变化。其中，暂停工作流的新检查点格式无法被 1.21.0 的旧工作进程读取，因此官方明确要求滚动升级时先更新负责恢复工作流的进程。对自部署实例而言，这并非一次仅增加插件功能的无影响更新。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未核实到可合法转载且对应本次 Agent 插件更新的真实界面素材，保留文字卡片。"
+  },
+  "sources": [
+    {
+      "title": "Dify v1.21.1 官方发布说明",
+      "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "Dify：新增 Claude Code 与 Codex 插件的合并记录",
+      "url": "https://github.com/langgenius/dify/pull/48564",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "Dify：将首次 Agent 插件发行版本提前至 1.21.1",
+      "url": "https://github.com/langgenius/dify/pull/49134",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "Dify：统一 MCP OAuth 登录的合并记录",
+      "url": "https://github.com/langgenius/dify/pull/48269",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

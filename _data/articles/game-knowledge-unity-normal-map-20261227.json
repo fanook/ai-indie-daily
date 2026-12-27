@@ -1,0 +1,71 @@
+{
+  "id": "game-knowledge-unity-normal-map-20261227",
+  "slug": "game-knowledge-unity-normal-map-20261227",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏美术",
+  "date": "2026-12-27",
+  "title": "一块平板，为什么能看出立体的浮雕？",
+  "summary": "法线贴图改变表面参与光照计算的方向，让简单模型呈现凹凸明暗，却不增加真实几何细节。",
+  "tags": [
+    "Unity",
+    "材质",
+    "光照"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/normal-map-relief-20261227.svg",
+      "alt": "相同左侧光照下的两块平板，左侧没有细节，右侧有三处亮暗相间的浮雕，但两者侧面几何轮廓完全相同。",
+      "caption": "AI × INDIE LAB 原创机制示意。两块平板的几何形状相同，只有右侧参与光照的细节法线发生变化；并非引擎实测截图。"
+    },
+    {
+      "type": "paragraph",
+      "text": "一块没有复杂造型的平板，也能在光照下呈现凸起的纹饰。奇妙的是，从侧面看，它的边缘仍然是一条平直的线。这种效果来自法线贴图（Normal Map）：它用纹理记录表面各处在光照计算中应当朝向哪个方向。"
+    },
+    {
+      "type": "heading",
+      "text": "凹凸为什么会与光线有关"
+    },
+    {
+      "type": "paragraph",
+      "text": "法线是垂直于表面、指向外侧的方向。光从左侧照向一块平板时，如果材质是均匀的、表面各处朝向相同，光照变化也很少。如果表面真的雕出凸纹，纹路两侧的朝向不同，一侧受到较强的光，另一侧较暗，于是产生明显的立体感。"
+    },
+    {
+      "type": "paragraph",
+      "text": "法线贴图在不移动网格顶点的情况下，为光照计算提供这些额外的方向变化。例如，它让平板中间一部分区域的法线倾向光源，邻近区域背向光源。于是纹样会出现明暗，而且光源移动后，明暗也会跟着变化。Unity 6.0 内置渲染管线的 Standard Shader 支持这种贴图。"
+    },
+    {
+      "type": "heading",
+      "text": "蓝紫色贴图并不是物体的颜色"
+    },
+    {
+      "type": "paragraph",
+      "text": "普通颜色贴图主要描述表面的基础颜色，法线贴图则通过 RGB 数值编码方向。以常见的切线空间编码为例，接近 RGB (0.5, 0.5, 1) 的蓝紫色表示局部法线不偏离参考方向；不同颜色对应不同的倾斜方向。最终显示的是材质和实际光照共同计算出的颜色，而不是贴图文件上的蓝紫色。"
+    },
+    {
+      "type": "heading",
+      "text": "它能让纹样变立体，却不能把平板变成雕塑"
+    },
+    {
+      "type": "paragraph",
+      "text": "以一块装饰面板为例，细小的刻痕、压花或磨损可以用法线贴图表现，而真正突出轮廓的厚边、凸起把手属于几何形状。普通法线贴图不会把这些结构从平面推出来，也不会自行改变碰撞体；当镜头接近侧面、需要看见物体的真实边缘时，这种区别最明显。这也是高精度模型中的细节常被烘焙到贴图、主体轮廓仍由低精度网格保留的原因。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文另有原创机制示意；卡片保留文字，不以示意图冒充实机。"
+  },
+  "sources": [
+    {
+      "title": "Unity 6.0 User Manual — Introduction to normal maps (bump mapping)",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shader-built-in-configure-properties/standard-shader-texture-maps/material-parameter-normal-map/map",
+      "accessed": "2026-12-27"
+    },
+    {
+      "title": "Unity 6.0 User Manual — Introduction to surface normals",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shader-built-in-configure-properties/standard-shader-texture-maps/material-parameter-normal-map/surface-normals",
+      "accessed": "2026-12-27"
+    }
+  ]
+}
