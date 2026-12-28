@@ -1,0 +1,29 @@
+{
+  "id":"game-knowledge-unity-ccd-20261228",
+  "slug":"game-knowledge-unity-ccd-20261228",
+  "category":"game-knowledge",
+  "type":"概念解析",
+  "label":"引擎技术",
+  "date":"2026-12-28",
+  "title":"明明有墙，为什么速度快的小球会穿过去？",
+  "summary":"离散碰撞检测可能漏掉两个物理时间步之间的接触；连续碰撞检测通过预测运动过程减少这种穿透。",
+  "tags":["Unity","物理碰撞","连续碰撞检测"],
+  "blocks":[
+    {"type":"image","src":"./assets/diagrams/ccd-interval-20261228.svg","alt":"同样的小球朝同一块薄墙移动。离散检测只看到小球在墙两侧的两次位置，扫掠式连续检测在运动过程中找到小球首次接触墙的位置。","caption":"AI × INDIE LAB 原创机制示意。下图空心圆是未考虑碰撞时的预测位置，实心圆是预测的首次接触位置，并不代表碰撞后的最终位置。"},
+    {"type":"paragraph","text":"设想一个球在桌面游戏中高速滚向挡板。球明明没有可以穿过挡板的缝隙，却在下一刻出现在挡板后面。这个现象叫穿透（Tunneling），有时并不是模型缺少碰撞体，而是数字世界对运动的检查方式漏过了接触。"},
+    {"type":"heading","text":"物理世界并非每一瞬间都被计算"},
+    {"type":"paragraph","text":"离散碰撞检测（Discrete Collision Detection）在一个个物理时间步中检查碰撞。假设一个直径 0.1 米的球沿直线移动，速度为每秒 20 米，物理时间步长为 0.02 秒，那么单步移动距离约为 0.4 米。如果途中有厚度 0.05 米的固定薄墙，而且球在前后两次检查时都与墙没有重叠，就可能漏掉中间原本发生的接触。这些数字是简化的计算例子，不是引擎实测。"},
+    {"type":"heading","text":"连续检测关注两次位置之间的过程"},
+    {"type":"paragraph","text":"连续碰撞检测（Continuous Collision Detection，CCD）尝试发现两个物理时间点之间的碰撞。Unity 6.0 内置 3D 物理中的扫掠式 CCD 会根据当前速度沿物体前进方向检测碰撞形状经过的区域，估算它何时开始撞到障碍物，再让物理求解器处理接触；之后可以根据改变的速度继续计算。因此，高速球碰到挡板时，不必等到下一步已经进入墙后才发现问题。"},
+    {"type":"heading","text":"旋转和直线运动存在不同情况"},
+    {"type":"paragraph","text":"扫掠式 CCD 以直线移动为依据。一个固定在轴上的旋转拨杆，即使末端运动很快，它的旋转也不是这种直线扫掠直接覆盖的情况。Unity 的推测式 CCD 会结合物体的平移与旋转扩展检测范围，提前把潜在接触交给求解器，但预测范围与真实接触并不完全一致，也可能出现不该发生的碰撞或漏检。"},
+    {"type":"paragraph","text":"Unity 6.0 的 3D CCD 支持盒形、球形和胶囊形碰撞体。离散检测通常计算成本最低，而扫描运动路径、收集潜在接触以及处理更多求解步骤都会增加运算。连续碰撞检测提高的是两个物理时间步之间发现接触的机会，而不是保证每一次碰撞都符合真实世界。"}
+  ],
+  "sources":[
+    {"title":"Unity 6.0 User Manual — Discrete collision detection","url":"https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/collision-detection/discrete","accessed":"2026-12-28"},
+    {"title":"Unity 6.0 User Manual — Continuous collision detection (CCD)","url":"https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/collision-detection/continuous","accessed":"2026-12-28"},
+    {"title":"Unity 6.0 User Manual — Sweep-based CCD","url":"https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/collision-detection/continuous/sweep-based-ccd","accessed":"2026-12-28"},
+    {"title":"Unity 6.0 User Manual — Speculative CCD","url":"https://docs.unity.com/en-us/engine/6000.0/manual/physics-section/physics-overview/collision-section/collision-detection/continuous/speculative-ccd","accessed":"2026-12-28"}
+  ],
+  "coverProvenance":{"status":"unavailable","reason":"正文有原创机制对照图，首页保留文字卡片。"}
+}

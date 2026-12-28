@@ -1,0 +1,72 @@
+{
+  "id": "game-news-shovel-that-snow-20261226",
+  "slug": "game-news-shovel-that-snow-20261226",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "独立游戏",
+  "date": "2026-12-26",
+  "title": "《Shovel That Snow》发售：铲开北欧村庄的雪，也救出被困的猫",
+  "summary": "挪威独立团队 AEDANI Studio 的首款商业游戏以模拟积雪为核心，从铲雪、寻宝到帮助邻居，还把单手操控和低疲劳设置纳入设计。",
+  "tags": ["Steam", "独立游戏", "休闲模拟", "无障碍设计"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12月26日，AEDANI Studio 自研自发的《Shovel That Snow: Nordic Cleaner》登陆 Steam，支持 Windows、SteamOS/Linux 及简体中文界面和字幕。SteamDB 记录的解锁时间为北京时间26日18:57；截至12月28日，国区首发折后价为15.60元。"
+    },
+    {
+      "type": "heading",
+      "text": "积雪不只是等着清空的障碍"
+    },
+    {
+      "type": "paragraph",
+      "text": "暴风雪埋住了北欧村庄，玩家需要清出通往木屋的道路，帮助邻居寻找失散的宠物。雪中还埋着古老硬币，可以向神秘人物换取更强力的清雪工具。除了清理工作，游戏也允许玩家捏雪球、堆雪人，并逐渐接触到当地民间传说。"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发团队在12月17日的制作回顾中介绍，项目从概念走到发行准备阶段用了约六个月。三位美术人员制定了风格指南，技术美术据此调整积雪模拟的外观；场景则借鉴了团队生活在挪威时接触到的真实环境。团队也将北欧传说中的家宅精灵 Nisse 做成了游戏角色。"
+    },
+    {
+      "type": "heading",
+      "text": "不必长按，也能完成清雪"
+    },
+    {
+      "type": "paragraph",
+      "text": "工作室在12月19日公布的无障碍设计说明中介绍了两种单手模式：只用鼠标或只用键盘，就可以完成操作和菜单导航；原本需要持续按住的铲雪、移动等动作，能够设置为点击一次启停。第一人称视角可以调整视野、关闭走路时的镜头晃动，Windows 版还支持屏幕阅读器。整个游戏没有计时任务和快速按键事件（QTE）。"
+    },
+    {
+      "type": "paragraph",
+      "text": "12月26日正式发售后，团队公布的1.0.2补丁已修复连接手柄时摇杆漂移可能锁住鼠标、单手模式地图入口以及第三关寻找猫咪时可能卡关等问题。"
+    },
+    {
+      "type": "link",
+      "text": "查看官方 Steam 游戏页面、演示与截图",
+      "url": "https://store.steampowered.com/app/5342180"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam 官方商店：Shovel That Snow: Nordic Cleaner",
+      "url": "https://store.steampowered.com/app/5342180",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "AEDANI Studio：12月17日制作回顾、12月19日无障碍功能公告",
+      "url": "https://steamcommunity.com/app/5342180/allnews/",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "AEDANI Studio：12月26日发售与1.0.2补丁公告",
+      "url": "https://steamcommunity.com/app/5342180",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "SteamDB：解锁时间与地区价格记录",
+      "url": "https://steamdb.info/app/5342180/",
+      "accessed": "2026-12-28"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方商店声明游戏及素材保留全部权利，尚未找到明确允许本站转载的媒体素材；保留文字卡片及官方演示链接。"
+  }
+}

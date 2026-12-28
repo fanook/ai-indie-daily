@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="590" viewBox="0 0 720 590" role="img" aria-labelledby="title desc">
+<title id="title">同一个小球、同一块薄墙，不同碰撞检查范围</title>
+<desc id="desc">离散碰撞检查两次位置，小球一次在墙左边、一次在墙右边，两次均没有重叠。扫掠式连续碰撞检查这两次位置之间的运动路径，找出小球接触墙的时刻。</desc>
+<defs><pattern id="wall" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#d9bd91"/><path d="M0 8L8 0" stroke="#b39165" stroke-width="1.2"/></pattern><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#638477"/></marker></defs>
+<rect width="720" height="590" rx="18" fill="#f4f0e8"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#233f39" text-anchor="middle">
+ <text x="360" y="45" font-size="29" font-weight="600">相同小球 · 相同速度 · 相同薄墙</text>
+ <rect x="24" y="72" width="672" height="234" rx="15" fill="#fffdf8"/>
+ <rect x="24" y="322" width="672" height="244" rx="15" fill="#fffdf8"/>
+ <text x="360" y="112" font-size="29" font-weight="600">离散碰撞检测</text>
+ <text x="360" y="362" font-size="29" font-weight="600">扫掠式连续碰撞检测</text>
+</g>
+<g stroke="#94a69a" stroke-width="2.5" fill="none" stroke-dasharray="8 8"><path d="M140 187H580" marker-end="url(#arrow)"/><path d="M327 437H580"/></g>
+<g fill="url(#wall)" stroke="#ab8658" stroke-width="2"><rect x="355" y="135" width="22" height="106" rx="2"/><rect x="355" y="385" width="22" height="106" rx="2"/></g>
+<g fill="#668d7b" stroke="#355d4a" stroke-width="3"><circle cx="140" cy="187" r="28"/><circle cx="580" cy="187" r="28"/><circle cx="327" cy="437" r="28"/></g>
+<g fill="#668d7b" opacity="0.22" stroke="#355d4a" stroke-width="3"><circle cx="140" cy="437" r="28"/></g>
+<circle cx="580" cy="437" r="28" fill="none" stroke="#a6afa1" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M172 437H289" stroke="#638477" stroke-width="3" marker-end="url(#arrow)" opacity="0.9"/>
+<circle cx="355" cy="437" r="5.5" fill="#bc6d3e"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#233f39" text-anchor="middle" font-size="25" font-weight="500">
+ <text x="140" y="265">起点</text><text x="580" y="265">下一步</text>
+ <text x="360" y="292" fill="#94542f" font-size="23">两次采样均未重叠 · 漏检</text>
+ <text x="140" y="515">起点</text><text x="327" y="515">首次接触</text><text x="580" y="515" fill="#63796e">原预测终点</text>
+ <text x="360" y="550" font-size="23">发现碰撞时刻 · 交由物理求解器处理</text>
+</g>
+</svg>

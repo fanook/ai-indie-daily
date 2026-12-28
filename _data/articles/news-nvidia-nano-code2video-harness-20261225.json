@@ -1,0 +1,86 @@
+{
+  "id": "news-nvidia-nano-code2video-harness-20261225",
+  "slug": "news-nvidia-nano-code2video-harness-20261225",
+  "category": "news",
+  "type": "开源研究预览",
+  "label": "AI 创作工具",
+  "date": "2026-12-25",
+  "title": "NVIDIA 公开 Nano Code2Video：让编程 Agent 建造可编辑的 3D 影片场景",
+  "summary": "NVIDIA 研究团队将多 Agent 视频制作框架公开到 GitHub，保留 Blender 场景和代码，并公开示例影片的模型费用和 GPU 占用数据。",
+  "tags": [
+    "NVIDIA",
+    "Blender",
+    "Agent",
+    "程序化动画"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "北京时间 12 月 25 日，NVIDIA 研究团队将 Nano Code2Video 的多 Agent 制作框架合入公开的 nanolize 仓库。这项研究预览不是一个直接输出视频像素的生成模型，而是借助编程 Agent 编写场景、动画和渲染代码，让影片背后的 3D 场景成为可编辑的产物。代码采用 Apache 2.0 许可，附带的第三方素材仍需遵守各自的条款。"
+    },
+    {
+      "type": "heading",
+      "text": "先建立场景，再由渲染器生成影片"
+    },
+    {
+      "type": "paragraph",
+      "text": "团队提供两种不同规模的工具：独立的 Nano Code2Video 技能适用于单个编程 Agent；多 Agent 框架则在 Slurm 集群中协调多个会话及渲染任务。后者把影片需求拆成镜头要求，不同会话负责资产、灯光或机位，再汇入场景。独立评审比较候选画面及运动证据，选定的镜头交给 Blender 的 Cycles 渲染器逐帧计算，最后合成影片。交付物不仅是视频，还包括 Python 代码和 Blender 场景文件。"
+    },
+    {
+      "type": "heading",
+      "text": "同一辆赛车可以换天气"
+    },
+    {
+      "type": "paragraph",
+      "text": "研究团队用 GPT-6.3 Astra 和该框架制作了名为 Rally in the Rain 的拉力赛车影片。官方案例展示同一行驶过程的雨天、阴天与晴天版本，三者共享道路、相机及车辆运动记录，变化集中在天空、空气、路面积水和挡风玻璃等条件。公开案例还解释了车辆运动如何通过轮胎、悬挂传递到车身和相机。这与从成片重新生成另一段看起来相似的视频不同：场景结构与运动记录仍可以分别修改和复用。"
+    },
+    {
+      "type": "link",
+      "text": "查看官方赛车案例：网格、成片与天气对照",
+      "url": "https://nanolize.github.io/nanolize-rally/"
+    },
+    {
+      "type": "heading",
+      "text": "公开代码不等于免费制作"
+    },
+    {
+      "type": "paragraph",
+      "text": "官方仓库列出的赛车影片长 40 秒，按历史模型价格估算的费用约为 4518.60 美元，分配的 GPU 时间为 731.30 小时。前者不含 GPU 费用，后者包含渲染之间的空闲占用。团队特意说明，这些生产记录可能跨多次运行，含人工修改和辅助会话，不能被理解为单次无人干预生成的成绩。"
+    },
+    {
+      "type": "paragraph",
+      "text": "框架目前处于研究预览阶段，已测试的渲染环境是 Blender 4.5.17 LTS 与 Cycles CUDA。完整示例需要 CUDA GPU 和付费模型会话，默认工作流涉及 Codex CLI 和 Claude Code；公开文档仍注明该版本的真实会话端到端验证待完成。上述赛车生产数据对应的是多 Agent 集群工作流，并非独立技能在单台电脑上的实测。"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方案例含可观看的演示及对照帧，但本次未核实可复制到站内的图片转载授权，仅保留官方演示链接及文字卡片。"
+  },
+  "sources": [
+    {
+      "title": "NVlabs/nanolize：合入 Nano Code2Video harness 的仓库提交",
+      "url": "https://github.com/NVlabs/nanolize/commit/9c29eaff81403f455403a0e87db878cf99be35d2",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "NVlabs/nanolize：官方项目说明、影片生产记录及许可",
+      "url": "https://github.com/NVlabs/nanolize/blob/main/README.md",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "A rally in the rain：官方场景及天气对照",
+      "url": "https://nanolize.github.io/nanolize-rally/",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Nano Code2Video harness：制作流程",
+      "url": "https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/README.md",
+      "accessed": "2026-12-28"
+    },
+    {
+      "title": "Nano Code2Video harness：环境要求与局限",
+      "url": "https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/LIMITATIONS.md",
+      "accessed": "2026-12-28"
+    }
+  ]
+}
