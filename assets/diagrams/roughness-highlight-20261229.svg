@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="444" viewBox="0 0 720 444">
+<title>同色球体不同粗糙度的高光对比</title>
+<defs>
+ <radialGradient id="body" cx="34%" cy="26%" r="76%">
+  <stop offset="0" stop-color="#92bcb0"/><stop offset=".58" stop-color="#588d82"/><stop offset="1" stop-color="#234e48"/>
+ </radialGradient>
+ <radialGradient id="tight" cx="0.39" cy="0.30" r=".19">
+  <stop offset="0" stop-color="#fffef6"/><stop offset=".55" stop-color="#fffef6" stop-opacity=".92"/><stop offset=".82" stop-color="#fffef6" stop-opacity=".16"/><stop offset="1" stop-color="#fffef6" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="wide" cx="0.39" cy="0.30" r=".48">
+  <stop offset="0" stop-color="#fffef6" stop-opacity=".53"/><stop offset=".45" stop-color="#fffef6" stop-opacity=".36"/><stop offset=".82" stop-color="#fffef6" stop-opacity=".1"/><stop offset="1" stop-color="#fffef6" stop-opacity="0"/>
+ </radialGradient>
+ <radialGradient id="shadow"><stop offset="0" stop-color="#34443b" stop-opacity=".25"/><stop offset="1" stop-color="#34443b" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="720" height="444" rx="24" fill="#f4f0e8"/>
+<g font-family="Noto Sans CJK SC, sans-serif" fill="#233f39" text-anchor="middle">
+ <text x="360" y="52" font-size="27" font-weight="700">同颜色、同形状、同光照</text>
+ <rect x="22" y="79" width="328" height="340" rx="18" fill="#fffdf8"/>
+ <rect x="370" y="79" width="328" height="340" rx="18" fill="#fffdf8"/>
+ <text x="186" y="121" font-size="28" font-weight="700">低粗糙度</text>
+ <text x="534" y="121" font-size="28" font-weight="700">高粗糙度</text>
+ <ellipse cx="186" cy="337" rx="114" ry="24" fill="url(#shadow)"/>
+ <ellipse cx="534" cy="337" rx="114" ry="24" fill="url(#shadow)"/>
+ <circle cx="186" cy="239" r="104" fill="url(#body)"/>
+ <circle cx="186" cy="239" r="104" fill="url(#tight)"/>
+ <circle cx="534" cy="239" r="104" fill="url(#body)"/>
+ <circle cx="534" cy="239" r="104" fill="url(#wide)"/>
+ <text x="186" y="390" font-size="25">高光窄而亮</text>
+ <text x="534" y="390" font-size="25">高光宽而柔</text>
+</g>
+</svg>

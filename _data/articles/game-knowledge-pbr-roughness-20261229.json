@@ -1,0 +1,26 @@
+{
+  "id":"game-knowledge-pbr-roughness-20261229",
+  "slug":"game-knowledge-pbr-roughness-20261229",
+  "category":"game-knowledge",
+  "type":"概念解析",
+  "label":"游戏美术",
+  "date":"2026-12-29",
+  "title":"同样的颜色，为什么一个球像亮面漆，另一个像磨砂塑料？",
+  "summary":"粗糙度控制镜面反射的分布。即使颜色与模型相同，高光的集中与扩散也会产生不同质感。",
+  "tags":["PBR","材质","粗糙度","高光"],
+  "blocks":[
+    {"type":"image","src":"./assets/diagrams/roughness-highlight-20261229.svg","alt":"两个形状与底色相同的球；左球高光集中而明亮，右球高光更宽且柔和。","caption":"AI × INDIE LAB 原创机制示意：固定底色、几何形状及光照，仅示意粗糙度对高光的影响。并非游戏引擎实测渲染。"},
+    {"type":"paragraph","text":"两个青绿色球体有相同的形状和底色，却能呈现完全不同的光泽。一个像刚涂完亮面漆，另一个更像磨砂塑料。决定这种差异的重要参数是粗糙度（Roughness）。"},
+    {"type":"heading","text":"粗糙度改变的是反光方式"},
+    {"type":"paragraph","text":"物理基础渲染（PBR）常用微表面模型来描述真实材质：肉眼看来平整的物体表面，在微观尺度上可以理解成许多朝向不完全一致的小反光面。粗糙度低时，它们的朝向比较集中，镜面反射集中在较小的角度范围；粗糙度高时，反射会扩散到更广的方向。肉眼看到的高光也就更宽、更柔和。这个参数不会直接把球的轮廓改成凹凸状。"},
+    {"type":"heading","text":"不是把白色高光涂在贴图上"},
+    {"type":"paragraph","text":"在 Google 的 Filament 实时渲染引擎标准材质中，roughness 从 0（光滑）到 1（粗糙）。它和 baseColor（底色）、metallic（金属度）是不同的参数。粗糙度并不是反射强弱的独立开关，它改变的是镜面反射的角度分布。高光也随灯光位置、大小、环境和观察角度改变；因此，没有明确光源或可反射环境时，粗糙度差异未必一眼可见。"},
+    {"type":"heading","text":"同一只塑料手柄可以同时拥有两种质感"},
+    {"type":"paragraph","text":"设想一个青绿色游戏手柄：壳体与按键都是同一种颜色的非金属塑料，形状都为光滑曲面。在相同灯光下，设定较粗糙的外壳会呈现更柔和的光泽，而较光滑的按键会显示更明确的高光。这个假设案例展示的是表面质感的区别，不涉及颜色变化，也不需要模型表面真的出现颗粒。粗糙度与法线贴图所表达的局部表面方向变化是两个概念。"}
+  ],
+  "sources":[
+    {"title":"Google Filament — Physically Based Rendering in Filament (4.1 Microfacet model)","url":"https://google.github.io/filament/main/filament.html","accessed":"2026-12-29"},
+    {"title":"Google Filament — Materials documentation (Roughness, Base color and Metallic)","url":"https://google.github.io/filament/main/materials.html","accessed":"2026-12-29"}
+  ],
+  "coverProvenance":{"status":"unavailable","reason":"正文有原创材质对照示意，首页保留文字卡片。"}
+}

@@ -1,0 +1,86 @@
+{
+  "id": "news-sand-ai-magi-2-open-weights-20261229",
+  "slug": "news-sand-ai-magi-2-open-weights-20261229",
+  "category": "news",
+  "type": "新闻",
+  "label": "视频生成",
+  "date": "2026-12-29",
+  "title": "MAGI-2 开放权重：音画联合生成，商用须另获授权",
+  "summary": "4820 亿参数的视频生成模型已可下载；官方推理配置需要八张约 240 GB 显存的 GPU，公开基础模型与此前 1080p 产品不同。",
+  "tags": [
+    "Sand AI",
+    "MAGI-2",
+    "视频生成",
+    "开放权重"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "北京时间 12 月 29 日，Sand AI 公开了 MAGI-2 基础模型权重和推理代码。模型在同一次生成中处理画面与声音，并非先做成无声视频再另外配音。11 月 24 日发布的旗舰产品能输出 1080p 成片；这次开放下载的实现没有独立超分辨率或补帧阶段。"
+    },
+    {
+      "type": "heading",
+      "text": "多种媒体可以作为生成条件"
+    },
+    {
+      "type": "paragraph",
+      "text": "新模型卡列出总参数 4820 亿，其中每个 token 激活约 270 亿。视频、音频和文字在统一序列里共享时间轴，输入可以是文字，也可以加首帧图像或参考图像、视频和音频。公开实现可直接生成 540p 或 720p、每秒 12.5 或 25 帧的视频，输出 44.1 kHz 立体声音频。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sand AI 在 11 月发布页展示过一段 30 秒内连续切换多种绘画风格的作品，也展示了利用参考图保持人物服装和场景元素的效果。它们属于当时公布的旗舰产品演示，并非此次开放基础模型的独立实测。"
+    },
+    {
+      "type": "link",
+      "text": "查看 Sand AI 官方演示和技术介绍",
+      "url": "https://sand.ai/blog/magi-2/"
+    },
+    {
+      "type": "heading",
+      "text": "开放权重不等于普通电脑可运行"
+    },
+    {
+      "type": "paragraph",
+      "text": "扩散 Transformer 的 BF16 权重约 965 GB，此外还要加载文本编码器和音视频编解码器。官方推理配置为八张每张约 240 GB 显存的 GPU；其公开数据中，生成 720p、25 帧每秒、30 秒片段时单卡峰值可达约 233 GB。80 GB 或 141 GB 显存的 GPU 无法容纳当前配置的权重。这些数字针对官方实现，不代表未来其他量化方案的硬件下限。"
+    },
+    {
+      "type": "heading",
+      "text": "许可限定非商业使用"
+    },
+    {
+      "type": "paragraph",
+      "text": "MAGI Model Community License Agreement v1.0 允许个人非商业创作、非营利研究与教学免费使用，但营利组织即便仅做内部评估，也须另获书面商业许可；以模型生成物获取经济利益同样受限。许可亦限制用模型或输出开发其他 AI 模型，非商业用途下基于 MAGI-2 权重开发其衍生模型属于列明的例外。商业授权范围和费用由 Sand AI 另行决定。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sand AI — MAGI-2 inference repository",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Sand AI — MAGI-2 model card and weights",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Sand AI — MAGI Model Community License Agreement v1.0",
+      "url": "https://github.com/SandAI-org/MAGI-2/blob/main/LICENSE",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Sand AI — A 480B Frontier Video Generation Model（2026-11-24）",
+      "url": "https://sand.ai/blog/magi-2/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "TSN — MAGI-2 Weights Released Under a Non-Commercial Licence",
+      "url": "https://tsnmedia.org/sand-ai-magi-2-weights-licence/",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "官方展示素材未核实转载许可；正文提供原官网演示链接。"
+  }
+}

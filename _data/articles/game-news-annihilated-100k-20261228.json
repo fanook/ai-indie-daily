@@ -1,0 +1,81 @@
+{
+  "id": "game-news-annihilated-100k-20261228",
+  "slug": "game-news-annihilated-100k-20261228",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "独立游戏",
+  "date": "2026-12-28",
+  "title": "近四年开发，《Annihilated》销量突破10万份",
+  "summary": "日本独立团队的首部作品把四条剧情路线与消耗型卡牌战斗结合；据开发方披露，上线约一个半月累计销量超过10万份。",
+  "tags": [
+    "Steam",
+    "独立游戏",
+    "卡牌战斗",
+    "发行数据"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "北京时间12月28日，Death Kumiai 等发布公告称，剧情驱动的 Roguelite RPG《Annihilated》累计销量超过10万份。据开发方公告，游戏于11月10日发售，约七天卖出5万份，约一个半月达到新的销量里程碑。数字为官方披露，而非第三方销量估算。"
+    },
+    {
+      "type": "heading",
+      "text": "四条逃离地牢的故事"
+    },
+    {
+      "type": "paragraph",
+      "text": "勇者小队已在受诅咒的地牢中覆灭，玩家扮演救援队最后一名幸存者，只能从四位勇者小队成员中选一位同行。四位同伴各有完整的故事路线，行动与对话选择会改变结局。"
+    },
+    {
+      "type": "heading",
+      "text": "武器损坏反而可能有利"
+    },
+    {
+      "type": "paragraph",
+      "text": "战斗中随身装备化作有限使用次数的卡牌。武器的最后一击威力最大，若对手处于失衡状态，还可触发致命打击并夺取其装备。物品破损留下的诅咒资源能够撤销不利的随机结果；失败后从所在楼层重新挑战，部分资源可转为装备或经验。游戏提供依赖按键时机和依赖概率的两种战斗方式。"
+    },
+    {
+      "type": "heading",
+      "text": "三名成员与一名作曲家"
+    },
+    {
+      "type": "paragraph",
+      "text": "据11月10日的发行新闻稿，这是 Death Kumiai 的首部作品。团队三名成员分担插画、剧本、程序、场景与界面设计，并与作曲家 NINOMIYA Yuji 合作，开发历时近四年。新闻稿称游戏有超过400张手绘插画及100多种装备和道具。"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏亦入围2026年 Steam 大奖的杰出剧情游戏类别，结果由玩家投票决定，决选于北京时间2027年1月3日凌晨2点结束；截至12月29日尚未获奖。"
+    },
+    {
+      "type": "link",
+      "text": "查看 Steam 官方商店、预告片与游戏截图",
+      "url": "https://store.steampowered.com/app/2638080/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam 官方社区：Annihilated 销量公告",
+      "url": "https://steamcommunity.com/app/2638080/allnews/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Steam 官方商店：Annihilated",
+      "url": "https://store.steampowered.com/app/2638080/",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "Death Kumiai 与 Flashlight Games 发行新闻稿（Games Press）",
+      "url": "https://www.gamespress.com/Annihilated-Dark-and-Cute-Roguelite-Deckbuilder-RPG-Is-Out-Now-on-Stea",
+      "accessed": "2026-12-29"
+    },
+    {
+      "title": "RPG Site：Annihilated has sold over 100k copies",
+      "url": "https://www.rpgsite.net/news/22007-dungeon-exploration-rpg-annihilated-has-sold-over-100k-copies-steam-pc",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "未核实媒体包中具体配图的转载依据，使用文字卡并提供官方游戏页面。"
+  }
+}
