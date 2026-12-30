@@ -1,0 +1,27 @@
+{
+  "id":"game-knowledge-coyote-time-20261230",
+  "slug":"game-knowledge-coyote-time-20261230",
+  "category":"game-knowledge",
+  "type":"概念解析",
+  "label":"玩法设计",
+  "date":"2026-12-30",
+  "title":"明明已经踩空，为什么还能跳起来？",
+  "summary":"平台跳跃游戏中的土狼时间（Coyote Time），保留离地后极短的起跳资格，让按键稍晚的玩家仍能跳跃。",
+  "tags":["平台跳跃","操作手感","Coyote Time","Celeste"],
+  "blocks":[
+    {"type":"image","src":"./assets/diagrams/coyote-time-20261230.svg","alt":"同样在走出平台0.05秒后按跳跃：没有宽限时角色继续下落，有0.1秒宽限时角色仍能起跳。","caption":"AI × INDIE LAB 原创机制示意：角色均已离开平台，按键时机相同，仅改变离地后的起跳宽限。时间与画面为原理示例，箭头表示即时运动趋势。"},
+    {"type":"paragraph","text":"在横版跳跃游戏里，角色跑到悬崖边时，玩家往往希望在最后一刻起跳。有时按钮按下，角色的脚其实已经离开平台，却依然成功跃起。这不是碰撞异常，而可能是一种有意设计的操作宽容机制：土狼时间（Coyote Time）。"},
+    {"type":"heading","text":"离开地面，起跳资格并没有立刻消失"},
+    {"type":"paragraph","text":"普通地面跳跃通常只在角色接触地面时触发。土狼时间使这项资格在角色自然走出平台、开始下落后再保留一小段时间。假设宽限时长为0.1秒，玩家在走出平台0.05秒时按键，仍能够获得一次本来应该在地面才能进行的起跳；到了0.15秒才按键，则已经超时。这里的时间是简化示例。"},
+    {"type":"paragraph","text":"它不是额外增加一次空中跳跃：一次地面起跳机会在使用后便应结束。角色的重力也不必在宽限期间停止，仍可以照常下落；变化的只是接受这次输入的条件。"},
+    {"type":"heading","text":"《Celeste》如何做到既困难又宽容"},
+    {"type":"paragraph","text":"《Celeste》（蔚蓝）的创作者 Maddy Thorson 在个人网站公开解释了这项游戏手感机制。在开发团队公开的 Player.cs 角色控制代码中，地面接触会刷新 JumpGraceTime 计时器，离地后计时器随时间减少，普通起跳逻辑会检查它是否仍大于零。代码中的宽限常量为0.1秒，而非允许角色在空中无限跳跃；实际可用时刻还受游戏更新时序及角色状态影响。"},
+    {"type":"heading","text":"宽容的是按键时间，不是跳跃挑战"},
+    {"type":"paragraph","text":"这类设计没有移走障碍、缩短沟壑或取消坠落，只是把原本瞬间结束的起跳时间窗口略微延长。它与跳跃输入缓冲（Jump Buffering）也不同：前者容忍玩家离地后稍晚按键，后者则暂存落地前稍早的跳跃输入，在落地条件满足时触发。二者处理的分别是同一动作在时机上的两种偏差。宽限并非越长越好：在需要严格平台边缘时机的玩法中，过长的窗口会改变实际可起跳的距离。"}
+  ],
+  "sources":[
+    {"title":"Maddy Thorson — Celeste & Forgiveness","url":"https://www.mattmakesgames.com/articles/celeste_and_forgiveness/index.html","accessed":"2026-12-30"},
+    {"title":"Celeste 官方公开角色控制源码 — Source/Player/Player.cs（JumpGraceTime）","url":"https://github.com/NoelFB/Celeste/blob/master/Source/Player/Player.cs","accessed":"2026-12-30"}
+  ],
+  "coverProvenance":{"status":"unavailable","reason":"正文有原创机制对照图，首页保留文字卡片。"}
+}

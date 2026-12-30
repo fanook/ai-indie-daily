@@ -1,0 +1,73 @@
+{
+  "id": "game-news-kairosoft-fashion-mall-steam-20261228",
+  "slug": "game-news-kairosoft-fashion-mall-steam-20261228",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "游戏发行",
+  "date": "2026-12-28",
+  "title": "开罗《时尚购物中心物语》登陆 Steam：从设计衣服到经营整座商场",
+  "summary": "继移动端和 Switch 之后，开罗游戏的像素风经营模拟推出 PC 版，把服装设计、顾客关系和商场扩建串在一起。",
+  "tags": ["开罗游戏", "Steam", "移动游戏", "模拟经营"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12月28日，开罗游戏（Kairosoft）发行了《时尚购物中心物语》（Fashion Mall Story）的 Steam 版。SteamDB 的解锁记录对应北京时间28日上午10点55分。截至12月30日，国区首发折后价为46.80元，支持 Windows 和简体中文界面。"
+    },
+    {
+      "type": "heading",
+      "text": "衣服的款式也是经营的一环"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家从街角一家小店起步，通过学习积累设计灵感，将不同服装版型和装饰搭配起来，制作新商品。服装上架之后，可以在游戏内的社交平台宣传，以吸引新顾客。随着商场发展，玩家还可引入香氛、美甲等业态，让经营范围从服装店延伸到购物中心。"
+    },
+    {
+      "type": "paragraph",
+      "text": "顾客并不只是来付款：他们会带着不同的着装需求咨询搭配。帮助他们实现愿望后，有机会邀请其成为店铺模特，参加走秀或拍摄网店宣传照。商场知名度上升时，其他店铺的员工还可能发起时尚比赛；比赛能推动招募人才与拓展可制作的服装类别。"
+    },
+    {
+      "type": "heading",
+      "text": "从手机走向主机和 PC"
+    },
+    {
+      "type": "paragraph",
+      "text": "开罗官方发布记录显示，本作最早于今年7月2日和3日在 Android 与 iOS 上陆续推出，12月3日登陆 Nintendo Switch 和 Switch 2，随后才发行本次 Steam 版。PC 版本采用单人游玩的买断形式，支持 Steam 成就、云存档与家庭共享；目前没有核实到不同平台之间的存档互通说明。"
+    },
+    {
+      "type": "link",
+      "text": "查看开罗官方游戏介绍、演示和实机截图",
+      "url": "https://kairosoft.net/game/appli/fashion.html"
+    },
+    {
+      "type": "link",
+      "text": "Steam 官方商店页面",
+      "url": "https://store.steampowered.com/app/5282060/Fashion_Mall_Story/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "开罗官方发布历史：12月28日 Steam 版发行、此前移动及主机版发行",
+      "url": "https://kairosoft.net/news.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "开罗官方游戏资料：ファッションモール物語",
+      "url": "https://kairosoft.net/game/appli/fashion.html",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "Steam 官方商店：Fashion Mall Story",
+      "url": "https://store.steampowered.com/app/5282060/Fashion_Mall_Story/?curator_clanid=40602490",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "SteamDB：Fashion Mall Story 解锁时间与地区价格记录",
+      "url": "https://steamdb.info/app/5282060/",
+      "accessed": "2026-12-30"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "已找到官方游戏截图和演示页面，尚未核实允许本站复制并作为新闻封面的具体授权，保留文字卡及原始图库链接。"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "news-openbmb-minicpm-o-5-5-weights-20261229",
+  "slug": "news-openbmb-minicpm-o-5-5-weights-20261229",
+  "category": "news",
+  "type": "新闻",
+  "label": "多模态 Agent",
+  "date": "2026-12-29",
+  "title": "MiniCPM-o 5.5 开放权重：语音对话不中断，后台 Agent 同时做事",
+  "summary": "面壁智能与 OpenBMB 公开 35B-A3B 全模态模型权重和部署资料，将边听边说的实时交互扩展到了工具调用。",
+  "tags": ["MiniCPM", "OpenBMB", "实时语音", "Agent", "开放权重"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12 月 29 日，OpenBMB 在项目仓库宣布开放 MiniCPM-o 5.5 的权重及部署指南。该模型已于 12 月 23 日开放 API，此次更新的重点是支持自行部署。它可以持续接收摄像头画面和语音，同时生成语音并发出工具调用请求。"
+    },
+    {
+      "type": "heading",
+      "text": "把工具执行也放进实时对话"
+    },
+    {
+      "type": "paragraph",
+      "text": "MiniCPM-o 4.5 已经支持全双工音视频交互：模型说话时仍然能接收新的声音和画面。5.5 在此基础上使用 OmniAgent-Flow，把感知、语音、推理与工具调用分配到统一时间轴上的不同时间片。用户不用等工具返回才继续说话，也可以在任务途中补充要求。工具本身仍需由接入模型的应用提供和执行。"
+    },
+    {
+      "type": "heading",
+      "text": "前台语音与后台长任务分开"
+    },
+    {
+      "type": "paragraph",
+      "text": "配套的开源桌面程序 CPM-o Desktop 将实时对话交给前台模型，而较复杂的工作由后台任务模型及其他 Agent 执行。它通过消息总线在双方之间传递任务、进度和取消指令，可接入 Codex、Claude Code 等本地编程 Agent。官方演示中，用户用语音要求把场景中的山换成海滩并增加棕榈树，模型把修改任务交给本地编程 Agent，对话可以照常继续。"
+    },
+    {
+      "type": "link",
+      "text": "查看官方桌面程序仓库的语音编程演示",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop#demo--metric"
+    },
+    {
+      "type": "paragraph",
+      "text": "桌面程序仍需要配置语音与任务模型的连接；如果语音模型部署在远程服务器，麦克风音频会发送到对应服务器。本地运行桌面界面并不等于整个处理过程都离线。"
+    },
+    {
+      "type": "heading",
+      "text": "开放量化版本，探索平板上的实时推理"
+    },
+    {
+      "type": "paragraph",
+      "text": "模型采用混合专家架构，350 亿参数中每个 token 激活约 30 亿。团队在模型卡公布的端侧优化结果显示，结合专家调度和量化等技术，内存占用由 42.4 GiB 降至 7.58 GiB，帧级决策延迟的第 95 百分位数由 2.28 秒降至 0.88 秒，并展示了 M4 iPad 上的本地实时交互。这是团队在特定优化条件下报告的结果，并不等于所有设备或推理后端都能达到这个速度。"
+    },
+    {
+      "type": "paragraph",
+      "text": "权重和代码采用 Apache 2.0 许可证，已提供 BF16 原始权重及 GGUF、GPTQ、AWQ 量化版本。另行发布的 DSpark 加速辅助模型目前只支持文本和视觉，不支持全双工模式。自行部署不需要按官方 API 的调用次数付费，但设备和算力仍有成本；在线 API 的具体计费价格本次未能核实。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OpenBMB/MiniCPM-o — 官方仓库与 12 月 29 日发布记录",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "OpenBMB — MiniCPM-o 5.5 模型卡",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "OpenBMB/CPM-o-Desktop — 桌面程序、架构与演示",
+      "url": "https://github.com/OpenBMB/CPM-o-Desktop",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "OpenBMB — MiniCPM-o 4.5 技术报告发布",
+      "url": "https://openbmb.cn/newsroom/minicpm-o-4-5-technical-report",
+      "accessed": "2026-12-30"
+    },
+    {
+      "title": "OpenBMB — MiniCPM-o 5.5 GGUF 量化模型",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf",
+      "accessed": "2026-12-30"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "暂无已核实可独立转载的产品演示图片；正文链接至官方演示。"
+  }
+}
