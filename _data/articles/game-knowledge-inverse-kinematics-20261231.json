@@ -1,0 +1,27 @@
+{
+  "id":"game-knowledge-inverse-kinematics-20261231",
+  "slug":"game-knowledge-inverse-kinematics-20261231",
+  "category":"game-knowledge",
+  "type":"概念解析",
+  "label":"游戏美术",
+  "date":"2026-12-31",
+  "title":"角色站在不同高度的台阶上，脚为什么还能贴住地面？",
+  "summary":"逆向运动学（IK）从脚或手的目标位置反推关节姿势，使预制动画能够适应环境。",
+  "tags":["动画","逆向运动学","IK","Unreal Engine"],
+  "blocks":[
+    {"type":"image","src":"./assets/diagrams/foot-ik-20261231.svg","alt":"同一角色站在低台阶旁，未修正时脚掌悬空；足部IK根据较低的地面位置改变膝关节姿势，脚掌贴地。","caption":"AI × INDIE LAB 原创原理示意，侧面仅展示一条腿；两图身体位置及大腿、小腿骨骼长度相同，区别在于是否根据实际地面修正脚的位置。"},
+    {"type":"paragraph","text":"角色播放平地站立动画时，遇到较低的台阶，原本踩在平地上的脚可能悬在空中。若它能弯伸膝盖、让脚掌落到台阶上，就会显得更像真的站在那里。这类技术叫逆向运动学（Inverse Kinematics，IK），即根据骨骼末端的目标位置，反过来求出关节需要怎样旋转。"},
+    {"type":"heading","text":"从关节角度出发，还是从脚的位置出发"},
+    {"type":"paragraph","text":"与之对应的正向运动学（Forward Kinematics，FK），先确定大腿与小腿的关节角度，再沿骨骼关系计算脚的位置。它适合表达已制作好的动画。IK则改变求解方向：先给出脚要到达的位置，再求解大腿和小腿应有的角度。两种方法可以在同一个角色动画中配合使用，例如基础动画决定站立姿势，足部IK再根据地面情况修正腿部。"},
+    {"type":"heading","text":"地面高度如何变成关节角度"},
+    {"type":"paragraph","text":"以足部为例，一个典型系统会向下探测脚附近的碰撞表面，获取地面高度，把符合要求的接触位置作为IK的目标。对于固定长度的两段腿骨，髋部到目标的距离不能超过大腿与小腿的长度之和；膝盖还需要有合适的弯曲方向。超过可达范围时，仅调整膝关节并不能让脚贴地，系统可能需要改变骨盆高度或接受一定的位置误差。地面探测、关节求解与动画混合是不同环节，IK本身并不会自动识别地面或保证脚底不滑动。"},
+    {"type":"heading","text":"虚幻引擎第三人称模板里的真实例子"},
+    {"type":"paragraph","text":"Epic的虚幻引擎4.27官方Content Examples项目包含足部IK示例1.8，左右脚分别向下探测障碍，把测得的距离传给动画系统，修正现有动画。在虚幻引擎5.9官方Third Person模板文档中，Epic还展示了默认角色Quinn的双脚会根据站立地形动态改变位置，并提供名为CR_Mannequin_BasicFootIK的控制绑定资产。这里描述的是官方公开示例所展示的功能，不是本站进行的性能测试。"},
+    {"type":"paragraph","text":"类似机制也能解释角色为什么可以让手跟随一个移动的把手，而不必为每一种把手高度分别制作完整动作。不过，IK处理的是骨骼姿势。手真正握住物体、脚是否提供物理支撑，仍由游戏的交互与碰撞逻辑决定。"}
+  ],
+  "sources":[
+    {"title":"Epic Games — Unreal Engine 4.27 Documentation: IK Setups","url":"https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-setups?application_version=4.27","accessed":"2026-12-31"},
+    {"title":"Epic Games — Unreal Engine 5.9 Documentation: Third Person Template (Animations)","url":"https://dev.epicgames.com/documentation/en-us/unreal-engine/third-person-template-in-unreal-engine","accessed":"2026-12-31"}
+  ],
+  "coverProvenance":{"status":"unavailable","reason":"正文使用原创机制图，首页保留文字卡片。"}
+}

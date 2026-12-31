@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440">
+<title>同一站立姿势遇到低台阶，足部逆向运动学修正腿部角度</title>
+<defs>
+ <g id="scene">
+  <path d="M12 287H87V328H316V361H12Z" fill="#b7c8b7"/>
+  <path d="M12 287H87V328H316" fill="none" stroke="#688b77" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 287H270" stroke="#9caaa1" stroke-width="2" stroke-dasharray="5 6"/>
+  <path d="M140 157v-57" stroke="#526d63" stroke-width="40" stroke-linecap="round"/>
+  <circle cx="145" cy="64" r="24" fill="#a8bdb2"/>
+  <path d="M146 104l20 39" stroke="#7c9187" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="140" cy="157" r="8" fill="#fffdf8" stroke="#526d63" stroke-width="4"/>
+ </g>
+ <g id="shoe"><path d="M-9 -7Q1 -12 10 -6L30 4Q34 9 28 13H-10Q-16 12 -16 5Z" fill="#526d63"/></g>
+</defs>
+<rect width="720" height="440" rx="24" fill="#f4f0e8"/>
+<g font-family="Noto Sans CJK SC,sans-serif" fill="#233f39">
+ <text x="360" y="42" text-anchor="middle" font-size="28" font-weight="700">同一角色 · 同一台阶</text>
+ <rect x="22" y="62" width="328" height="356" rx="18" fill="#fffdf8"/>
+ <rect x="370" y="62" width="328" height="356" rx="18" fill="#fffdf8"/>
+ <g transform="translate(22 62)">
+  <text x="164" y="33" font-size="26" font-weight="700" text-anchor="middle">未修正脚的位置</text>
+  <g transform="translate(32 15) scale(.80)">
+   <use href="#scene"/>
+   <path d="M140 157L198.603768 211.457308L150 275" stroke="#c19460" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+   <g fill="#fffdf8" stroke="#996b43" stroke-width="3.5"><circle cx="140" cy="157" r="7"/><circle cx="198.603768" cy="211.457308" r="7"/><circle cx="150" cy="275" r="7"/></g>
+   <use href="#shoe" x="150" y="275"/>
+   <path d="M214 287v41" stroke="#a95e42" stroke-width="3" stroke-dasharray="5 4"/>
+   <path d="M206 287h16M206 328h16" stroke="#a95e42" stroke-width="3"/>
+  </g>
+  <text x="164" y="335" font-size="25" text-anchor="middle" fill="#9a523c" font-weight="700">脚掌悬空</text>
+ </g>
+ <g transform="translate(370 62)">
+  <text x="164" y="33" font-size="26" font-weight="700" text-anchor="middle">足部 IK 修正</text>
+  <g transform="translate(32 15) scale(.80)">
+   <use href="#scene"/>
+   <path d="M140 157L156.552721 235.268815L150 315" stroke="#c19460" stroke-width="23" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+   <g fill="#fffdf8" stroke="#996b43" stroke-width="3.5"><circle cx="140" cy="157" r="7"/><circle cx="156.552721" cy="235.268815" r="7"/><circle cx="150" cy="315" r="7"/></g>
+   <use href="#shoe" x="150" y="315"/>
+   <path d="M134 328H180" stroke="#467f68" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="164" y="335" font-size="25" text-anchor="middle" fill="#35654f" font-weight="700">脚掌贴地</text>
+ </g>
+</g>
+</svg>

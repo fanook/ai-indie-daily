@@ -1,0 +1,30 @@
+{
+  "id":"news-qwen-image-3-5-20261230",
+  "slug":"news-qwen-image-3-5-20261230",
+  "category":"news",
+  "type":"新闻",
+  "label":"图像生成",
+  "date":"2026-12-30",
+  "title":"Qwen-Image-3.5 发布：百轮连续编辑与透明图输出",
+  "summary":"千问新图像模型支持最多十张参考图和原生 RGBA 输出，但官方 API 的连续保真编辑与强制透明输出不能同时启用。",
+  "tags":["千问","Qwen-Image","图像编辑","透明素材"],
+  "blocks":[
+    {"type":"paragraph","text":"12 月 30 日，千问团队上线图像模型 Qwen-Image-3.5，统一文生图和图生图能力，支持连续修改、最多十张参考图与透明通道输出。QwenCloud 同日更新了模型发布记录，阿里云百炼也公布了 API 文档和分区域定价。"},
+    {"type":"heading","text":"连续编辑不是每次重画整张图"},
+    {"type":"paragraph","text":"修改一张图时，模型不只需要执行新的指令，还需要保住未被要求改动的部分。千问官方发布页展示了多组连续编辑案例，包括逐字完成一封手写信的 158 次修改、改变蒙娜丽莎服饰的 500 次修改，以及用 42 次编辑模拟推箱子的画面变化。团队以这些案例展示长序列中的外观一致性；这不是所有类型的编辑都能稳定达到相同轮数的成功率统计。"},
+    {"type":"paragraph","text":"阿里云 API 为这种用途提供了 consistent_edit 参数，默认关闭。开启时必须输入参考图；后一轮将前一轮的结果再次作为参考，模型尝试保留指定修改区域之外的内容。这不是在服务端保存一个像素完全不变的独立图层。"},
+    {"type":"heading","text":"透明通道是真实的像素属性"},
+    {"type":"paragraph","text":"原生 RGBA 输出在红、绿、蓝之外增加 Alpha 通道，用于记录每个像素的不透明程度，因而可以表达玻璃、光晕、毛发边缘等半透明效果。千问发布页展示了透明背景的传送门、图标和角色精灵图等素材示例。不过百炼 API 明确规定，强制 RGBA 输出的 force_rgba 参数与连续保真编辑的 consistent_edit 互斥；二者均默认关闭。透明素材也并不因此成为可分别编辑的多层文件。"},
+    {"type":"link","text":"千问官方发布页：多轮编辑与透明背景演示","url":"https://qwen.ai/blog?id=qwen-image-3.5"},
+    {"type":"heading","text":"按输入图和输出图分别计费"},
+    {"type":"paragraph","text":"官方百炼文档列出新加坡、北京、美国弗吉尼亚、香港、法兰克福与东京等服务区域。以新加坡 International 部署为例，输入每张 0.008 美元，输出 1K 每张 0.012 美元、2K 每张 0.024 美元，其他部署范围的价格有所不同。每次重新提交上一轮的图片也计为输入，因此在这个定价下，以一张结果作为唯一输入并生成一张 1K 新结果，单轮费用为 0.02 美元；连续这样编辑 100 轮为 2 美元，不计初次生成、免费额度及其他参考图。"},
+    {"type":"paragraph","text":"截至本次核查，官方发布的是在线模型服务，未找到 Qwen-Image-3.5 的公开下载权重或对应的开放模型许可证。"}
+  ],
+  "sources":[
+    {"title":"QwenCloud — Model releases（12 月 30 日发布记录）","url":"https://docs.qwencloud.com/changelog/models","accessed":"2026-12-31"},
+    {"title":"Qwen Team — Qwen-Image-3.5: From Generation to the 100th Edit","url":"https://qwen.ai/blog?id=qwen-image-3.5","accessed":"2026-12-31"},
+    {"title":"Alibaba Cloud Model Studio — qwen-image-3.5 模型能力、地区和定价","url":"https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5","accessed":"2026-12-31"},
+    {"title":"Alibaba Cloud Model Studio — Qwen-Image Generation and Editing API Reference","url":"https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference","accessed":"2026-12-31"}
+  ],
+  "coverProvenance":{"status":"unavailable","reason":"官方演示图片的独立转载授权未核实，正文链接到官方发布页。"}
+}

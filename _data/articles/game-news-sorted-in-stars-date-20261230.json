@@ -1,0 +1,58 @@
+{
+  "id": "game-news-sorted-in-stars-date-20261230",
+  "slug": "game-news-sorted-in-stars-date-20261230",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "独立游戏",
+  "date": "2026-12-30",
+  "title": "整理矿石点亮星空，《Sorted in the Stars》公布发售日",
+  "summary": "荷兰独立开发者 vvoiddev 宣布，这款第一人称整理游戏将于2027年1月29日登陆 Steam，支持单人和双人合作。",
+  "tags": ["Steam", "独立游戏", "整理模拟", "合作游戏"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12月30日，荷兰一人工作室 vvoiddev 宣布，《Sorted in the Stars》计划于2027年1月29日登陆 Steam，支持 Windows、macOS 和 Linux。游戏首发计划包含单人、双人在线合作与本地分屏合作。据开发者披露，游戏在公布后一周内积累了约2000个 Steam 愿望单；目前尚未发售，这并非实际购买人数。"
+    },
+    {
+      "type": "heading",
+      "text": "从一间凌乱小店整理出完整星空"
+    },
+    {
+      "type": "paragraph",
+      "text": "地震让一家水晶店里散落着4160块矿石，分属52种矿物。玩家可以逐一拾取、观察，或者用扫帚把一堆矿石集中到托盘里，再按游戏中的黄道十二星座设定分类。每完成一组收集，透过屋顶便能看到对应星座被点亮。"
+    },
+    {
+      "type": "paragraph",
+      "text": "收集进度同时会解锁四种能力，例如增加一次能携带的矿石数量、提升移动速度、让遗漏的矿石更容易被发现。房间里还藏着八枚行星符号，部分需要放大镜或月光才能看见。游戏不设整理时限，这些隐藏任务也不是完成清理的必要条件。"
+    },
+    {
+      "type": "heading",
+      "text": "真实矿物扫描与虚构的星座设定"
+    },
+    {
+      "type": "paragraph",
+      "text": "开发者在 Steam 商店说明中感谢阿尔托大学 EDUROCK 团队公开的三维矿物扫描资料，新闻稿也说明游戏的52种矿物基于真实标本扫描。矿物的外观和属性有现实参考，但游戏中矿石对应星座和解锁魔法属于虚构玩法。商店另披露游戏的翻译使用了 AI 辅助。"
+    },
+    {
+      "type": "link",
+      "text": "查看 Steam 官方介绍、实机预告与游戏画面",
+      "url": "https://store.steampowered.com/app/5824480/Sorted_in_the_Stars/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "vvoiddev 12月30日发行新闻稿：Cozy co-op crystal sorting game Sorted in the Stars launches January 29",
+      "url": "https://www.gamespress.com/Cozy-co-op-crystal-sorting-game-Sorted-in-the-Stars-launches-January-2",
+      "accessed": "2026-12-31"
+    },
+    {
+      "title": "Steam 官方商店：Sorted in the Stars",
+      "url": "https://store.steampowered.com/app/5824480/Sorted_in_the_Stars/",
+      "accessed": "2026-12-31"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "已核实官方游戏商店及预告页面，媒体包未能打开；未核实具体图片及转载权，采用文字卡和官方实机链接。"
+  }
+}
