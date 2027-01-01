@@ -1,0 +1,62 @@
+{
+  "id": "game-news-eat-first-early-access-20270101",
+  "slug": "game-news-eat-first-early-access-20270101",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "独立游戏",
+  "date": "2027-01-01",
+  "title": "把巨型汉堡吃成自动化工坊，《Eat First》开启抢先体验",
+  "summary": "这款1–4人的第一人称休闲游戏把进食变成成长资源：玩家先用餐具吃下巨型食物，再升级胃容量、工具和自动化设备。",
+  "tags": ["Steam", "独立游戏", "增量玩法", "合作", "模拟游戏"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "北京时间1月1日凌晨，由 DodoModo 与 BoppoLoppo 开发、RealifyGames 发行的《Eat First》在 Steam 开启抢先体验。商店标注发售日期为2026年12月31日，SteamDB 的购买包记录显示当日17:04 UTC已出现首发售价（北京时间1月1日01:04）。截至1月1日上午，官方商店显示游戏已经可以购买，支持 Windows 10/11 和简体中文界面。"
+    },
+    {
+      "type": "heading",
+      "text": "吃饭也可以成为一种增量玩法"
+    },
+    {
+      "type": "paragraph",
+      "text": "玩家从第一人称视角拿着餐具，对付比自己大得多的汉堡、披萨与甜甜圈。每一口食物都会带来收入，而餐具和胃容量都可以用收入强化，从而在一次用餐里吃掉更多食物。不同于经营餐厅时制作和出售食物，这里的主要任务恰恰是把食物消耗掉。"
+    },
+    {
+      "type": "paragraph",
+      "text": "随着工坊扩展，玩家还可以添置协助处理食物的机器与无人机。胃装满后必须暂时离开餐桌，去洗手间处理，厕所堵塞时则要借助皮搋子。这让进食、强化、自动化和清空容量组成游戏中不同节奏的活动。"
+    },
+    {
+      "type": "heading",
+      "text": "四人共享收入，各自成长"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏既支持单人，也支持最多四人的在线合作。多人可以一起进食同一份巨型餐点、共享收入，但各自拥有独立的强化项。开发者表示，抢先体验预计持续6至12个月，后续主要调整多人稳定性、性能、平衡与任务说明；这个时间范围仍是开发估计，并非确定的正式版发售日。"
+    },
+    {
+      "type": "paragraph",
+      "text": "截至1月1日上午，SteamDB 记录的国区原价为22元，首发折扣为17.60元，优惠标注至1月10日。当前仍是抢先体验版本。"
+    },
+    {
+      "type": "link",
+      "text": "Steam 官方实机预告、游戏截图及开发者的抢先体验说明",
+      "url": "https://store.steampowered.com/app/5707780/Eat_First/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Steam 官方商店：Eat First（发售状态、玩法、抢先体验说明及支持语言）",
+      "url": "https://store.steampowered.com/app/5707780/Eat_First/",
+      "accessed": "2027-01-01"
+    },
+    {
+      "title": "SteamDB：Eat First 购买包地区价格及更新记录",
+      "url": "https://steamdb.info/sub/1965063/info/",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "已核实官方 Steam 实机预告与截图页面，未找到可确认转载权的发行商媒体包，因此采用文字卡及官方实机链接。"
+  }
+}

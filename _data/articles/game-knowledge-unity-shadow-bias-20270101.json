@@ -1,0 +1,77 @@
+{
+  "id": "game-knowledge-unity-shadow-bias-20270101",
+  "slug": "game-knowledge-unity-shadow-bias-20270101",
+  "category": "game-knowledge",
+  "type": "引擎笔记",
+  "label": "Unity 渲染",
+  "date": "2027-01-01",
+  "title": "物体明明贴着地面，为什么看起来像悬空？",
+  "summary": "阴影偏移（Shadow Bias）缓解阴影贴图的深度误差，但偏移过大也会让物体与影子分离。",
+  "tags": [
+    "Unity",
+    "实时阴影",
+    "阴影贴图",
+    "渲染"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/shadow-bias-contact-20270101.svg",
+      "alt": "同一根方柱：偏移不足时亮面有错误暗纹，适中时影子贴着底部，过大时柱脚与影子之间出现亮缝。",
+      "caption": "AI × INDIE LAB 原创原理示意。三图保持方柱、光线方向与地面一致，只表现阴影偏移程度的视觉差异，非 Unity 实机截图。"
+    },
+    {
+      "type": "paragraph",
+      "text": "在一块平地上，即使物体的底部确实接触地面，影子也可能像是离开了物体，让物体看起来漂浮。常见原因之一是阴影偏移（Shadow Bias）：用于修正阴影贴图深度比较误差的一项偏移量。"
+    },
+    {
+      "type": "heading",
+      "text": "阴影是怎样算出来的？"
+    },
+    {
+      "type": "paragraph",
+      "text": "实时阴影贴图（Shadow Map）先从灯光的视角记录光照方向上可见表面的深度，再在主相机绘制像素时，将该像素的深度与阴影贴图比较。如果像素离光源更远，它可能被前面的表面遮挡。但贴图分辨率有限，存储的深度、当前像素对应的深度以及过滤后的采样值并不总是完全相等。即使一个表面直接照到了光，部分像素也会被误判为阴影，形成条纹或斑点。这个现象称为 Shadow Acne。"
+    },
+    {
+      "type": "heading",
+      "text": "偏移为什么既能修复错误，也会产生新问题？"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bias 将阴影比较的判定边界略微错开。以 Unity 6.0 的 Light.shadowBias 属性为例，它在阴影投射计算中沿远离光源的方向偏移投射面，而不需要搬动物体本身。这样为同一表面的数值误差留下容忍空间，错误自遮挡可以减少。"
+    },
+    {
+      "type": "paragraph",
+      "text": "假设阳光斜照一根站在地面上的方柱。偏移不足时，柱子受光面可能出现本不该存在的暗纹；偏移过大时，柱脚附近本应在阴影中的地面反而被判为有光，阴影和柱脚会分开。这种由亮缝造成的悬浮感称为 Peter Panning。它改变的是阴影判定，不是方柱的几何位置。"
+    },
+    {
+      "type": "heading",
+      "text": "同样叫偏移，还有 Normal Bias"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 内置渲染管线另有 Normal Bias（法线偏移），其方式是按表面法线把投射面向内收缩。偏移过大时，影子可能比实际物体应有的轮廓更窄。偏移误差的表现还会受到阴影贴图精度和采样过滤影响，因此图中的间隙大小仅是概念示意，并非固定数值对应的真实画面。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 手册：Troubleshooting shadows",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/manual/lighting-overview/shadows/shadow-performance",
+      "accessed": "2027-01-01"
+    },
+    {
+      "title": "Unity 6.0 Scripting API：Light.shadowBias",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/light/shadowbias",
+      "accessed": "2027-01-01"
+    },
+    {
+      "title": "Unity 5.3 官方手册：Shadows（Shadow Mapping and the Bias Property）",
+      "url": "https://docs.unity3d.com/es/530/Manual/ShadowOverview.html",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文用原创单变量机制图，首页保留文字卡片。"
+  }
+}

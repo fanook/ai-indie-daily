@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="774" viewBox="0 0 720 774" role="img" aria-label="同一方柱的三种阴影偏移对照：表面错误暗纹、贴合的阴影、脚边漏光导致阴影分离。">
+<defs>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#ddd4c5"/><stop offset="1" stop-color="#eae1d2"/></linearGradient>
+ <pattern id="acne" patternUnits="userSpaceOnUse" width="18" height="22" patternTransform="rotate(35)">
+   <rect x="3" y="0" width="8" height="12" rx="1" fill="#726f5a" opacity=".62"/>
+ </pattern>
+ <g id="pillar">
+   <path d="M126 95 204 76 266 103 188 122Z" fill="#eed4a3"/>
+   <path d="M126 95 188 122V199L126 172Z" fill="#c79e65"/>
+   <path d="M188 122 266 103V180L188 199Z" fill="#aa8050"/>
+   <path d="M126 95 188 122 266 103" fill="none" stroke="#7d603b" stroke-width="1.5" opacity=".5"/>
+ </g>
+</defs>
+<rect width="720" height="774" rx="20" fill="#f4f0e8"/>
+<g transform="translate(0,13)">
+<rect x="14" y="0" width="692" height="241" rx="15" fill="#fcfaf6" stroke="#e1dbd0"/>
+<text x="44" y="42" fill="#243c37" font-size="31" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">偏移过小</text>
+<text x="44" y="73" fill="#625e55" font-size="27" font-family="Noto Sans CJK SC, sans-serif">受光面出现错误暗纹</text>
+<path d="M60 117H660L690 218H30Z" fill="url(#floor)"/>
+<path d="M126 172 204 153 474 115 536 142 458 161 188 199Z" fill="#716e65" opacity=".77"/>
+<use href="#pillar"/>
+<path d="M126 95 188 122V199L126 172Z" fill="url(#acne)"/>
+</g>
+<g transform="translate(0,266)">
+<rect x="14" y="0" width="692" height="241" rx="15" fill="#fcfaf6" stroke="#e1dbd0"/>
+<text x="44" y="42" fill="#243c37" font-size="31" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">偏移适中</text>
+<text x="44" y="73" fill="#625e55" font-size="27" font-family="Noto Sans CJK SC, sans-serif">阴影与柱脚相连</text>
+<path d="M60 117H660L690 218H30Z" fill="url(#floor)"/>
+<path d="M126 172 204 153 474 115 536 142 458 161 188 199Z" fill="#716e65" opacity=".77"/>
+<use href="#pillar"/>
+</g>
+<g transform="translate(0,519)">
+<rect x="14" y="0" width="692" height="241" rx="15" fill="#fcfaf6" stroke="#e1dbd0"/>
+<text x="44" y="42" fill="#243c37" font-size="31" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">偏移过大</text>
+<text x="44" y="73" fill="#625e55" font-size="27" font-family="Noto Sans CJK SC, sans-serif">柱脚与阴影间出现亮缝</text>
+<path d="M60 117H660L690 218H30Z" fill="url(#floor)"/>
+<path d="M281 150 359 131 474 115 536 142 458 161 343 177Z" fill="#716e65" opacity=".77"/>
+<use href="#pillar"/>
+<path d="M267 189 330 180" stroke="#a34d34" stroke-width="3" stroke-dasharray="5 4" fill="none"/><path d="M267 182V196 M330 173V187" stroke="#a34d34" stroke-width="2.5" fill="none"/>
+</g>
+</svg>

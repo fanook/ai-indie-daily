@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d9d5c6"/><stop offset="1" stop-color="#ece9df"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f0c768"/><stop offset=".43" stop-color="#e5ac4e"/><stop offset="1" stop-color="#b57638"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#436958"/><stop offset="1" stop-color="#1c483e"/>
+    </linearGradient>
+    <pattern id="grain" width="11" height="11" patternUnits="userSpaceOnUse">
+      <path d="M0 1h1M5 6h1M8 10h1" stroke="#192d28" stroke-width=".6" opacity=".09"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#grain)"/>
+  <!-- Three separate apertures, oblique silhouettes and the passage between them. -->
+  <path fill="#294c43" opacity=".13" d="M180 393 785 393 894 482 258 482Z"/>
+  <path fill="#52766a" d="M619 119 805 93 805 348 619 374Z"/>
+  <path fill="#20473d" d="M619 119 652 139 838 113 805 93Z"/>
+  <path fill="#274d43" d="M805 93 838 113 838 369 805 348Z"/>
+  <path fill="#dfdfd0" d="M661 168 765 153 765 311 661 326Z"/>
+  <path fill="#bfc4b2" d="M661 168 679 179 679 322 661 326Z"/>
+  <!-- The golden strip slips through the far opening, then curves back. -->
+  <path fill="url(#ribbon)" d="M726 236C774 225 818 218 871 229L890 255C824 234 776 256 729 259Z"/>
+  <path fill="none" stroke="#ffdb8f" stroke-width="3" opacity=".75" d="M732 239C784 229 831 222 879 242"/>
+  <path fill="#638774" d="M392 93 586 65 586 408 392 438Z"/>
+  <path fill="#214b3f" d="M392 93 426 112 620 83 586 65Z"/>
+  <path fill="#2c5549" d="M586 65 620 83 620 427 586 408Z"/>
+  <path fill="#d6d7c8" d="M436 160 543 144 543 342 436 360Z"/>
+  <path fill="#b6bfb1" d="M436 160 455 171 455 357 436 360Z"/>
+  <!-- One continuous, folded ribbon bridges separate planes. -->
+  <path fill="#aa7236" d="M479 253C552 227 629 203 708 219L729 259C629 245 555 274 488 292Z"/>
+  <path fill="url(#ribbon)" d="M481 247C563 206 645 203 721 235L729 259C646 229 567 241 489 280Z"/>
+  <path fill="none" stroke="#ffe0a2" stroke-width="3" opacity=".85" d="M490 253C570 216 644 213 716 240"/>
+  <!-- Foreground frame (with an inner shadow, not a flat icon). -->
+  <path fill="url(#front)" d="M150 152 355 123 355 427 150 456Z"/>
+  <path fill="#6f8978" d="M150 152 185 172 390 142 355 123Z"/>
+  <path fill="#173b33" d="M355 123 390 142 390 447 355 427Z"/>
+  <path fill="#e0dfd0" d="M197 221 309 205 309 374 197 391Z"/>
+  <path fill="#bac3b2" d="M197 221 217 232 217 388 197 391Z"/>
+  <path fill="#a46b32" d="M67 367C137 351 198 332 259 293C349 236 414 235 488 261L489 280C408 259 353 286 272 324C205 365 136 388 67 393Z"/>
+  <path fill="url(#ribbon)" d="M67 351C143 346 202 322 260 284C348 225 414 229 484 247L489 269C417 251 354 271 269 309C207 347 143 375 67 377Z"/>
+  <path fill="none" stroke="#ffe0a2" stroke-width="3" opacity=".86" d="M72 357C149 350 210 322 265 291C351 240 415 239 480 252"/>
+</svg>
