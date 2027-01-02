@@ -1,0 +1,104 @@
+{
+  "id": "news-meshy-t3-quad-topology-20261230",
+  "slug": "news-meshy-t3-quad-topology-20261230",
+  "category": "news",
+  "type": "版本更新",
+  "label": "AI 3D 创作",
+  "date": "2026-12-30",
+  "title": "Meshy T3 正式发布：AI 直接生成四边面低模",
+  "summary": "Meshy 将 T3 设为 Smart Topology 的默认模型，四边面上限提高至 2.5 万，兼顾后续建模编辑和角色形变。",
+  "tags": [
+    "Meshy",
+    "3D 模型",
+    "四边面拓扑",
+    "AI 生成"
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "12 月 30 日，3D 生成工具 Meshy 宣布推出 Meshy T3 正式版，替代 12 月 9 日上线的 T3 Preview。它可以按给定面数生成四边面或三角面网格，覆盖角色、道具等需要在生成后继续处理的三维资产。"
+    },
+    {
+      "type": "heading",
+      "text": "网格不只是模型表面的细节"
+    },
+    {
+      "type": "paragraph",
+      "text": "三维物体的表面由许多多边形构成，边之间的连接关系称为拓扑。四边面布线可以形成连续的环状边：例如手臂弯曲处的网格有规律地围绕肘部排列，就便于后续调整形状和骨骼驱动的变形。三角面同样能用于动画，但四边面常是建模和细分过程中的工作格式，而实时渲染最终通常使用三角形。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Meshy 自称正式版改善了人物面部特征、面部边缘走向及表面平整度。新版默认仍为 7,500 个四边面或 15,000 个三角面，但目标面数上限分别由 15,000、30,000 提高到 25,000、50,000。四边面模式实际输出以四边面为主，并非保证全由四边面组成：官方 API 文档的一个对照样例总计 8,321 面，其中 7,466 面是四边面。"
+    },
+    {
+      "type": "heading",
+      "text": "保留四边面需要兼容的导出格式"
+    },
+    {
+      "type": "paragraph",
+      "text": "新版已进入网页端、桌面端和 API。官方 API 更新日志显示，文生 3D 和图生 3D 的 v1、v2 接口均接受模型标识 meshy-t3，默认建立以四边面为主的网格。OBJ、FBX 能保留四边面；GLB 不保留这种面结构，Meshy 文档说明导出时会三角化。"
+    },
+    {
+      "type": "paragraph",
+      "text": "几何与贴图分别生成。T3 支持用 N1、Meshy 7 等模型生成纹理并保留四边面，其中 N1 仅生成 2K 基础色纹理，Meshy 7 可生成 PBR 材质贴图。API 的四边面模型仍存在部分兼容限制，例如 Rigging 不支持带 include_fingers: true 的四边面输入，UV Unwrap 不接受该类网格，Remesh 也不支持 T3。"
+    },
+    {
+      "type": "heading",
+      "text": "成本与授权"
+    },
+    {
+      "type": "paragraph",
+      "text": "API 只生成网格时，每次消耗 10 积分；官方计费表列出的 T3 网格加 2K 或 4K 贴图任务为 20 积分，8K 为 25 积分，具体分辨率还取决于所选贴图模型。创建自有 API 密钥需 Pro 或以上计划；测试 Playground 不等同于完整 API 权限。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Meshy 帮助中心说明，免费计划生成的模型采用 CC BY 4.0 许可，商用需要署名；付费计划可选私有授权，保留生成资产权利的前提包括输入素材不侵犯他人权益。这是平台对输出资产的授权说明，不等同于模型权重开放。"
+    }
+  ],
+  "cover": {
+    "src": "./assets/covers/news-meshy-t3-quad-topology-20261230.svg",
+    "alt": "斜向悬浮的青绿色环形网格，连续环状四边面沿曲面排列，暖白背景"
+  },
+  "coverProvenance": {
+    "status": "original",
+    "kind": "editorial-illustration",
+    "credit": "AI × INDIE LAB 原创"
+  },
+  "sources": [
+    {
+      "title": "Meshy T3：原生四边面拓扑（正式发布）",
+      "url": "https://www.meshy.ai/zh/blog/meshy-t3",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Meshy T3 Preview（12 月 9 日预览版）",
+      "url": "https://www.meshy.ai/blog/meshy-t3-preview",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Meshy API Changelog（12 月 30 日）",
+      "url": "https://docs.meshy.ai/en/api/changelog",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Meshy API v2 模型规格与限制",
+      "url": "https://docs.meshy.ai/en/api/v2/models",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Meshy API Pricing",
+      "url": "https://docs.meshy.ai/en/api/pricing",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Meshy API Quickstart",
+      "url": "https://docs.meshy.ai/en/api/quick-start",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Who Owns Models Generated with Meshy?",
+      "url": "https://help.meshy.ai/en/articles/10137554-what-is-the-ownership-of-the-generated-models",
+      "accessed": "2027-01-02"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "game-news-snake-up-launch-20270101",
+  "slug": "game-news-snake-up-launch-20270101",
+  "category": "game-news",
+  "type": "新闻",
+  "label": "独立游戏",
+  "date": "2027-01-01",
+  "title": "没有桥，就把自己变成桥：《Snake Up》公开实机预告",
+  "summary": "Hunmo 的物理攀爬游戏计划于北京时间1月5日登陆 Steam。蛇吃苹果后变长，可以搭桥、垫脚，四人联机还可以首尾相接来通过机关。",
+  "tags": ["Steam", "独立游戏", "平台跳跃", "物理解谜", "合作游戏"],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "1月1日，开发兼发行商 Hunmo 发布了《Snake Up》时长103秒的实机预告。根据官方发行新闻稿，这款支持单人或最多四人在线合作的3D平台游戏，计划于北京时间1月5日10:00登陆 Steam（美国太平洋标准时间1月4日18:00）。截至1月2日，官方商店仍显示尚未开放购买，首发定价未知。"
+    },
+    {
+      "type": "heading",
+      "text": "身体的长度也是解谜道具"
+    },
+    {
+      "type": "paragraph",
+      "text": "游戏从一片草地开始，玩家控制蛇向上爬。吃苹果可以增长身体；遇到断开的平台，就把身躯伸展成桥。遇到高处的台阶，则可让身体盘成落脚点，蛇头从自己的身体上跳起。原本用于角色移动的身体，也直接参与构造路线。"
+    },
+    {
+      "type": "paragraph",
+      "text": "随着攀爬继续，场景会出现缩回的藤蔓、滚动的巨型木头、改变角色大小的传送门和颠倒空间等机关。玩家要改变身体姿态，而不只是靠跳跃跨过去。"
+    },
+    {
+      "type": "heading",
+      "text": "四条蛇咬成一圈，一起过机关"
+    },
+    {
+      "type": "paragraph",
+      "text": "在官方介绍的一道合作谜题中，四条蛇要互相咬住尾巴，组成一个环，再用这个环挂住花形挂钩，由机关抬升整队。多人玩家还可以把同伴当作落脚点，或接成更长的一条蛇。这些合作玩法的关键在于身体之间的空间关系；操作失误也可能让几位玩家一起掉下去。"
+    },
+    {
+      "type": "paragraph",
+      "text": "Steam 商店列出的首发平台为 Windows，支持简体中文界面和字幕。开发者在商店的 AI 内容声明中披露，游戏的部分美术、音乐、音效和文字翻译包含 AI 辅助。上述玩法根据官方公开信息整理，尚未作为正式版实际体验核实。"
+    },
+    {
+      "type": "link",
+      "text": "观看 Steam 官方实机预告与游戏截图",
+      "url": "https://store.steampowered.com/app/4506440/Snake_Up/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Hunmo 1月1日发行新闻稿：实机预告、发布时间和四人合作机关",
+      "url": "https://www.gamespress.com/en-US/Hunmo-reveals-Snake-Up-gameplay-ahead-of-January-4-launch-on-Steam-PT",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Steam 官方商店：Snake Up（玩法、联机、发售状态及 AI 内容声明）",
+      "url": "https://store.steampowered.com/app/4506440/Snake_Up/",
+      "accessed": "2027-01-02"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "Hunmo 已公开实机预告及媒体包下载链接，但本次未能打开独立媒体包、核实具体配图及使用依据；采用文字卡片及官方演示链接。"
+  }
+}

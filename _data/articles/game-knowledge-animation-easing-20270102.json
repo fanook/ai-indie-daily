@@ -1,0 +1,73 @@
+{
+  "id": "game-knowledge-animation-easing-20270102",
+  "slug": "game-knowledge-animation-easing-20270102",
+  "category": "game-knowledge",
+  "type": "概念解析",
+  "label": "游戏美术",
+  "date": "2027-01-02",
+  "title": "同样一秒走完，为什么一个滑块急停，另一个却轻轻停下？",
+  "summary": "缓动（Easing）改变时间与动画进度的对应关系；运动距离、起止位置和总时长一样，速度也可以完全不同。",
+  "tags": [
+    "动画",
+    "缓动",
+    "插值",
+    "Unity"
+  ],
+  "blocks": [
+    {
+      "type": "image",
+      "src": "./assets/diagrams/easing-equal-time-20270102.svg",
+      "alt": "两个滑块都在一秒内直线移动240像素，每隔0.25秒取样位置。线性插值的位置等距为0、60、120、180、240；缓入缓出的位置为0、37.5、120、202.5、240，两端更密。",
+      "caption": "AI × INDIE LAB 原创计算示意，数字为滑块中心距起点的像素数；五个点是同一物体在不同时刻的位置。两图的路径、起止位置和总时长相同，仅插值曲线不同。"
+    },
+    {
+      "type": "paragraph",
+      "text": "缓动（Easing）是动画中一种改变时间进度与动作进度之间对应关系的方式。例如同样把一个抽屉式菜单从屏幕左侧滑到右侧，菜单可以始终匀速前进并立即停住，也可以一开始缓慢移动，中间加速，接近目标时再逐渐减速。两段动画都能在一秒内完成，区别并不是帧率或移动距离，而是每一时刻的速度。"
+    },
+    {
+      "type": "heading",
+      "text": "时间过了一半，动画一定走了一半吗？"
+    },
+    {
+      "type": "paragraph",
+      "text": "线性插值（Linear Interpolation）将经过时间的比例直接用作移动进度。若距离是 240 像素、时长是一秒，每过 0.25 秒便移动 60 像素。缓动则先把时间比例经过一条曲线重新映射，再得到当前位置。图中采用一条对称的三次缓动曲线：经过四分之一秒时只走过 15.625%（37.5 像素），过半秒时抵达中点（120 像素），最后四分之一秒只剩下 37.5 像素的行程。在等间隔时间内，点排得越密表示移动越慢。"
+    },
+    {
+      "type": "heading",
+      "text": "曲线的变化决定速度，而不改变总时长"
+    },
+    {
+      "type": "paragraph",
+      "text": "Unity 6.0 的 Mathf.Lerp 提供线性数值插值，而 Mathf.SmoothStep 提供起初逐渐加速、最后逐渐减速的插值，输入的进度范围均限制在 0 到 1。Unity 公开的 C# 参考源码里，SmoothStep 使用三次函数 3t² − 2t³ 重新计算归一化进度；上面第二组点就是该函数的计算结果，并非引擎运行截图。曲线在首尾的斜率为零，在中间更陡，因此一秒内有更慢与更快的阶段，但仍在约定时刻到达终点。"
+    },
+    {
+      "type": "heading",
+      "text": "抽屉、镜头与游戏世界的运动不是同一件事"
+    },
+    {
+      "type": "paragraph",
+      "text": "抽屉式菜单的位移动画或镜头的固定时长转场，都可以让速度随缓动曲线变化，从而产生逐渐进入与停住的感觉。不过，曲线直接定义的是视觉属性随时间怎样变化，并不会自动模拟物体质量、摩擦或碰撞；由物理系统驱动的玩家角色，也不能仅凭插值曲线推断碰撞和加速度。若游戏里的运动由实时输入控制，起止时刻还可能变化，和图中预先知道终点与时长的动画条件不同。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unity 6.0 Scripting API：Mathf.Lerp",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/mathf/lerp",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Unity 6.0 Scripting API：Mathf.SmoothStep",
+      "url": "https://docs.unity.com/en-us/engine/6000.0/script-reference/unityengine/mathf/smoothstep",
+      "accessed": "2027-01-02"
+    },
+    {
+      "title": "Unity 官方 C# 参考源码：Mathf.cs 中的 Lerp 与 SmoothStep",
+      "url": "https://github.com/Unity-Technologies/UnityCsReference/blob/master/Runtime/Export/Math/Mathf.cs",
+      "accessed": "2027-01-02"
+    }
+  ],
+  "coverProvenance": {
+    "status": "unavailable",
+    "reason": "正文使用原创单变量计算图，首页保留文字卡片。"
+  }
+}

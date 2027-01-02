@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="538" viewBox="0 0 720 538" role="img" aria-label="同一滑块，均用一秒走完 240 像素。每隔四分之一秒标记位置；线性点等距，缓动点两端更密。">
+  <rect width="720" height="538" rx="20" fill="#f4f0e8"/>
+  <g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#293c38">
+    <text x="34" y="40" font-size="26" font-weight="600">同一路径，1 秒走完 240 像素</text>
+    <text x="34" y="76" font-size="24" fill="#5f625c">每隔 0.25 秒标记滑块中心的位置</text>
+
+    <g transform="translate(0,101)">
+      <rect x="14" width="692" height="202" rx="15" fill="#fcfaf6" stroke="#e1dbd0"/>
+      <text x="34" y="38" font-size="30" font-weight="700">线性插值</text>
+      <text x="34" y="71" font-size="24" fill="#5f625c">等时间内等距离</text>
+      <path d="M66 128 H654" stroke="#c9baaa" stroke-width="5" stroke-linecap="round"/>
+
+      <path d="M66 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="66" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="66" y="101" text-anchor="middle" font-size="23">0 秒</text>
+      <text x="66" y="174" text-anchor="middle" font-size="23" fill="#5c675e">0</text>
+
+      <path d="M213 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="213" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="213" y="101" text-anchor="middle" font-size="23">0.25 秒</text>
+      <text x="213" y="174" text-anchor="middle" font-size="23" fill="#5c675e">60</text>
+
+      <path d="M360 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="360" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="360" y="101" text-anchor="middle" font-size="23">0.5 秒</text>
+      <text x="360" y="174" text-anchor="middle" font-size="23" fill="#5c675e">120</text>
+
+      <path d="M507 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="507" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="507" y="101" text-anchor="middle" font-size="23">0.75 秒</text>
+      <text x="507" y="174" text-anchor="middle" font-size="23" fill="#5c675e">180</text>
+
+      <path d="M654 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="654" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="654" y="101" text-anchor="middle" font-size="23">1 秒</text>
+      <text x="654" y="174" text-anchor="middle" font-size="23" fill="#5c675e">240</text>
+</g>
+
+    <g transform="translate(0,315)">
+      <rect x="14" width="692" height="202" rx="15" fill="#fcfaf6" stroke="#e1dbd0"/>
+      <text x="34" y="38" font-size="30" font-weight="700">缓入缓出</text>
+      <text x="34" y="71" font-size="24" fill="#5f625c">慢起步、快通过、慢停下</text>
+      <path d="M66 128 H654" stroke="#c9baaa" stroke-width="5" stroke-linecap="round"/>
+
+      <path d="M66 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="66" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="66" y="101" text-anchor="middle" font-size="23">0 秒</text>
+      <text x="66" y="174" text-anchor="middle" font-size="23" fill="#5c675e">0</text>
+
+      <path d="M157.875 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="157.875" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="157.875" y="101" text-anchor="middle" font-size="23">0.25 秒</text>
+      <text x="157.875" y="174" text-anchor="middle" font-size="23" fill="#5c675e">37.5</text>
+
+      <path d="M360 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="360" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="360" y="101" text-anchor="middle" font-size="23">0.5 秒</text>
+      <text x="360" y="174" text-anchor="middle" font-size="23" fill="#5c675e">120</text>
+
+      <path d="M562.125 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="562.125" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="562.125" y="101" text-anchor="middle" font-size="23">0.75 秒</text>
+      <text x="562.125" y="174" text-anchor="middle" font-size="23" fill="#5c675e">202.5</text>
+
+      <path d="M654 108 V148" stroke="#929a88" stroke-width="2"/>
+      <circle cx="654" cy="128" r="12" fill="#277a6b" stroke="#fcfaf6" stroke-width="2"/>
+      <text x="654" y="101" text-anchor="middle" font-size="23">1 秒</text>
+      <text x="654" y="174" text-anchor="middle" font-size="23" fill="#5c675e">240</text>
+</g>
+</g></svg>
